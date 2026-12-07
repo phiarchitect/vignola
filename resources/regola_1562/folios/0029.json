@@ -1,0 +1,19 @@
+{
+  "folio": "0029",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0029.g1.png",
+      "type": "engraving",
+      "bbox": [
+        68,
+        97,
+        1706,
+        2755
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate XIII \u2014 Doric Denticular Entablature (Theatre of Marcellus) (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0029)"
+    }
+  ]
+}

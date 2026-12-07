@@ -1,0 +1,10 @@
+{
+  "persons": [
+    {
+      "id": "primary-author",
+      "name": "Jacopo Barozzi da Vignola",
+      "role": "Primary Author",
+      "work": "Canon of the Five Orders of Architecture"
+    }
+  ]
+}

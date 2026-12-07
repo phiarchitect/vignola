@@ -1,0 +1,14 @@
+:folio: 0031
+:page: Plate XIV
+:unit: 02_doric/plate_14_mutular_cornice
+:title: Plate XIV — Doric Mutular Entablature
+:language: it
+
+.. rubric:: Testo inciso (Tavola XIIII)
+
+Quest'altra variante d'ordine Dorico è ricavata da diversi frammenti delle antichità di Roma e composta in modo tale che in opera riesce di ottimo effetto.
+
+.. rubric:: Nomenclature e quote incise
+
+- ``A``: Gola diritta · ``B``: Modiglione ouero modello (``12`` — nome applicato a ogni mensola che sostenga la cornice) · ``C``: Fusaruoli (astragalo a perle sotto l'ovolo intagliato del capitello)
+- Fregio ``18`` parti con metopa quadrata ``18`` recante scudo farnesiano e trofeo; pianta riflessa del soffitto a sinistra con 36 gocce sotto i mutuli, rosoni e fulmine alato

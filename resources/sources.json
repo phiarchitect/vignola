@@ -1,0 +1,24 @@
+{
+  "schema": "geometor.scriptorium.sources.v1",
+  "author": "Jacopo Barozzi da Vignola",
+  "editions": {
+    "regola_1562": {
+      "title": "Regola delli cinque ordini d'architettura",
+      "english_title": "Canon of the Five Orders of Architecture",
+      "year": "1562 (imprint ca. 1570)",
+      "place": "Rome",
+      "language": "it",
+      "primary_witness": {
+        "repository": "Bayerische Staatsbibliothek München (MDZ)",
+        "identifier": "bsb10862998",
+        "url": "https://www.digitale-sammlungen.de/en/view/bsb10862998",
+        "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10862998/manifest",
+        "total_folios": 76,
+        "printed_plates_present": 31,
+        "missing_plates": ["XXIIII"],
+        "license": "Public Domain Mark 1.0 (PDM 1.0)",
+        "collation_note": "Lifetime Roman copperplate printing stamped BIBLIOTHECA REGIA MONACENSIS on verso of Plate I (0006.png). All 31 engraved copperplates are printed recto-only on odd folios 0005–0065 (even folios 0006–0066 are blank copperplate versos). Plate XXIIII (Corinthian Pedestal & Base) is physically wanting between Plate XXIII (0049) and Plate XXV (0051) in this exemplar; Corinthian/Composite pedestal module proportions (7 M = 126/18 parts) are explicitly confirmed on Plate XXIII (total 32 M) and Plate XXVII (0055)."
+      }
+    }
+  }
+}

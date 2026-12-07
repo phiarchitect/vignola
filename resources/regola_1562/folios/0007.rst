@@ -1,0 +1,15 @@
+:folio: 0007
+:page: Plate II
+:unit: front_matter/plate_02_privilege
+:title: Plate II — Papal Privilege of Pius IV
+:language: la
+
+.. rubric:: PIVS PAPA IIII.
+
+MOTV PROPRIO etc. Cum sicut accepimus, dilectus filius Iacobus Barozzi de Vignola unum Architecturae librum, quinque ordines siue modos edificandi in se continentem, ex antiquitatum Vrbis edificijs extractum, artem huiusmodi callentibus perutilem et necessarium imprimi facere summopere desideret, et peroptet, ueretur tamen ne haec sua industria et labor alijs qui ex inde exemplum capere possent lucrum, magno cum suo damno pariat.
+
+Nos igitur eius commoditatibus et indemnitati in premissis opportune consulentes, ipsumque Iacobum specialibus fauoribus et gratijs prosequentes, omnibus et singulis Impressoribus sub excommunicationis et quingentorum ducatorum auri de camera poenis per decennium a tempore impressionis dicti libri districtius inhibemus, ne librum huiusmodi sine ipsius Iacobi mandato imprimere aut uenalem exponere presumant.
+
+*Placet motu proprio.*
+
+*Accesserunt Priuilegia serenissimorum Regis Hispaniae, Galliaeque, nec non Senatus Veneti, et Ducis Florentiae, ac Senarum ad decennium.*

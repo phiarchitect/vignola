@@ -1,0 +1,3 @@
+To construct the Ionic capital shown here in elevation, side bolster profile, and reflected plan, drop two vertical lines — called **catheti** — spaced 2 modules apart passing directly through the centers of the volute eyes. The entire volute stands 16 parts high: 8 parts above the eye, 2 parts for the diameter of the eye itself, and 6 parts below it. The geometric rule for drawing the volute spiral follows on the next plate.
+
+*Inscribed dimensions:* Cornice ``1 3/4 M`` (projection ``31 p``) · Sculpted griffin frieze ``1 1/2 M`` · Three-fascia architrave ``1 1/4 M`` · Upper shaft diameter ``30 parts`` (``5/3 M``).

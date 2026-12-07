@@ -1,0 +1,1 @@
+Plate numbered ``XXIII`` at foot center; ink folio ``21`` at top right. **Collation note:** Plate ``XXIIII`` (Corinthian Pedestal & Base) is physically wanting between folios ``0049`` (Plate XXIII) and ``0051`` (Plate XXV) in BSB ``bsb10862998``; its exact 7-module (``126/18`` parts) height is confirmed here (``32 - 25 = 7 M``) and explicitly restated on Plate XXVII (``0055``).

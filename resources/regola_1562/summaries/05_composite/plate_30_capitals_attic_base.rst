@@ -1,0 +1,1 @@
+Plate XXX documents two antique Roman zoomorphic Composite capitals (eagles of Jupiter and griffins) alongside Vignola's canonical 18-part proportional profile of the Vitruvian Attic base (*Atticurga*).

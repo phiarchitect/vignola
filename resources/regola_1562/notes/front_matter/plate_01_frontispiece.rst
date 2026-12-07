@@ -1,0 +1,1 @@
+First leaf of the copperplate sequence (unnumbered in plate; Plate I by collation). Verso (``0006.png``) bears the rectangular ownership stamp ``BIBLIOTHECA REGIA MONACENSIS``. Faint handwritten pencil note ``[um 1600]`` below the cartouche and marginal ``R`` at left.

@@ -1,0 +1,1 @@
+Plate III carries Vignola's dedication to Cardinal Farnese and his methodological manifesto: all five orders are grounded on measured Roman monuments, unified by simple rational numbers analogous to musical harmony, and freed from local regional units by the arbitrary *module*.

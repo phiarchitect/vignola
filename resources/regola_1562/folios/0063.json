@@ -1,0 +1,19 @@
+{
+  "folio": "0063",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0063.g1.png",
+      "type": "engraving",
+      "bbox": [
+        58,
+        71,
+        1706,
+        2736
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate XXXI \u2014 Column Entasis & Solomonic Twisted Shaft (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0063)"
+    }
+  ]
+}

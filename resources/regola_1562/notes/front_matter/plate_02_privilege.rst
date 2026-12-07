@@ -1,0 +1,1 @@
+Engraved cursive Chancery hand signed with papal cipher ``Placet motu proprio`` and Roman numeral ``II`` at foot center. Upper right margin bears the later stamp ``BAYERISCHE STAATSBIBLIOTHEK MUENCHEN``.

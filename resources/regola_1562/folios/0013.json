@@ -1,0 +1,19 @@
+{
+  "folio": "0013",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0013.g1.png",
+      "type": "engraving",
+      "bbox": [
+        58,
+        71,
+        1706,
+        2760
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate V \u2014 Tuscan Arcade Without Pedestal (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0013)"
+    }
+  ]
+}

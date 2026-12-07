@@ -1,0 +1,19 @@
+{
+  "folio": "0053",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0053.g1.png",
+      "type": "engraving",
+      "bbox": [
+        58,
+        112,
+        1706,
+        2774
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate XXVI \u2014 Corinthian Entablature & Modillion Cornice (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0053)"
+    }
+  ]
+}

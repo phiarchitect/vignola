@@ -1,0 +1,1 @@
+Plate numbered ``IIII`` at foot center; early ink foliation ``2`` in upper right margin. Note Vignola's upper Tuscan shaft diameter ``M. 1, p. 7`` (= ``19/12 M``, radius ``19/24 M``), slightly narrower than the canonical ``5/6 M`` necking.

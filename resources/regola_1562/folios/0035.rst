@@ -1,0 +1,9 @@
+:folio: 0035
+:page: Plate XVI
+:unit: 03_ionic/plate_16_arcade
+:title: Plate XVI — Ionic Arcade Without Pedestal
+:language: it
+
+.. rubric:: Testo inciso (Tavola XVI)
+
+Nei portici o logge d'ordine Ionico senza piedestallo i pilastri misurano moduli 3 in larghezza (spalletta ``1/2`` + colonna ``2`` + spalletta ``1/2``) e la luce del vano misura moduli ``8 1/2`` in larghezza per moduli ``17`` in altezza — proporzione doppia da osservare fermamente negli archi di simili ornamenti quando grande necessità non costringa altrimenti.

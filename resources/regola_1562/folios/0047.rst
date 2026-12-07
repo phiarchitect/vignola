@@ -1,0 +1,9 @@
+:folio: 0047
+:page: Plate XXII
+:unit: 04_corinthian/plate_22_arcade
+:title: Plate XXII — Corinthian Arcade Without Pedestal
+:language: it
+
+.. rubric:: Testo inciso (Tavola XXII)
+
+Per archi di logge d'ordine Corintio senza piedestallo si dispongono i vani di moduli 9 in larghezza e moduli 18 in altezza (rapporto esatto 1:2), con pilastri larghi moduli 3 (spalletta ``1/2`` + colonna ``M. 2`` + spalletta ``1/2``).

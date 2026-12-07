@@ -1,0 +1,19 @@
+{
+  "folio": "0011",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0011.g1.png",
+      "type": "engraving",
+      "bbox": [
+        61,
+        77,
+        1706,
+        2738
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate IV \u2014 Tuscan Colonnade (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0011)"
+    }
+  ]
+}

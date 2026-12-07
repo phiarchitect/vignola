@@ -1,0 +1,193 @@
+{
+  "schema": "geometor.scriptorium.structure_map.v1",
+  "edition": "regola_1562",
+  "book_docsrc": "regola_1562",
+  "witness": "Bayerische Staatsbibliothek München (MDZ) bsb10862998 — Rome, 1562 (imprint ca. 1570)",
+  "total_folios": 76,
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "title": "Canon of the Five Orders of Architecture",
+      "book_title": "Canon of the Five Orders of Architecture",
+      "book_subtitle": "Regola delli cinque ordini d'architettura (Rome, 1562)",
+      "author": "Jacopo Barozzi da Vignola",
+      "year": "1562",
+      "year_label": "Rome, 1562",
+      "languages": "English · Italian",
+      "tracks": "English: index | Summary: summary",
+      "nav_title": "Regola (1562)",
+      "breadcrumb_title": "Regola (1562)",
+      "order": 1,
+      "kicker": "Architectural Codex · 1562",
+      "excerpt": "Jacopo Barozzi da Vignola's modular treatise establishing exact rational ratios for the Tuscan, Doric, Ionic, Corinthian, and Composite orders across 31 surviving copperplates of the BSB München witness.",
+      "card_image": "front_matter/plate_01_frontispiece/0005.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "title_page_lines": [
+        "**REGOLA DELLI CINQVE ORDINI D'ARCHITETTVRA**",
+        "DI M. IACOMO BAROZZIO DA VIGNOLA",
+        "|",
+        "Rome · 1562 (BSB München Witness ``bsb10862998``)"
+      ],
+      "intro": [
+        "Jacopo Barozzi da Vignola reduced the antique Roman architectural orders to a single arbitrary unit — the *module* (half the lower column diameter) — divided into 12 parts for Tuscan and Doric and 18 parts for Ionic, Corinthian, and Composite.",
+        "This Digital Scriptorium edition preserves all 31 surviving copperplates of the Bayerische Staatsbibliothek München exemplar (``bsb10862998``; Plate XXIV is physically wanting in the witness), paired with exact 2D rational constructions and watertight 3D IngeTrazo/FreeCAD solid models in :doc:`/studies/index`."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "front_matter",
+      "title": "Front Matter — Frontispiece, Privilege & Preface",
+      "nav_title": "Front Matter",
+      "order": 1,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Engraved portrait frontispiece (Plate I), Papal Motu Proprio of Pius IV (Plate II), and Vignola's dedication to Cardinal Farnese and Preface to the Readers (Plate III).",
+      "intro": "Plates I–III establish the authority, patronage, and modular method of the *Regola*, deriving all classical proportions from measured Roman monuments and simple numerical ratios.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "01_tuscan",
+      "title": "I. The Tuscan Order",
+      "nav_title": "I. Tuscan",
+      "order": 2,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Plates IV–VIII: 14-module column, 3.5-module entablature, 4 2/3-module pedestal, 12-part module, and Vignola's universal 19-part total height division.",
+      "intro": "Grounded on Vitruvius Book IV Chapter 7, Vignola's Tuscan order divides the module into 12 parts and sets the colonnade, arcades, pedestal, base, capital, and entablature.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "02_doric",
+      "title": "II. The Doric Order",
+      "nav_title": "II. Doric",
+      "order": 3,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Plates IX–XIV: 16-module column, 4-module entablature, 5 1/3-module pedestal, triglyph-metope synchronization, and both the Theatre of Marcellus (denticular) and Roman mutular cornices.",
+      "intro": "Modeled primarily on the Theatre of Marcellus in Rome, the Doric order divides the module into 12 parts and harmonizes arch openings with exact triglyph and metope intervals.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "03_ionic",
+      "title": "III. The Ionic Order",
+      "nav_title": "III. Ionic",
+      "order": 4,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Plates XV–XX: 18-module column, 4.5-module entablature, 6-module pedestal, 18-part module, Attic-Ionic base, capital plan, and the famous 12-center & 24-ray Ionic volute spiral constructions.",
+      "intro": "Introducing the finer 18-part module for delicate ornament, the Ionic plates culminate in Plate XX's dual geometric constructions for drawing the volute spiral with compass and straightedge.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "04_corinthian",
+      "title": "IV. The Corinthian Order",
+      "nav_title": "IV. Corinthian",
+      "order": 5,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Plates XXI–XXVI (Plate XXIV wanting in witness): 20-module column, 5-module entablature, 7-module pedestal (32 modules total), geometric capital projection, and modillion cornice from the Pantheon and Roman Forum.",
+      "intro": "Derived principally from the Pantheon (Rotonda) and the Temple of Castor and Pollux in the Roman Forum, Vignola's Corinthian order elevates the column to 20 modules and coordinates modillions over every column axis.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "05_composite",
+      "title": "V. The Composite Order & Geometric Appendices",
+      "nav_title": "V. Composite & Appendices",
+      "order": 6,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Plates XXVII–XXXII: Composite pedestal, capital, and entablature; antique Roman zoomorphic capitals and Attic base; dual entasis & Solomonic twisted-column constructions; and the Palazzo Farnese crowning cornice.",
+      "intro": "Sharing the 20-module Corinthian frame, Plates XXVII–XXXII present the Roman Composite order, Vignola's conchoid entasis and twisted-shaft constructions (Plate XXXI), and his 1:11 facade crowning cornice (Plate XXXII).",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {"kind": "archive_boilerplate", "page": "Front Cover", "title": "Front Binding Board"},
+    "0002": {"kind": "blank", "page": "Endpaper i", "title": "Front Pastedown / Flyleaf"},
+    "0003": {"kind": "blank", "page": "Flyleaf ii", "title": "Blank Front Flyleaf"},
+    "0004": {"kind": "blank", "page": "Flyleaf iii", "title": "Blank Front Flyleaf Verso"},
+    "0005": {"kind": "frontmatter", "page": "Plate I", "unit": "front_matter/plate_01_frontispiece", "order": 1, "title": "Plate I — Engraved Portrait Frontispiece", "italian_title": "Tavola I — Frontespizio", "language": "it"},
+    "0006": {"kind": "blank", "page": "Plate I verso", "title": "Blank Verso (BSB Monacensis Stamp)"},
+    "0007": {"kind": "frontmatter", "page": "Plate II", "unit": "front_matter/plate_02_privilege", "order": 2, "title": "Plate II — Papal Privilege of Pius IV", "italian_title": "Tavola II — Motu Proprio di Pio IV", "language": "la"},
+    "0008": {"kind": "blank", "page": "Plate II verso", "title": "Blank Copperplate Verso"},
+    "0009": {"kind": "frontmatter", "page": "Plate III", "unit": "front_matter/plate_03_preface", "order": 3, "title": "Plate III — Dedication to Cardinal Farnese & Preface", "italian_title": "Tavola III — Dedica al Cardinale Farnese et A i Lettori", "language": "it"},
+    "0010": {"kind": "blank", "page": "Plate III verso", "title": "Blank Copperplate Verso"},
+    "0011": {"kind": "body", "page": "Plate IV", "unit": "01_tuscan/plate_04_colonnade", "order": 1, "title": "Plate IV — Tuscan Colonnade", "italian_title": "Tavola IIII — Colonnato Toscano", "language": "it"},
+    "0012": {"kind": "blank", "page": "Plate IV verso", "title": "Blank Copperplate Verso"},
+    "0013": {"kind": "body", "page": "Plate V", "unit": "01_tuscan/plate_05_arcade", "order": 2, "title": "Plate V — Tuscan Arcade Without Pedestal", "italian_title": "Tavola V — Arco Toscano senza Piedestallo", "language": "it"},
+    "0014": {"kind": "blank", "page": "Plate V verso", "title": "Blank Copperplate Verso"},
+    "0015": {"kind": "body", "page": "Plate VI", "unit": "01_tuscan/plate_06_arcade_pedestal", "order": 3, "title": "Plate VI — Tuscan Arcade With Pedestal", "italian_title": "Tavola VI — Arco Toscano con Piedestallo", "language": "it"},
+    "0016": {"kind": "blank", "page": "Plate VI verso", "title": "Blank Copperplate Verso"},
+    "0017": {"kind": "body", "page": "Plate VII", "unit": "01_tuscan/plate_07_pedestal_base", "order": 4, "title": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule", "italian_title": "Tavola VII — Piedestallo e Base Toscana", "language": "it"},
+    "0018": {"kind": "blank", "page": "Plate VII verso", "title": "Blank Copperplate Verso"},
+    "0019": {"kind": "body", "page": "Plate VIII", "unit": "01_tuscan/plate_08_capital_entablature", "order": 5, "title": "Plate VIII — Tuscan Capital & Entablature", "italian_title": "Tavola VIII — Capitello e Cornice Toscana", "language": "it"},
+    "0020": {"kind": "blank", "page": "Plate VIII verso", "title": "Blank Copperplate Verso"},
+    "0021": {"kind": "body", "page": "Plate IX", "unit": "02_doric/plate_09_colonnade", "order": 1, "title": "Plate IX — Doric Colonnade", "italian_title": "Tavola VIIII — Colonnato Dorico", "language": "it"},
+    "0022": {"kind": "blank", "page": "Plate IX verso", "title": "Blank Copperplate Verso"},
+    "0023": {"kind": "body", "page": "Plate X", "unit": "02_doric/plate_10_arcade", "order": 2, "title": "Plate X — Doric Arcade Without Pedestal", "italian_title": "Tavola X — Arco Dorico senza Piedestallo", "language": "it"},
+    "0024": {"kind": "blank", "page": "Plate X verso", "title": "Blank Copperplate Verso"},
+    "0025": {"kind": "body", "page": "Plate XI", "unit": "02_doric/plate_11_arcade_pedestal", "order": 3, "title": "Plate XI — Doric Arcade With Pedestal", "italian_title": "Tavola XI — Arco Dorico con Piedestallo", "language": "it"},
+    "0026": {"kind": "blank", "page": "Plate XI verso", "title": "Blank Copperplate Verso"},
+    "0027": {"kind": "body", "page": "Plate XII", "unit": "02_doric/plate_12_pedestal_base", "order": 4, "title": "Plate XII — Doric Pedestal, Base & Impost", "italian_title": "Tavola XII — Piedestallo, Base e Imposta Dorica", "language": "it"},
+    "0028": {"kind": "blank", "page": "Plate XII verso", "title": "Blank Copperplate Verso"},
+    "0029": {"kind": "body", "page": "Plate XIII", "unit": "02_doric/plate_13_denticular_cornice", "order": 5, "title": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus)", "italian_title": "Tavola XIII — Cornice Dorica Denticolare", "language": "it"},
+    "0030": {"kind": "blank", "page": "Plate XIII verso", "title": "Blank Copperplate Verso"},
+    "0031": {"kind": "body", "page": "Plate XIV", "unit": "02_doric/plate_14_mutular_cornice", "order": 6, "title": "Plate XIV — Doric Mutular Entablature", "italian_title": "Tavola XIIII — Cornice Dorica con Modiglioni", "language": "it"},
+    "0032": {"kind": "blank", "page": "Plate XIV verso", "title": "Blank Copperplate Verso"},
+    "0033": {"kind": "body", "page": "Plate XV", "unit": "03_ionic/plate_15_colonnade", "order": 1, "title": "Plate XV — Ionic Colonnade", "italian_title": "Tavola XV — Colonnato Ionico", "language": "it"},
+    "0034": {"kind": "blank", "page": "Plate XV verso", "title": "Blank Copperplate Verso"},
+    "0035": {"kind": "body", "page": "Plate XVI", "unit": "03_ionic/plate_16_arcade", "order": 2, "title": "Plate XVI — Ionic Arcade Without Pedestal", "italian_title": "Tavola XVI — Arco Ionico senza Piedestallo", "language": "it"},
+    "0036": {"kind": "blank", "page": "Plate XVI verso", "title": "Blank Copperplate Verso"},
+    "0037": {"kind": "body", "page": "Plate XVII", "unit": "03_ionic/plate_17_arcade_pedestal", "order": 3, "title": "Plate XVII — Ionic Arcade With Pedestal", "italian_title": "Tavola XVII — Arco Ionico con Piedestallo", "language": "it"},
+    "0038": {"kind": "blank", "page": "Plate XVII verso", "title": "Blank Copperplate Verso"},
+    "0039": {"kind": "body", "page": "Plate XVIII", "unit": "03_ionic/plate_18_pedestal_base", "order": 4, "title": "Plate XVIII — Ionic Pedestal, Base & Impost", "italian_title": "Tavola XVIII — Piedestallo e Base Ionica", "language": "it"},
+    "0040": {"kind": "blank", "page": "Plate XVIII verso", "title": "Blank Copperplate Verso"},
+    "0041": {"kind": "body", "page": "Plate XIX", "unit": "03_ionic/plate_19_capital_entablature", "order": 5, "title": "Plate XIX — Ionic Capital Plan & Entablature", "italian_title": "Tavola XVIIII — Capitello e Cornice Ionica", "language": "it"},
+    "0042": {"kind": "blank", "page": "Plate XIX verso", "title": "Blank Copperplate Verso"},
+    "0043": {"kind": "body", "page": "Plate XX", "unit": "03_ionic/plate_20_volute", "order": 6, "title": "Plate XX — Geometric Construction of the Ionic Volute", "italian_title": "Tavola XX — Costruzione della Voluta Ionica", "language": "it"},
+    "0044": {"kind": "blank", "page": "Plate XX verso", "title": "Blank Copperplate Verso"},
+    "0045": {"kind": "body", "page": "Plate XXI", "unit": "04_corinthian/plate_21_colonnade", "order": 1, "title": "Plate XXI — Corinthian Colonnade", "italian_title": "Tavola XXI — Colonnato Corintio", "language": "it"},
+    "0046": {"kind": "blank", "page": "Plate XXI verso", "title": "Blank Copperplate Verso"},
+    "0047": {"kind": "body", "page": "Plate XXII", "unit": "04_corinthian/plate_22_arcade", "order": 2, "title": "Plate XXII — Corinthian Arcade Without Pedestal", "italian_title": "Tavola XXII — Arco Corintio senza Piedestallo", "language": "it"},
+    "0048": {"kind": "blank", "page": "Plate XXII verso", "title": "Blank Copperplate Verso"},
+    "0049": {"kind": "body", "page": "Plate XXIII", "unit": "04_corinthian/plate_23_arcade_pedestal", "order": 3, "title": "Plate XXIII — Corinthian Arcade With Pedestal", "italian_title": "Tavola XXIII — Arco Corintio con Piedestallo", "language": "it"},
+    "0050": {"kind": "blank", "page": "Plate XXIII verso", "title": "Blank Copperplate Verso"},
+    "0051": {"kind": "body", "page": "Plate XXV", "unit": "04_corinthian/plate_25_capital", "order": 4, "title": "Plate XXV — Corinthian Capital Plan & Elevation", "italian_title": "Tavola XXV — Pianta e Profilo del Capitello Corintio", "language": "it"},
+    "0052": {"kind": "blank", "page": "Plate XXV verso", "title": "Blank Copperplate Verso"},
+    "0053": {"kind": "body", "page": "Plate XXVI", "unit": "04_corinthian/plate_26_entablature", "order": 5, "title": "Plate XXVI — Corinthian Entablature & Modillion Cornice", "italian_title": "Tavola XXVI — Cornice Corintia", "language": "it"},
+    "0054": {"kind": "blank", "page": "Plate XXVI verso", "title": "Blank Copperplate Verso"},
+    "0055": {"kind": "body", "page": "Plate XXVII", "unit": "05_composite/plate_27_pedestal_base", "order": 1, "title": "Plate XXVII — Composite Pedestal & Base", "italian_title": "Tavola XXVII — Piedestallo e Base Composita", "language": "it"},
+    "0056": {"kind": "blank", "page": "Plate XXVII verso", "title": "Blank Copperplate Verso"},
+    "0057": {"kind": "body", "page": "Plate XXVIII", "unit": "05_composite/plate_28_capital", "order": 2, "title": "Plate XXVIII — Composite Capital Plan & Elevation", "italian_title": "Tavola XXVIII — Pianta e Profilo del Capitello Composito", "language": "it"},
+    "0058": {"kind": "blank", "page": "Plate XXVIII verso", "title": "Blank Copperplate Verso"},
+    "0059": {"kind": "body", "page": "Plate XXIX", "unit": "05_composite/plate_29_entablature", "order": 3, "title": "Plate XXIX — Composite Entablature", "italian_title": "Tavola XXVIIII — Cornice Composita", "language": "it"},
+    "0060": {"kind": "blank", "page": "Plate XXIX verso", "title": "Blank Copperplate Verso"},
+    "0061": {"kind": "body", "page": "Plate XXX", "unit": "05_composite/plate_30_capitals_attic_base", "order": 4, "title": "Plate XXX — Antique Composite Capitals & Attic Base", "italian_title": "Tavola XXX — Capitelli Antichi e Base Atticurga", "language": "it"},
+    "0062": {"kind": "blank", "page": "Plate XXX verso", "title": "Blank Copperplate Verso"},
+    "0063": {"kind": "body", "page": "Plate XXXI", "unit": "05_composite/plate_31_entasis_twisted", "order": 5, "title": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft", "italian_title": "Tavola XXXI — Sminuire delle Colonne e Colonna Torta", "language": "it"},
+    "0064": {"kind": "blank", "page": "Plate XXXI verso", "title": "Blank Copperplate Verso"},
+    "0065": {"kind": "body", "page": "Plate XXXII", "unit": "05_composite/plate_32_farnese_cornice", "order": 6, "title": "Plate XXXII — Palazzo Farnese Crowning Cornice", "italian_title": "Tavola XXXII — Cornice per Finimento di Facciate", "language": "it"},
+    "0066": {"kind": "blank", "page": "Plate XXXII verso", "title": "Blank Copperplate Verso"},
+    "0067": {"kind": "blank", "page": "Rear Flyleaf 1", "title": "Blank Rear Flyleaf"},
+    "0068": {"kind": "blank", "page": "Rear Flyleaf 2", "title": "Blank Rear Flyleaf"},
+    "0069": {"kind": "blank", "page": "Rear Flyleaf 3", "title": "Blank Rear Flyleaf"},
+    "0070": {"kind": "blank", "page": "Rear Flyleaf 4", "title": "Blank Rear Flyleaf"},
+    "0071": {"kind": "blank", "page": "Rear Flyleaf 5", "title": "Blank Rear Flyleaf"},
+    "0072": {"kind": "blank", "page": "Rear Flyleaf 6", "title": "Blank Rear Flyleaf"},
+    "0073": {"kind": "blank", "page": "Rear Flyleaf 7", "title": "Blank Rear Flyleaf"},
+    "0074": {"kind": "blank", "page": "Rear Flyleaf 8", "title": "Blank Rear Flyleaf"},
+    "0075": {"kind": "blank", "page": "Rear Flyleaf 9", "title": "Blank Rear Flyleaf"},
+    "0076": {"kind": "archive_boilerplate", "page": "Back Cover", "title": "Rear Binding Board"}
+  }
+}

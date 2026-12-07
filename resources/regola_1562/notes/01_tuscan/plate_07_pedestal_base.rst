@@ -1,0 +1,1 @@
+Plate numbered ``VII`` at foot center; ink folio ``5`` at top right. Sum check at 12 parts/M: pedestal base (``5 + 1 = 6 p`` = ``1/2 M``) + dado (``3 M 8 p``) + cap (``4 + 2 = 6 p`` = ``1/2 M``) = ``4 M 8 p`` = ``4 2/3 M`` exactly.

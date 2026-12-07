@@ -1,0 +1,1 @@
+For Corinthian arcades without pedestals, set the clear arch openings 9 modules wide by 18 modules high (exact 1:2 ratio), flanked by piers 3 modules wide (12 modules center-to-center, coordinating every modillion bay).

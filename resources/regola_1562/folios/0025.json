@@ -1,0 +1,19 @@
+{
+  "folio": "0025",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0025.g1.png",
+      "type": "engraving",
+      "bbox": [
+        71,
+        80,
+        1706,
+        2767
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate XI \u2014 Doric Arcade With Pedestal (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0025)"
+    }
+  ]
+}

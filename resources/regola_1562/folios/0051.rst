@@ -1,0 +1,14 @@
+:folio: 0051
+:page: Plate XXV
+:unit: 04_corinthian/plate_25_capital
+:title: Plate XXV — Corinthian Capital Plan & Elevation
+:language: it
+
+.. rubric:: Testo inciso (Tavola XXV)
+
+Con la pianta e il profilo di questo capitello Corintio si ricavano tutte le misure: dalla pianta si stabiliscono le larghezze costruendo un quadrato avente diagonale di moduli 4 (``Parte 72``), su ciascun lato del quale si costruisce un triangolo equilatero il cui vertice segnato ``+`` funge da centro di compasso per tracciare il cavo curvo dell'abaco. Dal profilo si ricavano le altezze delle foglie, dei caulicoli e dell'abaco; lo sporto delle foglie e dei caulicoli si trova lungo la retta tangente tracciata dalla punta dell'abaco fino all'astragalo della colonna.
+
+.. rubric:: Nomenclature e quote incise
+
+- ``A`` e ``B``: Abaco del capitello (``A`` cimazio dell'abaco, totale abaco ``p. 6``) · ``C``: Caulicolo · ``D``: Foglie minori · ``E``: Foglie di mezzo · ``F``: Foglie di sotto · ``G``: Fiore
+- Altezza campana ``Moduli 2`` + abaco ``p. 6`` = ``Moduli 2 1/3`` · Diametro sommo scapo ``Parte 30 cioè Moduli 1 2/3``

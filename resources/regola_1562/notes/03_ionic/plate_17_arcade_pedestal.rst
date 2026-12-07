@@ -1,0 +1,1 @@
+Plate numbered ``XVII`` at foot center. Physical note: the BSB copy ``bsb10862998`` preserves an early paper crease/repair running diagonally across the lower third of this sheet without obscuring any dimension or text.

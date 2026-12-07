@@ -1,0 +1,1 @@
+Plate XXXI is Vignola's supreme geometric treatise plate, uniting the classical semicircle entasis rule, his own newly invented conchoid-of-Nicomedes diminution construction, and the 48-station orthographic projection of St. Peter's Solomonic twisted column.

@@ -1,0 +1,1 @@
+For Doric arcades or loggias raised on pedestals, divide the entire elevation into 25 1/3 parts to form the module. Set the clear opening between piers at 10 modules and the pier width at 5 modules (15 modules center-to-center): thus the triglyphs and metopes fall in exact intervals and the arch opening reaches 20 modules in height — exactly twice its 10-module span.

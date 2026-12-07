@@ -1,0 +1,9 @@
+:folio: 0049
+:page: Plate XXIII
+:unit: 04_corinthian/plate_23_arcade_pedestal
+:title: Plate XXIII — Corinthian Arcade With Pedestal
+:language: it
+
+.. rubric:: Testo inciso (Tavola XXIII)
+
+Per logge o portici d'ordine Corintio con piedestalli si divide l'intera altezza in parti 32, prendendone una come modulo: 12 moduli formano la larghezza del vano e 25 moduli la sua altezza; benché l'altezza superi leggermente i due quadri, in quest'ordine slanciato ciò conviene per maggiore leggiadria. I pilastri si fanno larghi moduli 4 (``1 + 2 + 1``).

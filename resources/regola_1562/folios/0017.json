@@ -1,0 +1,19 @@
+{
+  "folio": "0017",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0017.g1.png",
+      "type": "engraving",
+      "bbox": [
+        62,
+        113,
+        1706,
+        2682
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate VII \u2014 Tuscan Pedestal, Base & 19-Part Rule (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0017)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+:folio: 0037
+:page: Plate XVII
+:unit: 03_ionic/plate_17_arcade_pedestal
+:title: Plate XVII — Ionic Arcade With Pedestal
+:language: it
+
+.. rubric:: Testo inciso (Tavola XVII)
+
+Nei portici o logge d'ordine Ionico con piedestalli l'intera altezza si divide in parti ``28 1/2``, essendo il piedestallo con i suoi ornamenti alto moduli 6 (terza parte della colonna di 18 moduli). La larghezza del vano misura moduli 11, l'altezza moduli 22, e la larghezza dei pilastri moduli 4 (``1 + 2 + 1``).
+
+.. rubric:: Nomenclatura incisa
+
+- ``A``: *Prothiride*, detta volgarmente *Mensola* ouero *cartella* (chiave d'arco a voluta).

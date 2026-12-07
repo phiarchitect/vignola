@@ -1,0 +1,19 @@
+{
+  "folio": "0019",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0019.g1.png",
+      "type": "engraving",
+      "bbox": [
+        58,
+        70,
+        1706,
+        2726
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate VIII \u2014 Tuscan Capital & Entablature (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0019)"
+    }
+  ]
+}

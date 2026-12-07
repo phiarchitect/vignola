@@ -1,0 +1,19 @@
+{
+  "folio": "0009",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0009.g1.png",
+      "type": "engraving",
+      "bbox": [
+        67,
+        139,
+        1706,
+        2733
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate III \u2014 Dedication to Cardinal Farnese & Preface (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0009)"
+    }
+  ]
+}

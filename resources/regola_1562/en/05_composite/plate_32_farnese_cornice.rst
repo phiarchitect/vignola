@@ -1,0 +1,3 @@
+This crowning cornice — which I have repeatedly built as the termination of palazzo facades and found most pleasing — though of my own invention, I deemed fitting to place at the close of this little work for the benefit of any who wish to employ it. Its proportion to the elevation is fixed by dividing the entire facade height into **eleven equal parts**: one part goes to the cornice and the remaining ten to the facade below. Every molding projection, coffered soffit, and rusticated corner quoin (alternating ``24`` and ``16`` parts wide by ``12`` parts high) is given by the numerals.
+
+*Inscribed Farnese frieze emblems:* The oak-and-target motto ``BALL' HOUTŌS`` (*Shoot thus!*) and the Farnese ship ``PARAPLŌSOMEN`` (*We shall sail past*).

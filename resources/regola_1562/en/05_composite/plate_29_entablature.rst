@@ -1,0 +1,1 @@
+This Composite entablature — architrave (``1 1/2 M``), sculpted frieze (``1 1/2 M``), and bold denticular cornice (``2 M``, projection ``2 M``) above the ``2 1/3 M`` capital — is gathered from Roman antiquities and reduced to the exact 5-module entablature canon of the Corinthian, with every molding height and soffit return dimensioned in 18ths of a module.

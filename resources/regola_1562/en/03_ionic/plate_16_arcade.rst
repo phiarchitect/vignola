@@ -1,0 +1,1 @@
+For Ionic arcades or loggias without pedestals, make the piers 3 modules wide and the clear arch opening ``8 1/2 M`` wide by ``17 M`` high — keeping the exact double-square (1:2) arch proportion firmly in all such works unless grave necessity compels otherwise.

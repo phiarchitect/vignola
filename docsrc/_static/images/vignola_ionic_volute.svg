@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" data-coord-space="math" data-graphic-id="vignola-ionic-volute" viewBox="0 0 520 520" width="520" height="520" role="img" aria-label="Vignola Plate XX Twelve-Center Ionic Volute Spiral Construction">
+  <style>
+    .svg-bg { fill: var(--geom-bg, #12151c); }
+    .spiral { stroke: var(--geom-accent, #e0a82e); stroke-width: 2.2; fill: none; }
+    .guide { stroke: var(--geom-fg, #9fb0c8); stroke-width: 1; stroke-dasharray: 4 3; fill: none; }
+    .eye { fill: var(--geom-accent, #e0a82e); fill-opacity: 0.25; stroke: var(--geom-fg, #f0eadc); stroke-width: 1.4; }
+    .pt { fill: var(--geom-fg, #f0eadc); }
+    .lbl { font-family: Georgia, serif; fill: var(--geom-fg, #f0eadc); font-size: 13px; }
+    .sub { font-family: monospace; fill: var(--geom-fg, #a7b3c6); font-size: 10.5px; }
+    @media (prefers-color-scheme: light) {
+      .svg-bg { fill: var(--geom-bg, #f8f6f1); }
+      .spiral { stroke: var(--geom-accent, #b8860b); }
+      .guide, .eye { stroke: var(--geom-fg, #1d2430); }
+      .pt, .lbl, .sub { fill: var(--geom-fg, #1d2430); }
+    }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 -5 L 0 5" stroke="var(--geom-assert, #2e8b57)" stroke-width="1.6"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M -2 -5 L -2 5 M 2 -5 L 2 5" stroke="var(--geom-assert, #2e8b57)" stroke-width="1.4"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M -3 -5 L -3 5 M 0 -5 L 0 5 M 3 -5 L 3 5" stroke="var(--geom-assert, #2e8b57)" stroke-width="1.3"/>
+    </marker>
+  </defs>
+  <rect class="svg-bg" x="0" y="0" width="520" height="520"/>
+  <g data-layer="graphics" id="graphics">
+    <circle class="eye" data-ref="( O E )" cx="260.00" cy="278.00" r="20.00"/>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;"/>
+  <g data-layer="elements" id="elements">
+    <path class="guide" data-ref="[ H1 H2 ]" d="M 40.00 278.00 L 260.00 278.00 L 480.00 278.00"/>
+    <path class="guide" data-ref="[ V1 V2 ]" d="M 260.00 70.00 L 260.00 275.00 L 260.00 480.00"/>
+    <path class="spiral" data-ref="( C1 P1 )" d="M 260.00 88.00 A 180.00 180.00 0 0 1 440.00 268.00"/>
+    <path class="spiral" data-ref="( C2 P2 )" d="M 440.00 268.00 A 170.00 170.00 0 0 1 270.00 438.00"/>
+    <path class="spiral" data-ref="( C3 P3 )" d="M 270.00 438.00 A 160.00 160.00 0 0 1 110.00 278.00"/>
+    <path class="spiral" data-ref="( C4 P4 )" d="M 110.00 278.00 A 150.00 150.00 0 0 1 260.00 128.00"/>
+    <path class="spiral" data-ref="( C5 P5 )" d="M 260.00 138.00 A 133.33 133.33 0 0 1 393.33 271.33"/>
+    <path class="spiral" data-ref="( C6 P6 )" d="M 393.33 271.33 A 126.67 126.67 0 0 1 266.67 398.00"/>
+    <path class="spiral" data-ref="( C7 P7 )" d="M 266.67 398.00 A 120.00 120.00 0 0 1 146.67 278.00"/>
+    <path class="spiral" data-ref="( C8 P8 )" d="M 146.67 278.00 A 113.33 113.33 0 0 1 260.00 164.67"/>
+    <path class="spiral" data-ref="( C9 P9 )" d="M 260.00 178.00 A 96.67 96.67 0 0 1 356.67 274.67"/>
+    <path class="spiral" data-ref="( C10 P10 )" d="M 356.67 274.67 A 93.33 93.33 0 0 1 263.33 368.00"/>
+    <path class="spiral" data-ref="( C11 P11 )" d="M 263.33 368.00 A 90.00 90.00 0 0 1 173.33 278.00"/>
+    <path class="spiral" data-ref="( C12 P12 )" d="M 173.33 278.00 A 86.67 86.67 0 0 1 260.00 191.33"/>
+  </g>
+  <g data-layer="points" id="points">
+    <circle class="pt" data-ref="O" cx="260.00" cy="278.00" r="3"/>
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="lbl" x="260" y="32" text-anchor="middle">Vignola (1562) Plate XX — Ionic Volute 12-Center Spiral</text>
+    <text class="sub" x="260" y="50" text-anchor="middle">Three Revolutions · 12 Quarter-Circle Compass Centers Inside the Eye (Occhio)</text>
+  </g>
+</svg>

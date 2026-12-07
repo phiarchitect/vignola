@@ -1,0 +1,14 @@
+:folio: 0057
+:page: Plate XXVIII
+:unit: 05_composite/plate_28_capital
+:title: Plate XXVIII — Composite Capital Plan & Elevation
+:language: it
+
+.. rubric:: Testo inciso (Tavola XXVIII)
+
+Questa pianta e profilo del capitello Composito segue il medesimo procedimento costruttivo descritto per il Corintio, con la sola variante che al posto dei caulicoli si innestano volute angolari costruite secondo la regola dell'ordine Ionico. Gli antichi Romani, unendo parte dello Ionico e parte del Corintio, composero questo capitello per raccogliere in un solo membro il meglio di entrambi.
+
+.. rubric:: Quote incise
+
+- Altezza ``Moduli 2 1/3`` (abaco ``p. 6``, campana ``Moduli 2``; due corone di foglie ``p. 12`` ciascuna, voluta ``p. 16`` / ``p. 12``)
+- Diagonale abaco ``Moduli 4`` · Sommo scapo ``parte 30`` (``Moduli 1 2/3``)

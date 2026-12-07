@@ -1,0 +1,1 @@
+Plate numbered ``XX`` at foot center; ink folio ``18`` at top right. Outer radius drops cleanly across quadrants ``p. 8``, ``p. 7``, ``p. 6``, ``p. 5`` around the ``2``-part eye. Directly drives ``render_ionic_volute_svg()`` in ``phiarchitect.vignola.models.geometry_2d``.

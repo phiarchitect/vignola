@@ -1,0 +1,14 @@
+:folio: 0065
+:page: Plate XXXII
+:unit: 05_composite/plate_32_farnese_cornice
+:title: Plate XXXII — Palazzo Farnese Crowning Cornice
+:language: it
+
+.. rubric:: Testo inciso (Tavola XXXII)
+
+Questa cornice, che ho messa più volte in opera per finimento di facciate e conosciuto che riesce molto grata, benché sia di mia invenzione non mi è parso sconvenevole porla in ultimo di questa operetta a soddisfazione di chi se ne volesse servire. La sua proporzione con la facciata è che, divisa tutta l'altezza in **parti undici**, una parte spetta alla cornice e le altre dieci alla facciata. Il resto si vede dai numeri.
+
+.. rubric:: Emblemi e quote incise
+
+- Nel fregio tra i mensoloni scanalati: impresa farnesiana della quercia con freccia e bersaglio ``ΒΑΛΛ' ΟΥΤΩΣ`` e nave farnesiana ``ΠΑΡΑΠΛΩΣΟΜΕΝ``
+- Proiettura ``Parte 32`` · Pianta riflessa del soffitto con cassettoni a losanga e bugnato d'angolo (``Parte 24`` / ``Parte 16`` alternati, corsi alti ``Parte 12``)

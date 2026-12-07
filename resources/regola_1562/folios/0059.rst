@@ -1,0 +1,15 @@
+:folio: 0059
+:page: Plate XXIX
+:unit: 05_composite/plate_29_entablature
+:title: Plate XXIX — Composite Entablature
+:language: it
+
+.. rubric:: Testo inciso (Tavola XXVIIII)
+
+Questo ordine Composito — capitello, architrave, fregio e cornice — è tratto da diversi luoghi tra le antichità di Roma e ridotto alle stesse proporzioni complessive dell'ordine Corintio, minutamente numerate in moduli e diciottesimi di modulo.
+
+.. rubric:: Quote incise
+
+- Cornice ``Moduli 2`` (proiettura ``Moduli 2`` con grandi dentelli intagliati e gola diritta)
+- Fregio ``Moduli 1 1/2`` (ornato con putti alati e girali d'acanto) · Pianta riflessa del soffitto a sinistra
+- Architrave ``Moduli 1 1/2`` (a due fasce ornate con perline e ovoli) · Capitello ``Moduli 2 1/3``

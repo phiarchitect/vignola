@@ -1,0 +1,3 @@
+To proportion the Doric order without a pedestal, divide the total elevation into 20 equal parts and take one part as the **module**, subdivided into 12 parts like the Tuscan. Assign 1 module to the base including the lower apophyge, 14 modules to the shaft proper, and 1 module to the capital (16 modules total). The entablature equals one-fourth of the column — 4 modules in all: architrave ``1 M``, frieze ``1 1/2 M``, and cornice ``1 1/2 M`` — bringing the whole elevation to 20 modules.
+
+*Inscribed dimensions:* Lower diameter ``2 M`` · Upper necking ``1 M 8 p`` (``5/3 M``) · Intercolumniation ``5 1/2 M`` (aligning triglyphs over column axes).

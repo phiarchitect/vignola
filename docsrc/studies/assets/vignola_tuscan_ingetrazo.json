@@ -1,0 +1,41 @@
+{
+  "schema": "phiarchitect.vignola.ingetrazo.v1",
+  "canon": "Vignola (1562) Regola delli cinque ordini d'architettura",
+  "order": "tuscan",
+  "module_mm": "300",
+  "total_height_mm": 6650.0,
+  "mesh_metrics": {
+    "vertices": 598,
+    "faces": 1152,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0,
+    "watertight": true
+  },
+  "ifc_assemblies": [
+    {
+      "part": "pedestal",
+      "ifc_class": "IfcFooting",
+      "height_m": "14/3"
+    },
+    {
+      "part": "base",
+      "ifc_class": "IfcColumn",
+      "height_m": "1"
+    },
+    {
+      "part": "shaft",
+      "ifc_class": "IfcColumn",
+      "height_m": "12"
+    },
+    {
+      "part": "capital",
+      "ifc_class": "IfcColumn",
+      "height_m": "1"
+    },
+    {
+      "part": "entablature",
+      "ifc_class": "IfcBeam",
+      "height_m": "7/2"
+    }
+  ]
+}

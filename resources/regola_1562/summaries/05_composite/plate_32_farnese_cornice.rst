@@ -1,0 +1,1 @@
+Plate XXXII concludes the 1562 *Regola* with Vignola's famous original Palazzo Farnese crowning cornice (exact 1:11 cornice-to-facade height ratio), rusticated quoin rhythm, and Farnese Greek mottoes.

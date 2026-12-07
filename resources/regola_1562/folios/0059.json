@@ -1,0 +1,19 @@
+{
+  "folio": "0059",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0059.g1.png",
+      "type": "engraving",
+      "bbox": [
+        58,
+        92,
+        1667,
+        2761
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Plate XXIX \u2014 Composite Entablature (Vignola, Rome, 1562 \u2014 BSB bsb10862998, f. 0059)"
+    }
+  ]
+}
