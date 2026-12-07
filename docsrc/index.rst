@@ -8,6 +8,10 @@
 Jacopo Barozzi da Vignola
 =========================
 
+.. image:: _static/medallion.svg
+   :alt: Jacopo Barozzi da Vignola Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 
