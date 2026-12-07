@@ -2,6 +2,7 @@
 :nav_title: Doric Order
 :breadcrumb_title: Doric Order
 :title: Doric Order — 3D Component Study (Plates IX–XIV)
+:featured_image: /_static/images/vignola_3d_doric.png
 :card_image: /_static/images/vignola_3d_doric.png
 :excerpt: All 9 individually watertight 3D architectural components of Vignola's Doric Order (25 1/3 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.
 

@@ -5,6 +5,7 @@
 :folios: regola_1562:0033
 :excerpt: Plate XV introduces the finer 18-part module for the Ionic colonnade (22 1/2 M total: 18 M column + 4 1/2 M entablature, intercolumniation 4 1/2 M).
 :canonical_id: Plate XV
+:featured_image: 0033.g1.png
 :card_image: 0033.g1.png
 :media_style: dark-plate
 

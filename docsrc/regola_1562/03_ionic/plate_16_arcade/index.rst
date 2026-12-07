@@ -5,6 +5,7 @@
 :folios: regola_1562:0035
 :excerpt: Plate XVI proportions the pedestal-free Ionic arcade on an 11 1/2-module bay (3 M piers framing an exact 1:2 opening of 8 1/2 × 17 M).
 :canonical_id: Plate XVI
+:featured_image: 0035.g1.png
 :card_image: 0035.g1.png
 :media_style: dark-plate
 

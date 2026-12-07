@@ -5,6 +5,7 @@
 :folios: regola_1562:0053
 :excerpt: Plate XXVI codifies Vignola's 5-module Corinthian entablature synthesized from the Pantheon and Temple of Castor and Pollux, aligning modillions, dentils, ovoli, and reflected soffit coffers on exact vertical axes.
 :canonical_id: Plate XXVI
+:featured_image: 0053.g1.png
 :card_image: 0053.g1.png
 :media_style: dark-plate
 

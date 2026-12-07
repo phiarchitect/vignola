@@ -4,6 +4,9 @@
 :title: IV. The Corinthian Order
 :tracks: English: index | Summary: summary
 :excerpt: Plates XXI–XXVI (Plate XXIV wanting in witness): 20-module column, 5-module entablature, 7-module pedestal (32 modules total), geometric capital projection, and modillion cornice from the Pantheon and Roman Forum.
+:card_image: plate_25_capital/0051.g1.png
+:featured_image: plate_25_capital/0051.g1.png
+:media_style: dark-plate
 
 IV. The Corinthian Order
 ========================

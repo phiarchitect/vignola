@@ -5,6 +5,7 @@
 :folios: regola_1562:0057
 :excerpt: Plate XXVIII constructs the 2 1/3-module Composite capital in orthographic plan and elevation, marrying the Corinthian two-tier acanthus bell with diagonal Ionic volutes.
 :canonical_id: Plate XXVIII
+:featured_image: 0057.g1.png
 :card_image: 0057.g1.png
 :media_style: dark-plate
 

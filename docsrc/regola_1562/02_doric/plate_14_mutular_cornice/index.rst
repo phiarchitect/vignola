@@ -5,6 +5,7 @@
 :folios: regola_1562:0031
 :excerpt: Plate XIV offers Vignola's alternate Roman mutular Doric entablature and enriched echinus capital, complete with reflected soffit plan (36 guttae per mutule) and glossary keys ``A``–``C``.
 :canonical_id: Plate XIV
+:featured_image: 0031.g1.png
 :card_image: 0031.g1.png
 :media_style: dark-plate
 

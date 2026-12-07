@@ -5,6 +5,7 @@
 :folios: regola_1562:0019
 :excerpt: Plate VIII provides full-scale Tuscan capital and entablature profiles with exact vertical heights and horizontal projections in 12ths of a module, plus the Roman molding lexicon ``A``–``R``.
 :canonical_id: Plate VIII
+:featured_image: 0019.g1.png
 :card_image: 0019.g1.png
 :media_style: dark-plate
 

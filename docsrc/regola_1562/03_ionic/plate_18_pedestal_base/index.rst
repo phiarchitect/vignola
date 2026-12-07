@@ -5,6 +5,7 @@
 :folios: regola_1562:0039
 :excerpt: Plate XVIII details the 6-module Ionic pedestal, Vitruvian double-scotia Ionic base (``A``–``C``), and 1-module arch impost in 18ths of a module.
 :canonical_id: Plate XVIII
+:featured_image: 0039.g1.png
 :card_image: 0039.g1.png
 :media_style: dark-plate
 

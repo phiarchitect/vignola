@@ -2,6 +2,7 @@
 :nav_title: Tuscan Order
 :breadcrumb_title: Tuscan Order
 :title: Tuscan Order — 3D Component Study (Plates IV–VIII)
+:featured_image: /_static/images/vignola_3d_tuscan.png
 :card_image: /_static/images/vignola_3d_tuscan.png
 :excerpt: All 9 individually watertight 3D architectural components of Vignola's Tuscan Order (22 1/6 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.
 

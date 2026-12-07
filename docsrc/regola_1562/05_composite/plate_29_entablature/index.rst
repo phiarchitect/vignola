@@ -5,6 +5,7 @@
 :folios: regola_1562:0059
 :excerpt: Plate XXIX details the 5-module Composite entablature (two-fascia architrave, putti-and-scroll frieze, bold denticular cornice, and reflected soffit) paired with the full Composite capital.
 :canonical_id: Plate XXIX
+:featured_image: 0059.g1.png
 :card_image: 0059.g1.png
 :media_style: dark-plate
 

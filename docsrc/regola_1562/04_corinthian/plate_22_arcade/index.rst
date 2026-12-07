@@ -5,6 +5,7 @@
 :folios: regola_1562:0047
 :excerpt: Plate XXII proportions the pedestal-free Corinthian arcade on a 12-module bay (9 × 18 M double-square arch opening, 3 M piers).
 :canonical_id: Plate XXII
+:featured_image: 0047.g1.png
 :card_image: 0047.g1.png
 :media_style: dark-plate
 

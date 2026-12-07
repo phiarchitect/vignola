@@ -5,6 +5,7 @@
 :folios: regola_1562:0029
 :excerpt: Plate XIII documents Vignola's canonical denticular Doric capital and entablature directly from Rome's Theatre of Marcellus, including reflected soffit coffers and glossary terms ``A``–``G``.
 :canonical_id: Plate XIII
+:featured_image: 0029.g1.png
 :card_image: 0029.g1.png
 :media_style: dark-plate
 

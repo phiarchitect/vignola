@@ -2,6 +2,7 @@
 :nav_title: Composite Order
 :breadcrumb_title: Composite Order
 :title: Composite Order — 3D Component Study (Plates XXVII–XXXII)
+:featured_image: /_static/images/vignola_3d_composite.png
 :card_image: /_static/images/vignola_3d_composite.png
 :excerpt: All 9 individually watertight 3D architectural components of Vignola's Composite Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.
 

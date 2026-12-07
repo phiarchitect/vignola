@@ -5,6 +5,7 @@
 :folios: regola_1562:0009
 :excerpt: Plate III carries Vignola's dedication to Cardinal Farnese and his methodological manifesto: all five orders are grounded on measured Roman monuments, unified by simple rational numbers analogous to musical harmony, and 
 :canonical_id: Plate III
+:featured_image: 0009.g1.png
 :card_image: 0009.g1.png
 :media_style: dark-plate
 

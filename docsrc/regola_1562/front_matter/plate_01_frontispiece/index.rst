@@ -5,6 +5,7 @@
 :folios: regola_1562:0005
 :excerpt: Engraved architectural portrait frontispiece (Plate I) framing Vignola with dividers inside a Composite tabernacle crowned by the Farnese coat of arms and two suspended rhombicuboctahedral lanterns.
 :canonical_id: Plate I
+:featured_image: 0005.g1.png
 :card_image: 0005.g1.png
 :media_style: dark-plate
 
