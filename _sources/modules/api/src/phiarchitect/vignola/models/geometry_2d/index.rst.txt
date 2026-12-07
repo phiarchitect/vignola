@@ -1,0 +1,160 @@
+src.phiarchitect.vignola.models.geometry_2d
+===========================================
+
+.. py:module:: src.phiarchitect.vignola.models.geometry_2d
+
+.. autoapi-nested-parse::
+
+   Exact-rational 2D geometric models and .euclid-graphic SVG plates for Vignola (1562).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.geometry_2d.VIGNOLA_ORDERS
+   src.phiarchitect.vignola.models.geometry_2d.IONIC_VOLUTE_CENTERS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.geometry_2d.VignolaOrderSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.geometry_2d.entasis_profile
+   src.phiarchitect.vignola.models.geometry_2d.ionic_volute_arcs
+   src.phiarchitect.vignola.models.geometry_2d.render_vignola_entasis_svg
+   src.phiarchitect.vignola.models.geometry_2d.render_ionic_volute_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: VignolaOrderSpec
+
+   Exact modular heights (in module M = lower shaft radius) from Vignola (1562).
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_title
+      :type:  str
+
+
+   .. py:attribute:: parts_per_module
+      :type:  int
+
+
+   .. py:attribute:: pedestal_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: base_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: shaft_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: capital_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: frieze_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_radius_m
+      :type:  fractions.Fraction
+
+
+   .. py:property:: column_m
+      :type: fractions.Fraction
+
+
+      Total column height in modules M.
+
+
+   .. py:property:: entablature_m
+      :type: fractions.Fraction
+
+
+      Total entablature height in modules M.
+
+
+   .. py:property:: total_m
+      :type: fractions.Fraction
+
+
+      Total height (pedestal + column + entablature) in modules M.
+
+
+.. py:data:: VIGNOLA_ORDERS
+   :type:  dict[str, VignolaOrderSpec]
+
+.. py:data:: IONIC_VOLUTE_CENTERS
+   :type:  tuple[tuple[int, fractions.Fraction, fractions.Fraction, fractions.Fraction], ...]
+
+.. py:function:: entasis_profile(order_slug: str, samples: int = 12) -> list[tuple[fractions.Fraction, fractions.Fraction]]
+
+   Compute exact rational ``(radius_M, height_M)`` shaft stations for Vignola's entasis law.
+
+   Lower third rises strictly cylindrically at radius ``1M``; upper two-thirds diminish
+   smoothly along Vignola's rational parabolic curve to ``5/6 M`` at the astragal necking.
+
+   :param order_slug: Order key (``"tuscan"`` through ``"composite"``).
+   :param samples: Number of uniform vertical intervals (must be >= 3).
+
+   :returns: List of exact ``(radius_M, z_M)`` pairs from base ``z = 0`` to necking ``z = shaft_m``.
+
+   :raises ValueError: If ``order_slug`` is unknown or ``samples < 3``.
+
+
+.. py:function:: ionic_volute_arcs() -> list[dict[str, fractions.Fraction]]
+
+   Return the twelve compass-constructed quarter-circle arc descriptors of Vignola Plate XX.
+
+   :returns: List of dictionaries with exact ``index``, ``cx``, ``cy``, and ``radius`` in eye units.
+
+
+.. py:function:: render_vignola_entasis_svg(order_slug: str = 'corinthian') -> str
+
+   Render Vignola Plate XXXI entasis construction as a 5-layer ``.euclid-graphic`` SVG.
+
+   :param order_slug: Classical order key (default ``"corinthian"``).
+
+   :returns: XML-valid interactive ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: render_ionic_volute_svg() -> str
+
+   Render Vignola Plate XX Ionic volute 12-center spiral as an ``.euclid-graphic`` SVG.
+
+   :returns: XML-valid interactive ``.euclid-graphic`` SVG string.
+
+

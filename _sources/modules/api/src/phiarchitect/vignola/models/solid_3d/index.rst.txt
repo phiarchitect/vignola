@@ -1,0 +1,116 @@
+src.phiarchitect.vignola.models.solid_3d
+========================================
+
+.. py:module:: src.phiarchitect.vignola.models.solid_3d
+
+.. autoapi-nested-parse::
+
+   Watertight 3D parametric solid models for Vignola's Five Orders (IngeTrazo & FreeCAD).
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.solid_3d.OrderMesh3D
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.solid_3d.verify_watertight
+   src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d
+   src.phiarchitect.vignola.models.solid_3d.export_obj
+   src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec
+   src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec
+
+
+Module Contents
+---------------
+
+.. py:class:: OrderMesh3D
+
+   Closed 2-manifold 3D mesh of a complete classical order (pedestal + column + entablature).
+
+
+   .. py:attribute:: order_slug
+      :type:  str
+
+
+   .. py:attribute:: module_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[tuple[float, float, float], ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[tuple[int, int, int], ...]
+
+
+   .. py:attribute:: part_groups
+      :type:  dict[str, tuple[int, int]]
+
+
+.. py:function:: verify_watertight(mesh: OrderMesh3D) -> tuple[int, int]
+
+   Verify exact 2-manifold watertightness by counting directed half-edges.
+
+   A closed oriented manifold mesh has ``unpaired_edges == 0`` (every directed half-edge
+   ``(u, v)`` appears once and is paired with exactly one opposite twin ``(v, u)``).
+
+   :param mesh: Built :class:`OrderMesh3D` solid.
+
+   :returns: ``(unpaired_edge_count, non_manifold_edge_count)`` — ``(0, 0)`` certifies watertightness.
+
+
+.. py:function:: build_order_mesh_3d(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1), radial_segments: int = 24) -> OrderMesh3D
+
+   Build a watertight 3D solid mesh of a complete Vignola classical order (in meters).
+
+   Constructs five closed manifold sub-solids stacked along ``+Z``:
+   pedestal (square stepped), Attic/Tuscan column base (plinth + revolved torus),
+   entasis shaft (revolved exact Vignola curve), capital (revolved bell + square abacus),
+   and entablature (architrave + frieze + projecting cornice).
+
+   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters.
+   :param radial_segments: Circumferential facets on revolved solids (default ``24``).
+
+   :returns: Watertight :class:`OrderMesh3D` instance (guaranteed ``unpaired == 0``).
+
+
+.. py:function:: export_obj(mesh: OrderMesh3D) -> str
+
+   Serialize an :class:`OrderMesh3D` to Wavefront ``.obj`` text with named groups.
+
+   :param mesh: Built 3D order mesh.
+
+   :returns: Wavefront OBJ string.
+
+
+.. py:function:: export_ingetrazo_scene_spec(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Emit a deterministic IngeTrazo BIM / IFC & WebGL2 scene descriptor.
+
+   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters.
+
+   :returns: JSON-serializable IngeTrazo/IFC assembly descriptor with manifold verification metrics.
+
+
+.. py:function:: export_freecad_profile_spec(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Emit exact rational revolve/extrude coordinates consumable by ``phi-WORKS/maker`` FreeCAD.
+
+   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters.
+
+   :returns: JSON-serializable parametric FreeCAD profile specification in millimeters.
+
+

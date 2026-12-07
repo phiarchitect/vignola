@@ -1,0 +1,42 @@
+src.phiarchitect.vignola.app
+============================
+
+.. py:module:: src.phiarchitect.vignola.app
+
+.. autoapi-nested-parse::
+
+   Command-line interface for Vignola's *Regola* (1562) codex and 2D/3D parametric models.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.app.run
+   src.phiarchitect.vignola.app.main
+
+
+Module Contents
+---------------
+
+.. py:function:: run(order: str = 'corinthian', module_mm: int = 300) -> dict[str, Any]
+
+   Build exact 2D/3D Vignola parametric metrics for one classical order.
+
+   :param order: Order slug (``"tuscan"`` through ``"composite"``).
+   :param module_mm: Lower column shaft radius ``M`` in millimeters.
+
+   :returns: Dictionary summarizing exact rational ratios and watertight 3D mesh metrics.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for inspecting Vignola proportions and exporting 2D/3D models.
+
+   :param argv: Optional argument list.
+
+   :returns: Zero exit status on success.
+
+

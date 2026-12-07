@@ -1,0 +1,56 @@
+src.phiarchitect.vignola.assemble
+=================================
+
+.. py:module:: src.phiarchitect.vignola.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Digital Scriptorium assembler for Vignola's *Regola* (1562).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.assemble.EDITION_SLUG
+   src.phiarchitect.vignola.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.assemble.assemble_edition
+   src.phiarchitect.vignola.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'regola_1562'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'regola_1562'
+
+
+.. py:function:: assemble_edition(repo_root: str | pathlib.Path, *, write: bool = True, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically compile ``docsrc/regola_1562/`` from ``resources/regola_1562/``.
+
+   :param repo_root: Repository root directory.
+   :param write: When False, run in dry-run check mode without mutating files.
+   :param notes_only: When True, update only ``notes.rst`` files.
+
+   :returns: Structured assembly and audit report dictionary.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for Vignola Book Codex assembly.
+
+

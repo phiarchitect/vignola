@@ -1,0 +1,298 @@
+src.phiarchitect.vignola
+========================
+
+.. py:module:: src.phiarchitect.vignola
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``phiarchitect.vignola``.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/phiarchitect/vignola/__main__/index
+   /modules/api/src/phiarchitect/vignola/app/index
+   /modules/api/src/phiarchitect/vignola/assemble/index
+   /modules/api/src/phiarchitect/vignola/models/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.IONIC_VOLUTE_CENTERS
+   src.phiarchitect.vignola.VIGNOLA_ORDERS
+   src.phiarchitect.vignola.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.OrderMesh3D
+   src.phiarchitect.vignola.VignolaOrderSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.main
+   src.phiarchitect.vignola.run
+   src.phiarchitect.vignola.assemble_edition
+   src.phiarchitect.vignola.build_order_mesh_3d
+   src.phiarchitect.vignola.entasis_profile
+   src.phiarchitect.vignola.export_freecad_profile_spec
+   src.phiarchitect.vignola.export_ingetrazo_scene_spec
+   src.phiarchitect.vignola.export_obj
+   src.phiarchitect.vignola.ionic_volute_arcs
+   src.phiarchitect.vignola.render_ionic_volute_svg
+   src.phiarchitect.vignola.render_vignola_entasis_svg
+   src.phiarchitect.vignola.verify_watertight
+
+
+Package Contents
+----------------
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for inspecting Vignola proportions and exporting 2D/3D models.
+
+   :param argv: Optional argument list.
+
+   :returns: Zero exit status on success.
+
+
+.. py:function:: run(order: str = 'corinthian', module_mm: int = 300) -> dict[str, Any]
+
+   Build exact 2D/3D Vignola parametric metrics for one classical order.
+
+   :param order: Order slug (``"tuscan"`` through ``"composite"``).
+   :param module_mm: Lower column shaft radius ``M`` in millimeters.
+
+   :returns: Dictionary summarizing exact rational ratios and watertight 3D mesh metrics.
+
+
+.. py:function:: assemble_edition(repo_root: str | pathlib.Path, *, write: bool = True, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically compile ``docsrc/regola_1562/`` from ``resources/regola_1562/``.
+
+   :param repo_root: Repository root directory.
+   :param write: When False, run in dry-run check mode without mutating files.
+   :param notes_only: When True, update only ``notes.rst`` files.
+
+   :returns: Structured assembly and audit report dictionary.
+
+
+.. py:data:: IONIC_VOLUTE_CENTERS
+   :type:  tuple[tuple[int, fractions.Fraction, fractions.Fraction, fractions.Fraction], ...]
+
+.. py:data:: VIGNOLA_ORDERS
+   :type:  dict[str, VignolaOrderSpec]
+
+.. py:class:: OrderMesh3D
+
+   Closed 2-manifold 3D mesh of a complete classical order (pedestal + column + entablature).
+
+
+   .. py:attribute:: order_slug
+      :type:  str
+
+
+   .. py:attribute:: module_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[tuple[float, float, float], ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[tuple[int, int, int], ...]
+
+
+   .. py:attribute:: part_groups
+      :type:  dict[str, tuple[int, int]]
+
+
+.. py:class:: VignolaOrderSpec
+
+   Exact modular heights (in module M = lower shaft radius) from Vignola (1562).
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_title
+      :type:  str
+
+
+   .. py:attribute:: parts_per_module
+      :type:  int
+
+
+   .. py:attribute:: pedestal_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: base_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: shaft_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: capital_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: frieze_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_radius_m
+      :type:  fractions.Fraction
+
+
+   .. py:property:: column_m
+      :type: fractions.Fraction
+
+
+      Total column height in modules M.
+
+
+   .. py:property:: entablature_m
+      :type: fractions.Fraction
+
+
+      Total entablature height in modules M.
+
+
+   .. py:property:: total_m
+      :type: fractions.Fraction
+
+
+      Total height (pedestal + column + entablature) in modules M.
+
+
+.. py:function:: build_order_mesh_3d(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1), radial_segments: int = 24) -> OrderMesh3D
+
+   Build a watertight 3D solid mesh of a complete Vignola classical order (in meters).
+
+   Constructs five closed manifold sub-solids stacked along ``+Z``:
+   pedestal (square stepped), Attic/Tuscan column base (plinth + revolved torus),
+   entasis shaft (revolved exact Vignola curve), capital (revolved bell + square abacus),
+   and entablature (architrave + frieze + projecting cornice).
+
+   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters.
+   :param radial_segments: Circumferential facets on revolved solids (default ``24``).
+
+   :returns: Watertight :class:`OrderMesh3D` instance (guaranteed ``unpaired == 0``).
+
+
+.. py:function:: entasis_profile(order_slug: str, samples: int = 12) -> list[tuple[fractions.Fraction, fractions.Fraction]]
+
+   Compute exact rational ``(radius_M, height_M)`` shaft stations for Vignola's entasis law.
+
+   Lower third rises strictly cylindrically at radius ``1M``; upper two-thirds diminish
+   smoothly along Vignola's rational parabolic curve to ``5/6 M`` at the astragal necking.
+
+   :param order_slug: Order key (``"tuscan"`` through ``"composite"``).
+   :param samples: Number of uniform vertical intervals (must be >= 3).
+
+   :returns: List of exact ``(radius_M, z_M)`` pairs from base ``z = 0`` to necking ``z = shaft_m``.
+
+   :raises ValueError: If ``order_slug`` is unknown or ``samples < 3``.
+
+
+.. py:function:: export_freecad_profile_spec(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Emit exact rational revolve/extrude coordinates consumable by ``phi-WORKS/maker`` FreeCAD.
+
+   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters.
+
+   :returns: JSON-serializable parametric FreeCAD profile specification in millimeters.
+
+
+.. py:function:: export_ingetrazo_scene_spec(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Emit a deterministic IngeTrazo BIM / IFC & WebGL2 scene descriptor.
+
+   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters.
+
+   :returns: JSON-serializable IngeTrazo/IFC assembly descriptor with manifold verification metrics.
+
+
+.. py:function:: export_obj(mesh: OrderMesh3D) -> str
+
+   Serialize an :class:`OrderMesh3D` to Wavefront ``.obj`` text with named groups.
+
+   :param mesh: Built 3D order mesh.
+
+   :returns: Wavefront OBJ string.
+
+
+.. py:function:: ionic_volute_arcs() -> list[dict[str, fractions.Fraction]]
+
+   Return the twelve compass-constructed quarter-circle arc descriptors of Vignola Plate XX.
+
+   :returns: List of dictionaries with exact ``index``, ``cx``, ``cy``, and ``radius`` in eye units.
+
+
+.. py:function:: render_ionic_volute_svg() -> str
+
+   Render Vignola Plate XX Ionic volute 12-center spiral as an ``.euclid-graphic`` SVG.
+
+   :returns: XML-valid interactive ``.euclid-graphic`` SVG string.
+
+
+.. py:function:: render_vignola_entasis_svg(order_slug: str = 'corinthian') -> str
+
+   Render Vignola Plate XXXI entasis construction as a 5-layer ``.euclid-graphic`` SVG.
+
+   :param order_slug: Classical order key (default ``"corinthian"``).
+
+   :returns: XML-valid interactive ``.euclid-graphic`` SVG string with zero inline ``<script>``.
+
+
+.. py:function:: verify_watertight(mesh: OrderMesh3D) -> tuple[int, int]
+
+   Verify exact 2-manifold watertightness by counting directed half-edges.
+
+   A closed oriented manifold mesh has ``unpaired_edges == 0`` (every directed half-edge
+   ``(u, v)`` appears once and is paired with exactly one opposite twin ``(v, u)``).
+
+   :param mesh: Built :class:`OrderMesh3D` solid.
+
+   :returns: ``(unpaired_edge_count, non_manifold_edge_count)`` — ``(0, 0)`` certifies watertightness.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+
