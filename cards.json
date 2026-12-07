@@ -104,8 +104,8 @@
       "description": "A Digital Scriptorium Book Codex and parametric 2D/3D modeling archive for Jacopo Barozzi da Vignola’s Regola delli cinque ordini d’architettura (Rome, 1562), captured from the lifetime Roman copperplate exemplar at Bayerische…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_entasis_corinthian.svg",
-      "image_alt": "Vignola Plate XXXI Entasis Construction (Corinthian Order)"
+      "image": "https://phiarchitect.github.io/vignola/_images/vignola_five_orders_3d.png",
+      "image_alt": "All Five Vignola Classical Orders Modeled in Component 3D"
     },
     "log/26.339-000000/index": {
       "id": "log/26.339-000000/index",
@@ -209,10 +209,34 @@
       "title": "src.phiarchitect.vignola.models",
       "url": "https://phiarchitect.github.io/vignola/modules/api/src/phiarchitect/vignola/models/",
       "kicker": "phiarchitect • vignola",
-      "description": "Exact 2D geometric constructions and watertight 3D solid models for Vignola’s Five Orders.",
+      "description": "Executable 2D exact-rational and 3D component solid models for Vignola (1562).",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image_alt": "src.phiarchitect.vignola.models"
+    },
+    "modules/api/src/phiarchitect/vignola/models/mesh_primitives/index": {
+      "id": "modules/api/src/phiarchitect/vignola/models/mesh_primitives/index",
+      "docname": "modules/api/src/phiarchitect/vignola/models/mesh_primitives/index",
+      "type": "article",
+      "title": "src.phiarchitect.vignola.models.mesh_primitives",
+      "url": "https://phiarchitect.github.io/vignola/modules/api/src/phiarchitect/vignola/models/mesh_primitives/",
+      "kicker": "phiarchitect • vignola",
+      "description": "Watertight 2-manifold 3D architectural modeling primitives for classical orders.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image_alt": "src.phiarchitect.vignola.models.mesh_primitives"
+    },
+    "modules/api/src/phiarchitect/vignola/models/render_3d/index": {
+      "id": "modules/api/src/phiarchitect/vignola/models/render_3d/index",
+      "docname": "modules/api/src/phiarchitect/vignola/models/render_3d/index",
+      "type": "article",
+      "title": "src.phiarchitect.vignola.models.render_3d",
+      "url": "https://phiarchitect.github.io/vignola/modules/api/src/phiarchitect/vignola/models/render_3d/",
+      "kicker": "phiarchitect • vignola",
+      "description": "Software Z-buffered 3D architectural studio renderer for Vignola’s Five Orders.",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image_alt": "src.phiarchitect.vignola.models.render_3d"
     },
     "modules/api/src/phiarchitect/vignola/models/solid_3d/index": {
       "id": "modules/api/src/phiarchitect/vignola/models/solid_3d/index",
@@ -221,7 +245,7 @@
       "title": "src.phiarchitect.vignola.models.solid_3d",
       "url": "https://phiarchitect.github.io/vignola/modules/api/src/phiarchitect/vignola/models/solid_3d/",
       "kicker": "phiarchitect • vignola",
-      "description": "Watertight 3D parametric solid models for Vignola’s Five Orders (IngeTrazo & FreeCAD).",
+      "description": "Order-specific watertight 3D architectural component models for Vignola’s Five Orders.",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image_alt": "src.phiarchitect.vignola.models.solid_3d"
@@ -2903,18 +2927,83 @@
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image_alt": "Archival Sources & Edition Provenance"
     },
+    "studies/composite/index": {
+      "id": "studies/composite/index",
+      "docname": "studies/composite/index",
+      "type": "article",
+      "title": "Composite Order — 3D Component Study (Plates XXVII–XXXII)",
+      "url": "https://phiarchitect.github.io/vignola/studies/composite/",
+      "kicker": "phiarchitect • vignola",
+      "description": "All 9 individually watertight 3D architectural components of Vignola’s Composite Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_composite.png",
+      "image_alt": "Composite Order — 3D Component Study (Plates XXVII–XXXII)"
+    },
+    "studies/corinthian/index": {
+      "id": "studies/corinthian/index",
+      "docname": "studies/corinthian/index",
+      "type": "article",
+      "title": "Corinthian Order — 3D Component Study (Plates XXI–XXVI)",
+      "url": "https://phiarchitect.github.io/vignola/studies/corinthian/",
+      "kicker": "phiarchitect • vignola",
+      "description": "All 9 individually watertight 3D architectural components of Vignola’s Corinthian Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_corinthian.png",
+      "image_alt": "Corinthian Order — 3D Component Study (Plates XXI–XXVI)"
+    },
+    "studies/doric/index": {
+      "id": "studies/doric/index",
+      "docname": "studies/doric/index",
+      "type": "article",
+      "title": "Doric Order — 3D Component Study (Plates IX–XIV)",
+      "url": "https://phiarchitect.github.io/vignola/studies/doric/",
+      "kicker": "phiarchitect • vignola",
+      "description": "All 9 individually watertight 3D architectural components of Vignola’s Doric Order (25 1/3 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_doric.png",
+      "image_alt": "Doric Order — 3D Component Study (Plates IX–XIV)"
+    },
     "studies/index": {
       "id": "studies/index",
       "docname": "studies/index",
       "type": "article",
-      "title": "2D & 3D Parametric Studies",
+      "title": "2D & 3D Component Studies",
       "url": "https://phiarchitect.github.io/vignola/studies/",
       "kicker": "phiarchitect • vignola",
-      "description": "Following Digital Scriptorium content/code separation, executable Python and 3D CAD models live outside the historical copperplate folios in src/phiarchitect/vignola/models/ and are demonstrated here.",
+      "description": "Following Digital Scriptorium content/code separation, executable Python geometry and 3D CAD models live outside the 1562 copperplate folios in src/phiarchitect/vignola/models/ and are explored interactively here.",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_entasis_corinthian.svg",
-      "image_alt": "Vignola Plate XXXI Entasis Construction (Corinthian Order)"
+      "image": "https://phiarchitect.github.io/vignola/_images/vignola_five_orders_3d.png",
+      "image_alt": "All Five Vignola Classical Orders Modeled in Component 3D"
+    },
+    "studies/ionic/index": {
+      "id": "studies/ionic/index",
+      "docname": "studies/ionic/index",
+      "type": "article",
+      "title": "Ionic Order — 3D Component Study (Plates XV–XX)",
+      "url": "https://phiarchitect.github.io/vignola/studies/ionic/",
+      "kicker": "phiarchitect • vignola",
+      "description": "All 9 individually watertight 3D architectural components of Vignola’s Ionic Order (28 1/2 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_ionic.png",
+      "image_alt": "Ionic Order — 3D Component Study (Plates XV–XX)"
+    },
+    "studies/tuscan/index": {
+      "id": "studies/tuscan/index",
+      "docname": "studies/tuscan/index",
+      "type": "article",
+      "title": "Tuscan Order — 3D Component Study (Plates IV–VIII)",
+      "url": "https://phiarchitect.github.io/vignola/studies/tuscan/",
+      "kicker": "phiarchitect • vignola",
+      "description": "All 9 individually watertight 3D architectural components of Vignola’s Tuscan Order (22 1/6 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_tuscan.png",
+      "image_alt": "Tuscan Order — 3D Component Study (Plates IV–VIII)"
     },
     "todos/index": {
       "id": "todos/index",

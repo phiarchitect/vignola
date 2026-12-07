@@ -5,8 +5,37 @@ src.phiarchitect.vignola.models.solid_3d
 
 .. autoapi-nested-parse::
 
-   Watertight 3D parametric solid models for Vignola's Five Orders (IngeTrazo & FreeCAD).
+   Order-specific watertight 3D architectural component models for Vignola's Five Orders.
 
+   Models **every one of Vignola's Five Orders** (Tuscan, Doric, Ionic, Corinthian, Composite)
+   as **9 individually watertight, order-specific 2-manifold 3D classical components** (45 total):
+
+   1. ``pedestal_base`` — Stepped plinth & base moldings
+   2. ``pedestal_dado`` — Monolithic or recessed-panel die
+   3. ``pedestal_cornice`` — Mitered projecting pedestal cap (*cimasa*)
+   4. ``column_base`` — Tuscan, Doric, Vignola Ionic double-scotia, or Attic-Corinthian base
+   5. ``column_shaft`` — Exact Plate XXXI entasis shaft (smooth Tuscan, 20 sharp Doric flutes,
+      or 24 filleted Ionic/Corinthian/Composite flutes)
+   6. ``column_capital`` — Order-specific sculpted capital (Tuscan ovolo, Doric annulets/rosettes,
+      Ionic Plate XX twin spiral volutes & bolsters, Corinthian 16 curved acanthus leaves + helices
+      + concave abacus, Composite acanthus + diagonal Ionic volutes + concave abacus)
+   7. ``architrave`` — Stepped fasciae (plus Doric taenia, regulae & guttae)
+   8. ``frieze`` — Monolithic, Doric 3D triglyphs & metope phiale medallions, or pulvinated Ionic
+   9. ``cornice`` — Mitered corona & cyma recta (plus Doric mutules, Ionic dentils,
+      Corinthian dentils + S-scroll modillions, Composite double-console brackets)
+
+   Exports Wavefront ``.obj``/``.mtl`` (full order + per-component), zero-dependency WebGL2 JSON
+   scene bundles (with sharp crease edges and vertical explode metadata), IngeTrazo BIM/IFC
+   descriptors, and FreeCAD ``maker`` profile specs.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.solid_3d.COMPONENT_ORDER
 
 
 Classes
@@ -14,6 +43,7 @@ Classes
 
 .. autoapisummary::
 
+   src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D
    src.phiarchitect.vignola.models.solid_3d.OrderMesh3D
 
 
@@ -23,8 +53,13 @@ Functions
 .. autoapisummary::
 
    src.phiarchitect.vignola.models.solid_3d.verify_watertight
+   src.phiarchitect.vignola.models.solid_3d.build_order_components_3d
    src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d
+   src.phiarchitect.vignola.models.solid_3d.export_component_obj
+   src.phiarchitect.vignola.models.solid_3d.export_mtl
    src.phiarchitect.vignola.models.solid_3d.export_obj
+   src.phiarchitect.vignola.models.solid_3d.export_webgl_scene_json
+   src.phiarchitect.vignola.models.solid_3d.export_five_orders_webgl_scene
    src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec
    src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec
 
@@ -32,9 +67,78 @@ Functions
 Module Contents
 ---------------
 
+.. py:data:: COMPONENT_ORDER
+   :type:  tuple[str, ...]
+   :value: ('pedestal_base', 'pedestal_dado', 'pedestal_cornice', 'column_base', 'column_shaft',...
+
+
+.. py:class:: ComponentMesh3D
+
+   Single closed 2-manifold 3D classical component within a Vignola order.
+
+
+   .. py:attribute:: order_slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_name
+      :type:  str
+
+
+   .. py:attribute:: ifc_class
+      :type:  str
+
+
+   .. py:attribute:: plate_ref
+      :type:  str
+
+
+   .. py:attribute:: height_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: z_start_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: z_end_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: module_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: color_rgb
+      :type:  tuple[float, float, float]
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.vignola.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.vignola.models.mesh_primitives.Tri, ...]
+
+
+   .. py:property:: height_mm
+      :type: float
+
+
+      Exact height of this component in millimeters.
+
+
 .. py:class:: OrderMesh3D
 
-   Closed 2-manifold 3D mesh of a complete classical order (pedestal + column + entablature).
+   Closed 2-manifold 3D mesh of a complete classical order (9 named components).
 
 
    .. py:attribute:: order_slug
@@ -46,71 +150,85 @@ Module Contents
 
 
    .. py:attribute:: vertices
-      :type:  tuple[tuple[float, float, float], ...]
+      :type:  tuple[src.phiarchitect.vignola.models.mesh_primitives.Vec3, ...]
 
 
    .. py:attribute:: faces
-      :type:  tuple[tuple[int, int, int], ...]
+      :type:  tuple[src.phiarchitect.vignola.models.mesh_primitives.Tri, ...]
 
 
    .. py:attribute:: part_groups
       :type:  dict[str, tuple[int, int]]
 
 
-.. py:function:: verify_watertight(mesh: OrderMesh3D) -> tuple[int, int]
+   .. py:attribute:: components
+      :type:  tuple[ComponentMesh3D, ...]
+      :value: ()
 
-   Verify exact 2-manifold watertightness by counting directed half-edges.
 
-   A closed oriented manifold mesh has ``unpaired_edges == 0`` (every directed half-edge
-   ``(u, v)`` appears once and is paired with exactly one opposite twin ``(v, u)``).
 
-   :param mesh: Built :class:`OrderMesh3D` solid.
+.. py:function:: verify_watertight(mesh: OrderMesh3D | ComponentMesh3D) -> tuple[int, int]
+
+   Verify exact 2-manifold watertightness of an order or individual component mesh.
+
+   :param mesh: Built :class:`OrderMesh3D` or :class:`ComponentMesh3D` solid.
 
    :returns: ``(unpaired_edge_count, non_manifold_edge_count)`` — ``(0, 0)`` certifies watertightness.
 
 
-.. py:function:: build_order_mesh_3d(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1), radial_segments: int = 24) -> OrderMesh3D
+.. py:function:: build_order_components_3d(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> tuple[ComponentMesh3D, ...]
 
-   Build a watertight 3D solid mesh of a complete Vignola classical order (in meters).
+   Build all 9 distinct watertight 3D architectural components for a Vignola classical order.
 
-   Constructs five closed manifold sub-solids stacked along ``+Z``:
-   pedestal (square stepped), Attic/Tuscan column base (plinth + revolved torus),
-   entasis shaft (revolved exact Vignola curve), capital (revolved bell + square abacus),
-   and entablature (architrave + frieze + projecting cornice).
+   :param order_slug: Order key in :data:`VIGNOLA_ORDERS`.
+   :param module_mm: Lower shaft radius ``M`` in millimeters (default ``300 mm``).
+
+   :returns: Ordered tuple of 9 :class:`ComponentMesh3D` solids stacked cleanly along ``+Z``.
+
+
+.. py:function:: build_order_mesh_3d(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1), radial_segments: int = 32) -> OrderMesh3D
+
+   Build a complete watertight 3D Vignola classical order assembling all 9 components.
 
    :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
    :param module_mm: Lower shaft radius ``M`` in millimeters.
-   :param radial_segments: Circumferential facets on revolved solids (default ``24``).
+   :param radial_segments: Kept for backward-compatible signature; moldings use 32-segment precision.
 
-   :returns: Watertight :class:`OrderMesh3D` instance (guaranteed ``unpaired == 0``).
+   :returns: Watertight :class:`OrderMesh3D` instance containing all 9 named component groups.
+
+
+.. py:function:: export_component_obj(comp: ComponentMesh3D) -> str
+
+   Serialize a single :class:`ComponentMesh3D` to standalone Wavefront ``.obj`` text.
+
+
+.. py:function:: export_mtl(order_slug: str = 'corinthian') -> str
+
+   Generate a Wavefront ``.mtl`` material library for all 9 classical components.
 
 
 .. py:function:: export_obj(mesh: OrderMesh3D) -> str
 
-   Serialize an :class:`OrderMesh3D` to Wavefront ``.obj`` text with named groups.
+   Serialize a complete 9-component :class:`OrderMesh3D` to Wavefront ``.obj`` text.
 
-   :param mesh: Built 3D order mesh.
 
-   :returns: Wavefront OBJ string.
+.. py:function:: export_webgl_scene_json(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Export a zero-dependency WebGL2 JSON bundle for all 9 components of one Vignola order.
+
+
+.. py:function:: export_five_orders_webgl_scene(module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
+
+   Export a combined WebGL2 JSON scene placing all Five Orders side by side at equal M.
 
 
 .. py:function:: export_ingetrazo_scene_spec(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
 
-   Emit a deterministic IngeTrazo BIM / IFC & WebGL2 scene descriptor.
-
-   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
-   :param module_mm: Lower shaft radius ``M`` in millimeters.
-
-   :returns: JSON-serializable IngeTrazo/IFC assembly descriptor with manifold verification metrics.
+   Emit a deterministic IngeTrazo BIM / IFC descriptor covering all 9 components.
 
 
 .. py:function:: export_freecad_profile_spec(order_slug: str = 'corinthian', module_mm: fractions.Fraction = Fraction(300, 1)) -> dict[str, Any]
 
    Emit exact rational revolve/extrude coordinates consumable by ``phi-WORKS/maker`` FreeCAD.
-
-   :param order_slug: Order slug in :data:`VIGNOLA_ORDERS`.
-   :param module_mm: Lower shaft radius ``M`` in millimeters.
-
-   :returns: JSON-serializable parametric FreeCAD profile specification in millimeters.
 
 

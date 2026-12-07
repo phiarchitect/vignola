@@ -1,0 +1,50 @@
+src.phiarchitect.vignola.models.render_3d
+=========================================
+
+.. py:module:: src.phiarchitect.vignola.models.render_3d
+
+.. autoapi-nested-parse::
+
+   Software Z-buffered 3D architectural studio renderer for Vignola's Five Orders.
+
+   Renders crisp anti-aliased orthographic and 3/4 perspective architectural studio views
+   (warm travertine shading, directional key/fill/rim lighting, and sharp crease-edge ink lines)
+   directly from the watertight :class:`ComponentMesh3D` solids into PNG images for static
+   documentation, EPUB, and social cards.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.render_3d.render_five_orders_lineup_png
+   src.phiarchitect.vignola.models.render_3d.render_capitals_compare_png
+   src.phiarchitect.vignola.models.render_3d.render_order_triptych_png
+   src.phiarchitect.vignola.models.render_3d.render_all_3d_studio_plates
+
+
+Module Contents
+---------------
+
+.. py:function:: render_five_orders_lineup_png(out_path: pathlib.Path, module_mm: fractions.Fraction = Fraction(300, 1)) -> pathlib.Path
+
+   Render all Five Vignola Orders standing side-by-side in 3D at equal module ``M``.
+
+
+.. py:function:: render_capitals_compare_png(out_path: pathlib.Path, module_mm: fractions.Fraction = Fraction(300, 1)) -> pathlib.Path
+
+   Render side-by-side 3D close-ups of all 5 sculpted Capitals + Entablatures.
+
+
+.. py:function:: render_order_triptych_png(order_slug: str, out_path: pathlib.Path, module_mm: fractions.Fraction = Fraction(300, 1)) -> pathlib.Path
+
+   Render a 3-panel 3D study plate: Assembled, Exploded 9-Part, and Upper/Lower Details.
+
+
+.. py:function:: render_all_3d_studio_plates(img_dir: pathlib.Path, module_mm: fractions.Fraction = Fraction(300, 1)) -> list[pathlib.Path]
+
+   Render all 7 studio 3D PNG plates (lineup, capitals compare, and 5 order sheets).
+
+

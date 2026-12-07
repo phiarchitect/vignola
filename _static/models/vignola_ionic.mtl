@@ -1,0 +1,54 @@
+# Vignola (1562) Ionic Order Architectural Materials
+newmtl pedestal_base
+Ka 0.190 0.180 0.163
+Kd 0.760 0.720 0.650
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl pedestal_dado
+Ka 0.207 0.198 0.180
+Kd 0.830 0.790 0.720
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl pedestal_cornice
+Ka 0.198 0.188 0.170
+Kd 0.790 0.750 0.680
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl column_base
+Ka 0.215 0.205 0.188
+Kd 0.860 0.820 0.750
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl column_shaft
+Ka 0.228 0.217 0.200
+Kd 0.910 0.870 0.800
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl column_capital
+Ka 0.220 0.203 0.168
+Kd 0.880 0.810 0.670
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl architrave
+Ka 0.210 0.200 0.182
+Kd 0.840 0.800 0.730
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl frieze
+Ka 0.200 0.188 0.168
+Kd 0.800 0.750 0.670
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl cornice
+Ka 0.217 0.207 0.190
+Kd 0.870 0.830 0.760
+Ks 0.14 0.13 0.12
+Ns 32.0

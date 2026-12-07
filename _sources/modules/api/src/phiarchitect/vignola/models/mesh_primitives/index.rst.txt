@@ -1,0 +1,148 @@
+src.phiarchitect.vignola.models.mesh_primitives
+===============================================
+
+.. py:module:: src.phiarchitect.vignola.models.mesh_primitives
+
+.. autoapi-nested-parse::
+
+   Watertight 2-manifold 3D architectural modeling primitives for classical orders.
+
+   Every primitive appends closed, outward-oriented triangle geometry certified by
+   :func:`verify_watertight` (zero unpaired directed half-edges, zero non-manifold edges).
+   All coordinate conventions follow IngeTrazo & FreeCAD: ``+Z`` up, right-handed meters.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.mesh_primitives.Vec3
+   src.phiarchitect.vignola.models.mesh_primitives.Tri
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vignola.models.mesh_primitives.verify_watertight
+   src.phiarchitect.vignola.models.mesh_primitives.append_box
+   src.phiarchitect.vignola.models.mesh_primitives.append_molded_square
+   src.phiarchitect.vignola.models.mesh_primitives.append_concave_abacus
+   src.phiarchitect.vignola.models.mesh_primitives.append_revolved_solid
+   src.phiarchitect.vignola.models.mesh_primitives.append_fluted_shaft
+   src.phiarchitect.vignola.models.mesh_primitives.append_extruded_polygon_z
+   src.phiarchitect.vignola.models.mesh_primitives.append_extruded_polygon_y
+   src.phiarchitect.vignola.models.mesh_primitives.append_cylinder_axis_y
+   src.phiarchitect.vignola.models.mesh_primitives.append_volute_scroll
+   src.phiarchitect.vignola.models.mesh_primitives.append_curved_acanthus_leaf
+   src.phiarchitect.vignola.models.mesh_primitives.compute_crease_edges
+
+
+Module Contents
+---------------
+
+.. py:data:: Vec3
+
+.. py:data:: Tri
+
+.. py:function:: verify_watertight(vertices: tuple[Vec3, ...] | list[Vec3], faces: tuple[Tri, ...] | list[Tri]) -> tuple[int, int]
+
+   Verify exact closed 2-manifold watertightness by directed half-edge pairing.
+
+   :param vertices: Sequence of 3D vertex coordinates (kept for index bounds validation).
+   :param faces: Sequence of counter-clockwise outward triangle vertex-index triples.
+
+   :returns: ``(unpaired_edges, non_manifold_edges)`` — ``(0, 0)`` certifies strict watertightness.
+
+
+.. py:function:: append_box(verts: list[Vec3], faces: list[Tri], x0: float, x1: float, y0: float, y1: float, z0: float, z1: float) -> None
+
+   Append a watertight outward-oriented axis-aligned box prism (8 verts, 12 tris).
+
+
+.. py:function:: append_molded_square(verts: list[Vec3], faces: list[Tri], profile_hz: list[tuple[float, float]], *, cx: float = 0.0, cy: float = 0.0, aspect_y: float = 1.0) -> None
+
+   Append a watertight mitered 4-sided square molding solid (pedestals, cornices, caps).
+
+   :param verts: Vertex accumulator list.
+   :param faces: Triangle accumulator list.
+   :param profile_hz: Bottom-to-top sequence of ``(half_width_x, z)`` molding stations.
+   :param cx: Center X offset.
+   :param cy: Center Y offset.
+   :param aspect_y: Ratio ``half_width_y / half_width_x`` (default ``1.0`` for square plan).
+
+
+.. py:function:: append_concave_abacus(verts: list[Vec3], faces: list[Tri], profile_hz: list[tuple[float, float]], *, concavity: float = 0.16, corner_clip: float = 0.07, samples_per_side: int = 8, cx: float = 0.0, cy: float = 0.0) -> None
+
+   Append a watertight Corinthian/Composite concave-sided molded abacus with clipped tips.
+
+
+.. py:function:: append_revolved_solid(verts: list[Vec3], faces: list[Tri], profile_rz: list[tuple[float, float]], *, segments: int = 32, cx: float = 0.0, cy: float = 0.0) -> None
+
+   Append a watertight solid of revolution around vertical axis ``(cx, cy)``.
+
+
+.. py:function:: append_fluted_shaft(verts: list[Vec3], faces: list[Tri], stations_rz: list[tuple[float, float]], *, flute_count: int = 24, sharp_arris: bool = False, flute_depth_ratio: float = 0.065, steps_per_flute: int = 4, z_flute_start: float | None = None, z_flute_end: float | None = None) -> None
+
+   Append a watertight 3D fluted entasis column shaft (20 Doric or 24 Ionic/Corinthian).
+
+   Transitions smoothly from circular lower apophyge into concave flutes and back into the
+   upper necking/astragal band so every ring maintains identical topology and watertightness.
+
+   :param verts: Vertex accumulator list.
+   :param faces: Triangle accumulator list.
+   :param stations_rz: Bottom-to-top ``(radius, z)`` shaft profile stations.
+   :param flute_count: Number of flutes (``0`` smooth, ``20`` Doric, ``24`` Ionic/Corinthian).
+   :param sharp_arris: When True, concave flutes meet at sharp Doric arrises; when False,
+                       semicircular flutes are separated by flat classical fillets (*listelli*).
+   :param flute_depth_ratio: Maximum flute radial cut depth as a fraction of local shaft radius.
+   :param steps_per_flute: Angular subdivisions per flute channel.
+   :param z_flute_start: Z elevation where flutes begin (defaults to 4% above shaft base).
+   :param z_flute_end: Z elevation where flutes terminate (defaults to 4% below shaft top).
+
+
+.. py:function:: append_extruded_polygon_z(verts: list[Vec3], faces: list[Tri], poly_xy: list[tuple[float, float]], z0: float, z1: float) -> None
+
+   Append a watertight prism extruding a star-shaped CCW polygon along ``+Z``.
+
+
+.. py:function:: append_extruded_polygon_y(verts: list[Vec3], faces: list[Tri], poly_xz: list[tuple[float, float]], y0: float, y1: float) -> None
+
+   Append a watertight prism extruding a CCW ``(x, z)`` polygon along ``+Y``.
+
+
+.. py:function:: append_cylinder_axis_y(verts: list[Vec3], faces: list[Tri], cx: float, cz: float, r0: float, r1: float, y0: float, y1: float, *, segments: int = 18) -> None
+
+   Append a watertight horizontal frustum/cylinder along the Y axis (bolsters, medallions).
+
+
+.. py:function:: append_volute_scroll(verts: list[Vec3], faces: list[Tri], *, eye_x: float, eye_z: float, y_front: float, y_back: float, outer_radius: float, side_sign: float = 1.0, segments: int = 24) -> None
+
+   Append a watertight 3D stepped spiral Ionic/Composite volute disc + carved eye boss.
+
+   Models Vignola Plate XX's decreasing-radius logarithmic scroll as a layered closed
+   solid (outer spiral cushion + stepped inner spiral ring + projecting central eye *occhio*).
+
+
+.. py:function:: append_curved_acanthus_leaf(verts: list[Vec3], faces: list[Tri], *, angle_rad: float, r_inner: float, z0: float, leaf_h: float, half_width: float, thickness: float, curl_out: float) -> None
+
+   Append a watertight 3D sculpted Corinthian/Composite acanthus leaf curving outward.
+
+   Sweeps a closed 4-vertex rectangular leaf cross-section through 6 curved vertical stations
+   from the calathus collar to a drooping overhanging scrolled tip.
+
+
+.. py:function:: compute_crease_edges(vertices: tuple[Vec3, ...] | list[Vec3], faces: tuple[Tri, ...] | list[Tri], *, angle_deg: float = 28.0) -> list[float]
+
+   Extract sharp architectural crease-edge line segments for WebGL2 wireframe/edge overlay.
+
+   :param vertices: Mesh vertex coordinates.
+   :param faces: Mesh triangle index triples.
+   :param angle_deg: Dihedral angle threshold in degrees above which an edge is drawn.
+
+   :returns: Flat list ``[x0, y0, z0, x1, y1, z1, ...]`` of crease edge endpoints.
+
+

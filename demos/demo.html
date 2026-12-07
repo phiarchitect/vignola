@@ -34,6 +34,8 @@
   <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=0159f5f3" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/vignola-3d.css?v=77e2a20a" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
 </head>
@@ -106,7 +108,7 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="demo">
         <h1>Demo<a class="headerlink" href="#demo" title="Link to this heading">¶</a></h1>
-        <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="sd">"""Generate Vignola 2D .euclid-graphic SVGs and watertight 3D IngeTrazo/FreeCAD specs."""</span>
+        <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="sd">"""Generate all Vignola 2D SVGs, 45 watertight 3D component OBJs, WebGL2 bundles, and 3D renders."""</span>
 
         <span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
 
@@ -122,44 +124,83 @@
         <span class="kn">from</span><span class="w"> </span><span class="nn">phiarchitect.vignola.models</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>  <span class="c1"># noqa: E402</span>
             <span class="n">VIGNOLA_ORDERS</span><span class="p">,</span>
             <span class="n">build_order_mesh_3d</span><span class="p">,</span>
+            <span class="n">export_component_obj</span><span class="p">,</span>
+            <span class="n">export_five_orders_webgl_scene</span><span class="p">,</span>
             <span class="n">export_freecad_profile_spec</span><span class="p">,</span>
             <span class="n">export_ingetrazo_scene_spec</span><span class="p">,</span>
+            <span class="n">export_mtl</span><span class="p">,</span>
             <span class="n">export_obj</span><span class="p">,</span>
+            <span class="n">export_webgl_scene_json</span><span class="p">,</span>
+            <span class="n">render_all_3d_studio_plates</span><span class="p">,</span>
             <span class="n">render_ionic_volute_svg</span><span class="p">,</span>
             <span class="n">render_vignola_entasis_svg</span><span class="p">,</span>
             <span class="n">verify_watertight</span><span class="p">,</span>
         <span class="p">)</span>
 
 
-        <span class="k">def</span><span class="w"> </span><span class="nf">generate_study_assets</span><span class="p">(</span><span class="n">repo_root</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">object</span><span class="p">]:</span>
-        <span class="w">    </span><span class="sd">"""Generate 2D ``.euclid-graphic`` SVGs and 3D order manifests into ``docsrc/studies/``.</span>
+        <span class="k">def</span><span class="w"> </span><span class="nf">generate_study_assets</span><span class="p">(</span>
+            <span class="n">repo_root</span><span class="p">:</span> <span class="n">Path</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">render_pngs</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">object</span><span class="p">]:</span>
+        <span class="w">    </span><span class="sd">"""Generate 2D SVGs, 45 component 3D OBJs, WebGL2 JSON bundles, and 3D studio PNG plates.</span>
 
         <span class="sd">    Args:</span>
         <span class="sd">        repo_root: Repository root directory (defaults to parent of ``demos/``).</span>
+        <span class="sd">        render_pngs: When True, render the 7 shaded 3D studio PNG plates (requires numpy &amp; Pillow).</span>
 
         <span class="sd">    Returns:</span>
         <span class="sd">        Summary dictionary of generated files and watertight verification metrics.</span>
         <span class="sd">    """</span>
             <span class="n">root</span> <span class="o">=</span> <span class="n">repo_root</span> <span class="ow">or</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parents</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
             <span class="n">img_dir</span> <span class="o">=</span> <span class="n">root</span> <span class="o">/</span> <span class="s2">"docsrc"</span> <span class="o">/</span> <span class="s2">"_static"</span> <span class="o">/</span> <span class="s2">"images"</span>
+            <span class="n">models_dir</span> <span class="o">=</span> <span class="n">root</span> <span class="o">/</span> <span class="s2">"docsrc"</span> <span class="o">/</span> <span class="s2">"_static"</span> <span class="o">/</span> <span class="s2">"models"</span>
             <span class="n">studies_dir</span> <span class="o">=</span> <span class="n">root</span> <span class="o">/</span> <span class="s2">"docsrc"</span> <span class="o">/</span> <span class="s2">"studies"</span> <span class="o">/</span> <span class="s2">"assets"</span>
             <span class="n">img_dir</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+            <span class="n">models_dir</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
             <span class="n">studies_dir</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 
-            <span class="p">(</span><span class="n">img_dir</span> <span class="o">/</span> <span class="s2">"vignola_entasis_corinthian.svg"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
-                <span class="n">render_vignola_entasis_svg</span><span class="p">(</span><span class="s2">"corinthian"</span><span class="p">),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
-            <span class="p">)</span>
+            <span class="c1"># 1. 2D exact-rational .euclid-graphic SVGs (all 5 entasis profiles + Plate XX volute)</span>
+            <span class="k">for</span> <span class="n">slug</span> <span class="ow">in</span> <span class="n">VIGNOLA_ORDERS</span><span class="p">:</span>
+                <span class="p">(</span><span class="n">img_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_entasis_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.svg"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
+                    <span class="n">render_vignola_entasis_svg</span><span class="p">(</span><span class="n">slug</span><span class="p">),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
+                <span class="p">)</span>
             <span class="p">(</span><span class="n">img_dir</span> <span class="o">/</span> <span class="s2">"vignola_ionic_volute.svg"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
                 <span class="n">render_ionic_volute_svg</span><span class="p">(),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
             <span class="p">)</span>
 
+            <span class="c1"># 2. All 5 Orders x 9 Watertight 3D Components -&gt; OBJ/MTL, WebGL2 JSON, IngeTrazo &amp; FreeCAD</span>
             <span class="n">metrics</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">object</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
             <span class="k">for</span> <span class="n">slug</span> <span class="ow">in</span> <span class="n">VIGNOLA_ORDERS</span><span class="p">:</span>
                 <span class="n">mesh</span> <span class="o">=</span> <span class="n">build_order_mesh_3d</span><span class="p">(</span><span class="n">slug</span><span class="p">,</span> <span class="n">module_mm</span><span class="o">=</span><span class="n">Fraction</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
                 <span class="n">unpaired</span><span class="p">,</span> <span class="n">non_manifold</span> <span class="o">=</span> <span class="n">verify_watertight</span><span class="p">(</span><span class="n">mesh</span><span class="p">)</span>
                 <span class="k">if</span> <span class="n">unpaired</span> <span class="o">!=</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">non_manifold</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
-                    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Non-watertight mesh for </span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="p">(</span><span class="n">unpaired</span><span class="p">,</span><span class="w"> </span><span class="n">non_manifold</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-                <span class="p">(</span><span class="n">studies_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.obj"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">export_obj</span><span class="p">(</span><span class="n">mesh</span><span class="p">),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+                    <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Non-watertight order mesh </span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="p">(</span><span class="n">unpaired</span><span class="p">,</span><span class="w"> </span><span class="n">non_manifold</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+                <span class="c1"># Full order OBJ + MTL in both _static/models/ (web download) and studies/assets/</span>
+                <span class="n">obj_text</span> <span class="o">=</span> <span class="n">export_obj</span><span class="p">(</span><span class="n">mesh</span><span class="p">)</span>
+                <span class="n">mtl_text</span> <span class="o">=</span> <span class="n">export_mtl</span><span class="p">(</span><span class="n">slug</span><span class="p">)</span>
+                <span class="p">(</span><span class="n">models_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.obj"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">obj_text</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+                <span class="p">(</span><span class="n">models_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.mtl"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">mtl_text</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+                <span class="p">(</span><span class="n">studies_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.obj"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">obj_text</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+                <span class="p">(</span><span class="n">studies_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.mtl"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">mtl_text</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+
+                <span class="c1"># All 9 individual component OBJ files under _static/models/&lt;order&gt;/&lt;component&gt;.obj</span>
+                <span class="n">comp_dir</span> <span class="o">=</span> <span class="n">models_dir</span> <span class="o">/</span> <span class="n">slug</span>
+                <span class="n">comp_dir</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+                <span class="k">for</span> <span class="n">comp</span> <span class="ow">in</span> <span class="n">mesh</span><span class="o">.</span><span class="n">components</span><span class="p">:</span>
+                    <span class="n">cu</span><span class="p">,</span> <span class="n">cn</span> <span class="o">=</span> <span class="n">verify_watertight</span><span class="p">(</span><span class="n">comp</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">cu</span> <span class="o">!=</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">cn</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
+                        <span class="k">raise</span> <span class="ne">AssertionError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Non-watertight component </span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">.</span><span class="si">{</span><span class="n">comp</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="p">(</span><span class="n">cu</span><span class="p">,</span><span class="w"> </span><span class="n">cn</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+                    <span class="p">(</span><span class="n">comp_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">comp</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">.obj"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
+                        <span class="n">export_component_obj</span><span class="p">(</span><span class="n">comp</span><span class="p">),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
+                    <span class="p">)</span>
+
+                <span class="c1"># Compact single-order WebGL2 JSON scene</span>
+                <span class="n">wgl</span> <span class="o">=</span> <span class="n">export_webgl_scene_json</span><span class="p">(</span><span class="n">slug</span><span class="p">,</span> <span class="n">module_mm</span><span class="o">=</span><span class="n">Fraction</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+                <span class="p">(</span><span class="n">models_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">_webgl.json"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
+                    <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">wgl</span><span class="p">,</span> <span class="n">separators</span><span class="o">=</span><span class="p">(</span><span class="s2">","</span><span class="p">,</span> <span class="s2">":"</span><span class="p">)),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
+                <span class="p">)</span>
+
+                <span class="c1"># IngeTrazo IFC v2 &amp; FreeCAD maker v2 descriptors</span>
                 <span class="n">igz</span> <span class="o">=</span> <span class="n">export_ingetrazo_scene_spec</span><span class="p">(</span><span class="n">slug</span><span class="p">,</span> <span class="n">module_mm</span><span class="o">=</span><span class="n">Fraction</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
                 <span class="n">fc</span> <span class="o">=</span> <span class="n">export_freecad_profile_spec</span><span class="p">(</span><span class="n">slug</span><span class="p">,</span> <span class="n">module_mm</span><span class="o">=</span><span class="n">Fraction</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
                 <span class="p">(</span><span class="n">studies_dir</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"vignola_</span><span class="si">{</span><span class="n">slug</span><span class="si">}</span><span class="s2">_ingetrazo.json"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
@@ -169,6 +210,18 @@
                     <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">fc</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
                 <span class="p">)</span>
                 <span class="n">metrics</span><span class="p">[</span><span class="n">slug</span><span class="p">]</span> <span class="o">=</span> <span class="n">igz</span><span class="p">[</span><span class="s2">"mesh_metrics"</span><span class="p">]</span>
+
+            <span class="c1"># 3. Combined Five-Order 3D Lineup WebGL2 JSON scene</span>
+            <span class="n">five_wgl</span> <span class="o">=</span> <span class="n">export_five_orders_webgl_scene</span><span class="p">(</span><span class="n">module_mm</span><span class="o">=</span><span class="n">Fraction</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+            <span class="p">(</span><span class="n">models_dir</span> <span class="o">/</span> <span class="s2">"vignola_five_orders_webgl.json"</span><span class="p">)</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
+                <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">five_wgl</span><span class="p">,</span> <span class="n">separators</span><span class="o">=</span><span class="p">(</span><span class="s2">","</span><span class="p">,</span> <span class="s2">":"</span><span class="p">)),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span>
+            <span class="p">)</span>
+
+            <span class="c1"># 4. 7 High-resolution 3D studio PNG plates</span>
+            <span class="k">if</span> <span class="n">render_pngs</span><span class="p">:</span>
+                <span class="n">rendered</span> <span class="o">=</span> <span class="n">render_all_3d_studio_plates</span><span class="p">(</span><span class="n">img_dir</span><span class="p">,</span> <span class="n">module_mm</span><span class="o">=</span><span class="n">Fraction</span><span class="p">(</span><span class="mi">300</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+                <span class="n">metrics</span><span class="p">[</span><span class="s2">"studio_renders"</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">p</span><span class="o">.</span><span class="n">name</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">rendered</span><span class="p">]</span>
+
             <span class="k">return</span> <span class="n">metrics</span>
 
 
@@ -265,7 +318,7 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
@@ -274,6 +327,7 @@
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/vignola-3d-viewer.js?v=75476eb9"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

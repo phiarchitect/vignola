@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://phiarchitect.github.io/vignola/modules/api/src/phiarchitect/vignola/models/solid_3d/" />
-  <meta name="description" content="Watertight 3D parametric solid models for Vignola’s Five Orders (IngeTrazo &amp; FreeCAD)." />
+  <meta name="description" content="Order-specific watertight 3D architectural component models for Vignola’s Five Orders." />
   <meta property="og:site_name" content="PHIARCHITECT" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="src.phiarchitect.vignola.models.solid_3d — Jacopo Barozzi da Vignola • PHIARCHITECT" />
-  <meta property="og:description" content="Watertight 3D parametric solid models for Vignola’s Five Orders (IngeTrazo &amp; FreeCAD)." />
+  <meta property="og:description" content="Order-specific watertight 3D architectural component models for Vignola’s Five Orders." />
   <meta property="og:url" content="https://phiarchitect.github.io/vignola/modules/api/src/phiarchitect/vignola/models/solid_3d/" />
   <meta property="og:image" content="https://phiarchitect.github.io/vignola/_static/logo.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Jacopo Barozzi da Vignola — PHIARCHITECT" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="src.phiarchitect.vignola.models.solid_3d — Jacopo Barozzi da Vignola • PHIARCHITECT" />
-  <meta name="twitter:description" content="Watertight 3D parametric solid models for Vignola’s Five Orders (IngeTrazo &amp; FreeCAD)." />
+  <meta name="twitter:description" content="Order-specific watertight 3D architectural component models for Vignola’s Five Orders." />
   <meta name="twitter:image" content="https://phiarchitect.github.io/vignola/_static/logo.png" />
   <meta name="twitter:image:alt" content="Jacopo Barozzi da Vignola — PHIARCHITECT" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,6 +34,8 @@
   <link rel="stylesheet" type="text/css" href="../../../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../../_static/css/custom.css?v=0159f5f3" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../../_static/css/vignola-3d.css?v=77e2a20a" />
   <link rel="stylesheet" href="../../../../../../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../../../../../../_static/favicon.ico" />
 </head>
@@ -100,13 +102,46 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-src.phiarchitect.vignola.models.solid_3d">
         <span id="src-phiarchitect-vignola-models-solid-3d"></span><h1>src.phiarchitect.vignola.models.solid_3d<a class="headerlink" href="#module-src.phiarchitect.vignola.models.solid_3d" title="Link to this heading">¶</a></h1>
-        <p>Watertight 3D parametric solid models for Vignola’s Five Orders (IngeTrazo &amp; FreeCAD).</p>
+        <p>Order-specific watertight 3D architectural component models for Vignola’s Five Orders.</p>
+        <p>Models <strong>every one of Vignola’s Five Orders</strong> (Tuscan, Doric, Ionic, Corinthian, Composite)
+        as <strong>9 individually watertight, order-specific 2-manifold 3D classical components</strong> (45 total):</p>
+        <ol class="arabic simple">
+        <li><p><code class="docutils literal notranslate"><span class="pre">pedestal_base</span></code> — Stepped plinth &amp; base moldings</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">pedestal_dado</span></code> — Monolithic or recessed-panel die</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">pedestal_cornice</span></code> — Mitered projecting pedestal cap (<em>cimasa</em>)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">column_base</span></code> — Tuscan, Doric, Vignola Ionic double-scotia, or Attic-Corinthian base</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">column_shaft</span></code> — Exact Plate XXXI entasis shaft (smooth Tuscan, 20 sharp Doric flutes,
+        or 24 filleted Ionic/Corinthian/Composite flutes)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">column_capital</span></code> — Order-specific sculpted capital (Tuscan ovolo, Doric annulets/rosettes,
+        Ionic Plate XX twin spiral volutes &amp; bolsters, Corinthian 16 curved acanthus leaves + helices
+        + concave abacus, Composite acanthus + diagonal Ionic volutes + concave abacus)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">architrave</span></code> — Stepped fasciae (plus Doric taenia, regulae &amp; guttae)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">frieze</span></code> — Monolithic, Doric 3D triglyphs &amp; metope phiale medallions, or pulvinated Ionic</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">cornice</span></code> — Mitered corona &amp; cyma recta (plus Doric mutules, Ionic dentils,
+        Corinthian dentils + S-scroll modillions, Composite double-console brackets)</p></li>
+        </ol>
+        <p>Exports Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>/<code class="docutils literal notranslate"><span class="pre">.mtl</span></code> (full order + per-component), zero-dependency WebGL2 JSON
+        scene bundles (with sharp crease edges and vertical explode metadata), IngeTrazo BIM/IFC
+        descriptors, and FreeCAD <code class="docutils literal notranslate"><span class="pre">maker</span></code> profile specs.</p>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.COMPONENT_ORDER" title="src.phiarchitect.vignola.models.solid_3d.COMPONENT_ORDER"><code class="xref py py-obj docutils literal notranslate"><span class="pre">COMPONENT_ORDER</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
         <section class="level-2" id="classes">
         <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a></p></td>
-        <td><p>Closed 2-manifold 3D mesh of a complete classical order (pedestal + column + entablature).</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ComponentMesh3D</span></code></a></p></td>
+        <td><p>Single closed 2-manifold 3D classical component within a Vignola order.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a></p></td>
+        <td><p>Closed 2-manifold 3D mesh of a complete classical order (9 named components).</p></td>
         </tr>
         </tbody>
         </table>
@@ -116,18 +151,33 @@
         <table class="autosummary longtable docutils align-default">
         <tbody>
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.verify_watertight" title="src.phiarchitect.vignola.models.solid_3d.verify_watertight"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_watertight</span></code></a>(mesh) → tuple[int, int]</p></td>
-        <td><p>Verify exact 2-manifold watertightness by counting directed half-edges.</p></td>
+        <td><p>Verify exact 2-manifold watertightness of an order or individual component mesh.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d" title="src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_order_mesh_3d</span></code></a>([order_slug, module_mm, ...]) → OrderMesh3D</p></td>
-        <td><p>Build a watertight 3D solid mesh of a complete Vignola classical order (in meters).</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.build_order_components_3d" title="src.phiarchitect.vignola.models.solid_3d.build_order_components_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_order_components_3d</span></code></a>([order_slug, module_mm]) → tuple[ComponentMesh3D, ...]</p></td>
+        <td><p>Build all 9 distinct watertight 3D architectural components for a Vignola classical order.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_obj" title="src.phiarchitect.vignola.models.solid_3d.export_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_obj</span></code></a>(mesh) → str</p></td>
-        <td><p>Serialize an <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text with named groups.</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d" title="src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_order_mesh_3d</span></code></a>([order_slug, module_mm, ...]) → OrderMesh3D</p></td>
+        <td><p>Build a complete watertight 3D Vignola classical order assembling all 9 components.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec" title="src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_ingetrazo_scene_spec</span></code></a>([order_slug, module_mm]) → dict[str, Any]</p></td>
-        <td><p>Emit a deterministic IngeTrazo BIM / IFC &amp; WebGL2 scene descriptor.</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_component_obj" title="src.phiarchitect.vignola.models.solid_3d.export_component_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_component_obj</span></code></a>(comp) → str</p></td>
+        <td><p>Serialize a single <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">ComponentMesh3D</span></code></a> to standalone Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec" title="src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_freecad_profile_spec</span></code></a>([order_slug, module_mm]) → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_mtl" title="src.phiarchitect.vignola.models.solid_3d.export_mtl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_mtl</span></code></a>([order_slug]) → str</p></td>
+        <td><p>Generate a Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for all 9 classical components.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_obj" title="src.phiarchitect.vignola.models.solid_3d.export_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_obj</span></code></a>(mesh) → str</p></td>
+        <td><p>Serialize a complete 9-component <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_webgl_scene_json" title="src.phiarchitect.vignola.models.solid_3d.export_webgl_scene_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_webgl_scene_json</span></code></a>([order_slug, module_mm]) → dict[str, Any]</p></td>
+        <td><p>Export a zero-dependency WebGL2 JSON bundle for all 9 components of one Vignola order.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_five_orders_webgl_scene" title="src.phiarchitect.vignola.models.solid_3d.export_five_orders_webgl_scene"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_five_orders_webgl_scene</span></code></a>([module_mm]) → dict[str, Any]</p></td>
+        <td><p>Export a combined WebGL2 JSON scene placing all Five Orders side by side at equal M.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec" title="src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_ingetrazo_scene_spec</span></code></a>([order_slug, module_mm]) → dict[str, Any]</p></td>
+        <td><p>Emit a deterministic IngeTrazo BIM / IFC descriptor covering all 9 components.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec" title="src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_freecad_profile_spec</span></code></a>([order_slug, module_mm]) → dict[str, Any]</p></td>
         <td><p>Emit exact rational revolve/extrude coordinates consumable by <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> FreeCAD.</p></td>
         </tr>
         </tbody>
@@ -135,10 +185,92 @@
         </section>
         <section class="level-2" id="module-contents">
         <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.COMPONENT_ORDER">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">COMPONENT_ORDER</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('pedestal_base',</span> <span class="pre">'pedestal_dado',</span> <span class="pre">'pedestal_cornice',</span> <span class="pre">'column_base',</span> <span class="pre">'column_shaft',...</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.COMPONENT_ORDER" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">ComponentMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="Link to this definition">¶</a></dt>
+        <dd><p>Single closed 2-manifold 3D classical component within a Vignola order.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.order_slug">
+        <span class="sig-name descname"><span class="pre">order_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.order_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.name">
+        <span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.italian_name">
+        <span class="sig-name descname"><span class="pre">italian_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.italian_name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.ifc_class">
+        <span class="sig-name descname"><span class="pre">ifc_class</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.ifc_class" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.plate_ref">
+        <span class="sig-name descname"><span class="pre">plate_ref</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.plate_ref" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.height_m">
+        <span class="sig-name descname"><span class="pre">height_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.height_m" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.z_start_m">
+        <span class="sig-name descname"><span class="pre">z_start_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.z_start_m" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.z_end_m">
+        <span class="sig-name descname"><span class="pre">z_end_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.z_end_m" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.module_mm">
+        <span class="sig-name descname"><span class="pre">module_mm</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.module_mm" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.color_rgb">
+        <span class="sig-name descname"><span class="pre">color_rgb</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.color_rgb" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.vertices">
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../mesh_primitives/index.html#src.phiarchitect.vignola.models.mesh_primitives.Vec3" title="src.phiarchitect.vignola.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.vignola.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.faces">
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../mesh_primitives/index.html#src.phiarchitect.vignola.models.mesh_primitives.Tri" title="src.phiarchitect.vignola.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.vignola.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py property">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.height_mm">
+        <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">height_mm</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D.height_mm" title="Link to this definition">¶</a></dt>
+        <dd><p>Exact height of this component in millimeters.</p>
+        </dd></dl>
+
+        </dd></dl>
+
         <dl class="py class">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D">
         <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">OrderMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="Link to this definition">¶</a></dt>
-        <dd><p>Closed 2-manifold 3D mesh of a complete classical order (pedestal + column + entablature).</p>
+        <dd><p>Closed 2-manifold 3D mesh of a complete classical order (9 named components).</p>
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.order_slug">
         <span class="sig-name descname"><span class="pre">order_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.order_slug" title="Link to this definition">¶</a></dt>
@@ -151,12 +283,12 @@
 
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.vertices">
-        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../mesh_primitives/index.html#src.phiarchitect.vignola.models.mesh_primitives.Vec3" title="src.phiarchitect.vignola.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.vignola.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.vertices" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.faces">
-        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="../mesh_primitives/index.html#src.phiarchitect.vignola.models.mesh_primitives.Tri" title="src.phiarchitect.vignola.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.vignola.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.faces" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py attribute">
@@ -164,17 +296,20 @@
         <span class="sig-name descname"><span class="pre">part_groups</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.part_groups" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.components">
+        <span class="sig-name descname"><span class="pre">components</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><span class="pre">ComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">()</span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D.components" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.verify_watertight">
-        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">verify_watertight</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><span class="pre">OrderMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.verify_watertight" title="Link to this definition">¶</a></dt>
-        <dd><p>Verify exact 2-manifold watertightness by counting directed half-edges.</p>
-        <p>A closed oriented manifold mesh has <code class="docutils literal notranslate"><span class="pre">unpaired_edges</span> <span class="pre">==</span> <span class="pre">0</span></code> (every directed half-edge
-        <code class="docutils literal notranslate"><span class="pre">(u,</span> <span class="pre">v)</span></code> appears once and is paired with exactly one opposite twin <code class="docutils literal notranslate"><span class="pre">(v,</span> <span class="pre">u)</span></code>).</p>
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">verify_watertight</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><span class="pre">OrderMesh3D</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><span class="pre">ComponentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.verify_watertight" title="Link to this definition">¶</a></dt>
+        <dd><p>Verify exact 2-manifold watertightness of an order or individual component mesh.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-        <dd class="field-odd"><p><strong>mesh</strong> – Built <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> solid.</p>
+        <dd class="field-odd"><p><strong>mesh</strong> – Built <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> or <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">ComponentMesh3D</span></code></a> solid.</p>
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
         <dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">(unpaired_edge_count,</span> <span class="pre">non_manifold_edge_count)</span></code> — <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code> certifies watertightness.</p>
@@ -183,73 +318,80 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.build_order_components_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">build_order_components_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><span class="pre">ComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.build_order_components_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Build all 9 distinct watertight 3D architectural components for a Vignola classical order.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>order_slug</strong> – Order key in <code class="xref py py-data docutils literal notranslate"><span class="pre">VIGNOLA_ORDERS</span></code>.</p></li>
+        <li><p><strong>module_mm</strong> – Lower shaft radius <code class="docutils literal notranslate"><span class="pre">M</span></code> in millimeters (default <code class="docutils literal notranslate"><span class="pre">300</span> <span class="pre">mm</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Ordered tuple of 9 <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">ComponentMesh3D</span></code></a> solids stacked cleanly along <code class="docutils literal notranslate"><span class="pre">+Z</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d">
-        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">build_order_mesh_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">radial_segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">24</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><span class="pre">OrderMesh3D</span></a></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d" title="Link to this definition">¶</a></dt>
-        <dd><p>Build a watertight 3D solid mesh of a complete Vignola classical order (in meters).</p>
-        <p>Constructs five closed manifold sub-solids stacked along <code class="docutils literal notranslate"><span class="pre">+Z</span></code>:
-        pedestal (square stepped), Attic/Tuscan column base (plinth + revolved torus),
-        entasis shaft (revolved exact Vignola curve), capital (revolved bell + square abacus),
-        and entablature (architrave + frieze + projecting cornice).</p>
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">build_order_mesh_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">radial_segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">32</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><span class="pre">OrderMesh3D</span></a></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.build_order_mesh_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Build a complete watertight 3D Vignola classical order assembling all 9 components.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
         <dd class="field-odd"><ul class="simple">
         <li><p><strong>order_slug</strong> – Order slug in <code class="xref py py-data docutils literal notranslate"><span class="pre">VIGNOLA_ORDERS</span></code>.</p></li>
         <li><p><strong>module_mm</strong> – Lower shaft radius <code class="docutils literal notranslate"><span class="pre">M</span></code> in millimeters.</p></li>
-        <li><p><strong>radial_segments</strong> – Circumferential facets on revolved solids (default <code class="docutils literal notranslate"><span class="pre">24</span></code>).</p></li>
+        <li><p><strong>radial_segments</strong> – Kept for backward-compatible signature; moldings use 32-segment precision.</p></li>
         </ul>
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
-        <dd class="field-even"><p>Watertight <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> instance (guaranteed <code class="docutils literal notranslate"><span class="pre">unpaired</span> <span class="pre">==</span> <span class="pre">0</span></code>).</p>
+        <dd class="field-even"><p>Watertight <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> instance containing all 9 named component groups.</p>
         </dd>
         </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_component_obj">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_component_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">comp</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><span class="pre">ComponentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_component_obj" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize a single <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D" title="src.phiarchitect.vignola.models.solid_3d.ComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">ComponentMesh3D</span></code></a> to standalone Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_mtl">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_mtl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_mtl" title="Link to this definition">¶</a></dt>
+        <dd><p>Generate a Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for all 9 classical components.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_obj">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><span class="pre">OrderMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_obj" title="Link to this definition">¶</a></dt>
-        <dd><p>Serialize an <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text with named groups.</p>
-        <dl class="field-list simple">
-        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-        <dd class="field-odd"><p><strong>mesh</strong> – Built 3D order mesh.</p>
-        </dd>
-        <dt class="field-even">Returns<span class="colon">:</span></dt>
-        <dd class="field-even"><p>Wavefront OBJ string.</p>
-        </dd>
-        </dl>
+        <dd><p>Serialize a complete 9-component <a class="reference internal" href="#src.phiarchitect.vignola.models.solid_3d.OrderMesh3D" title="src.phiarchitect.vignola.models.solid_3d.OrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">OrderMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_webgl_scene_json">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_webgl_scene_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_webgl_scene_json" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a zero-dependency WebGL2 JSON bundle for all 9 components of one Vignola order.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_five_orders_webgl_scene">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_five_orders_webgl_scene</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_five_orders_webgl_scene" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a combined WebGL2 JSON scene placing all Five Orders side by side at equal M.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_ingetrazo_scene_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_ingetrazo_scene_spec" title="Link to this definition">¶</a></dt>
-        <dd><p>Emit a deterministic IngeTrazo BIM / IFC &amp; WebGL2 scene descriptor.</p>
-        <dl class="field-list simple">
-        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-        <dd class="field-odd"><ul class="simple">
-        <li><p><strong>order_slug</strong> – Order slug in <code class="xref py py-data docutils literal notranslate"><span class="pre">VIGNOLA_ORDERS</span></code>.</p></li>
-        <li><p><strong>module_mm</strong> – Lower shaft radius <code class="docutils literal notranslate"><span class="pre">M</span></code> in millimeters.</p></li>
-        </ul>
-        </dd>
-        <dt class="field-even">Returns<span class="colon">:</span></dt>
-        <dd class="field-even"><p>JSON-serializable IngeTrazo/IFC assembly descriptor with manifold verification metrics.</p>
-        </dd>
-        </dl>
+        <dd><p>Emit a deterministic IngeTrazo BIM / IFC descriptor covering all 9 components.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vignola.models.solid_3d.</span></span><span class="sig-name descname"><span class="pre">export_freecad_profile_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'corinthian'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(300,</span> <span class="pre">1)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vignola.models.solid_3d.export_freecad_profile_spec" title="Link to this definition">¶</a></dt>
         <dd><p>Emit exact rational revolve/extrude coordinates consumable by <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> FreeCAD.</p>
-        <dl class="field-list simple">
-        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-        <dd class="field-odd"><ul class="simple">
-        <li><p><strong>order_slug</strong> – Order slug in <code class="xref py py-data docutils literal notranslate"><span class="pre">VIGNOLA_ORDERS</span></code>.</p></li>
-        <li><p><strong>module_mm</strong> – Lower shaft radius <code class="docutils literal notranslate"><span class="pre">M</span></code> in millimeters.</p></li>
-        </ul>
-        </dd>
-        <dt class="field-even">Returns<span class="colon">:</span></dt>
-        <dd class="field-even"><p>JSON-serializable parametric FreeCAD profile specification in millimeters.</p>
-        </dd>
-        </dl>
         </dd></dl>
 
         </section>
@@ -339,7 +481,7 @@
 
   <script src="../../../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../../../_static/js/collection_controls.js?v=aec22690"></script>
@@ -348,6 +490,7 @@
   <script src="../../../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../../../_static/js/vignola-3d-viewer.js?v=75476eb9"></script>
   <script src="../../../../../../../_static/js/search_highlight.js"></script>
 
 </body>

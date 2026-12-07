@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>2D &amp; 3D Parametric Studies — Jacopo Barozzi da Vignola • PHIARCHITECT</title>
+  <title>Five Classical Orders — 3D &amp; 2D CAD Studies — Jacopo Barozzi da Vignola • PHIARCHITECT</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://phiarchitect.github.io/vignola/studies/" />
-  <meta name="description" content="Following Digital Scriptorium content/code separation, executable Python and 3D CAD models live outside the historical copperplate folios in src/phiarchitect/vignola/models/ and are…" />
+  <meta name="description" content="Following Digital Scriptorium content/code separation, executable Python geometry and 3D CAD models live outside the 1562 copperplate folios in src/phiarchitect/vignola/models/ and are explored…" />
   <meta property="og:site_name" content="PHIARCHITECT" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="2D &amp; 3D Parametric Studies — Jacopo Barozzi da Vignola • PHIARCHITECT" />
-  <meta property="og:description" content="Following Digital Scriptorium content/code separation, executable Python and 3D CAD models live outside the historical copperplate folios in src/phiarchitect/vignola/models/ and are…" />
+  <meta property="og:title" content="Five Classical Orders — 3D &amp; 2D CAD Studies — Jacopo Barozzi da Vignola • PHIARCHITECT" />
+  <meta property="og:description" content="Following Digital Scriptorium content/code separation, executable Python geometry and 3D CAD models live outside the 1562 copperplate folios in src/phiarchitect/vignola/models/ and are explored…" />
   <meta property="og:url" content="https://phiarchitect.github.io/vignola/studies/" />
   <meta property="og:image" content="https://phiarchitect.github.io/vignola/_static/logo.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="512" />
   <meta property="og:image:alt" content="Jacopo Barozzi da Vignola — PHIARCHITECT" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="2D &amp; 3D Parametric Studies — Jacopo Barozzi da Vignola • PHIARCHITECT" />
-  <meta name="twitter:description" content="Following Digital Scriptorium content/code separation, executable Python and 3D CAD models live outside the historical copperplate folios in src/phiarchitect/vignola/models/ and are…" />
+  <meta name="twitter:title" content="Five Classical Orders — 3D &amp; 2D CAD Studies — Jacopo Barozzi da Vignola • PHIARCHITECT" />
+  <meta name="twitter:description" content="Following Digital Scriptorium content/code separation, executable Python geometry and 3D CAD models live outside the 1562 copperplate folios in src/phiarchitect/vignola/models/ and are explored…" />
   <meta name="twitter:image" content="https://phiarchitect.github.io/vignola/_static/logo.png" />
   <meta name="twitter:image:alt" content="Jacopo Barozzi da Vignola — PHIARCHITECT" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,6 +34,8 @@
   <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=0159f5f3" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/vignola-3d.css?v=77e2a20a" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
 </head>
@@ -97,98 +99,289 @@
           <div class="book-nav-center">
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sources/index.html" title="Archival Sources &amp; Edition Provenance"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="tuscan/index.html" title="Tuscan Order — 3D Component Study (Plates IV–VIII)"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content" role="main">
-        <section class="level-1" id="d-3d-parametric-studies">
-        <h1>2D &amp; 3D Parametric Studies<a class="headerlink" href="#d-3d-parametric-studies" title="Link to this heading">¶</a></h1>
-        <p>Following Digital Scriptorium content/code separation, executable Python and 3D CAD models live outside the historical copperplate folios in <code class="docutils literal notranslate"><span class="pre">src/phiarchitect/vignola/models/</span></code> and are demonstrated here.</p>
-        <section class="level-2" id="five-order-exact-modular-table">
-        <h2>Five-Order Exact Modular Table<a class="headerlink" href="#five-order-exact-modular-table" title="Link to this heading">¶</a></h2>
-        <table class="docutils align-default" id="id1">
-        <caption><span class="caption-text">Vignola (1562) Exact Modular Ratios (Module <code class="docutils literal notranslate"><span class="pre">M</span></code> = Lower Shaft Radius)</span><a class="headerlink" href="#id1" title="Link to this table">¶</a></caption>
+        <section class="level-1" id="five-classical-orders-3d-2d-cad-studies">
+        <h1>Five Classical Orders — 3D &amp; 2D CAD Studies<a class="headerlink" href="#five-classical-orders-3d-2d-cad-studies" title="Link to this heading">¶</a></h1>
+        <p class="rubric">All 5 Orders · 45 Individually Watertight 3D Components · Interactive WebGL2 Explorer</p>
+        <p>Following Digital Scriptorium content/code separation, executable Python geometry and 3D CAD models live outside the 1562 copperplate folios in <code class="docutils literal notranslate"><span class="pre">src/phiarchitect/vignola/models/</span></code> and are explored interactively here.</p>
+        <p>Every one of Vignola’s <strong>Five Orders</strong> (<em>Tuscan, Doric, Ionic, Corinthian, Composite</em>) is modeled in <strong>full component-level 3D</strong> across <strong>9 distinct watertight classical members</strong> (<strong>45 closed 2-manifold solids</strong> total, 31,892 triangles): <em>Pedestal Base, Pedestal Dado, Pedestal Cornice, Column Base, Fluted Entasis Shaft, Sculpted Capital, Architrave, Frieze,</em> and <em>Cornice</em>.</p>
+        <section class="level-2" id="interactive-3d-five-order-studio-webgl2">
+        <h2>Interactive 3D Five-Order Studio (WebGL2)<a class="headerlink" href="#interactive-3d-five-order-studio-webgl2" title="Link to this heading">¶</a></h2>
+        <p>Orbit, zoom, drag the <strong>Explode Components</strong> slider, filter by individual order, switch shading modes (<em>Travertine / Parts / Clay / Wire</em>), or click any classical member in the right panel to isolate and inspect it in 3D:</p>
+        <div class="vignola-3d-viewer" data-order="all" data-scene="../_static/models/vignola_five_orders_webgl.json"></div></section>
+        <section class="level-2" id="d-architectural-lineup-capital-comparison">
+        <h2>3D Architectural Lineup &amp; Capital Comparison<a class="headerlink" href="#d-architectural-lineup-capital-comparison" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id5">
+        <img alt="All Five Vignola Classical Orders Modeled in Component 3D" src="../_images/vignola_five_orders_3d.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>All Five Orders at Equal Module (M = 300 mm)</strong> rendered directly from the 45 watertight 3D component solids.</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id6">
+        <img alt="3D Close-Up Comparison of Vignola's Five Capitals and Entablatures" src="../_images/vignola_capitals_3d_compare.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>3D Capital &amp; Entablature Comparison</strong> — Tuscan ovolo, Doric annulets/triglyphs/mutules, Ionic Plate XX volutes/dentils, Corinthian 16 curved acanthus leaves/concave abacus/modillions, and Composite diagonal volutes/double consoles.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="dedicated-per-order-3d-component-studies">
+        <h2>Dedicated Per-Order 3D Component Studies<a class="headerlink" href="#dedicated-per-order-3d-component-studies" title="Link to this heading">¶</a></h2>
+        <p>Open any order below for its dedicated interactive 3D explorer, exploded 9-component architectural plate, exact dimensional schedule, and standalone per-component <code class="docutils literal notranslate"><span class="pre">.obj</span></code> downloads:</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="studies/tuscan/index"
+                 data-card-type="article"
+                 data-title="Tuscan Order — 3D Component Study (Plates IV–VIII)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Tuscan Order — 3D Component Study (Plates IV–VIII) All 9 individually watertight 3D architectural components of Vignola’s Tuscan Order (22 1/6 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="tuscan/index.html" aria-label="Tuscan Order — 3D Component Study (Plates IV–VIII)">
+                <img src="../_static/images/vignola_3d_tuscan.png" alt="Tuscan Order — 3D Component Study (Plates IV–VIII)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="tuscan/index.html">Tuscan Order — 3D Component Study (Plates IV–VIII)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>All 9 individually watertight 3D architectural components of Vignola’s Tuscan Order (22 1/6 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/doric/index"
+                 data-card-type="article"
+                 data-title="Doric Order — 3D Component Study (Plates IX–XIV)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Doric Order — 3D Component Study (Plates IX–XIV) All 9 individually watertight 3D architectural components of Vignola’s Doric Order (25 1/3 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="doric/index.html" aria-label="Doric Order — 3D Component Study (Plates IX–XIV)">
+                <img src="../_static/images/vignola_3d_doric.png" alt="Doric Order — 3D Component Study (Plates IX–XIV)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="doric/index.html">Doric Order — 3D Component Study (Plates IX–XIV)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>All 9 individually watertight 3D architectural components of Vignola’s Doric Order (25 1/3 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/ionic/index"
+                 data-card-type="article"
+                 data-title="Ionic Order — 3D Component Study (Plates XV–XX)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Ionic Order — 3D Component Study (Plates XV–XX) All 9 individually watertight 3D architectural components of Vignola’s Ionic Order (28 1/2 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="ionic/index.html" aria-label="Ionic Order — 3D Component Study (Plates XV–XX)">
+                <img src="../_static/images/vignola_3d_ionic.png" alt="Ionic Order — 3D Component Study (Plates XV–XX)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="ionic/index.html">Ionic Order — 3D Component Study (Plates XV–XX)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>All 9 individually watertight 3D architectural components of Vignola’s Ionic Order (28 1/2 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/corinthian/index"
+                 data-card-type="article"
+                 data-title="Corinthian Order — 3D Component Study (Plates XXI–XXVI)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Corinthian Order — 3D Component Study (Plates XXI–XXVI) All 9 individually watertight 3D architectural components of Vignola’s Corinthian Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="corinthian/index.html" aria-label="Corinthian Order — 3D Component Study (Plates XXI–XXVI)">
+                <img src="../_static/images/vignola_3d_corinthian.png" alt="Corinthian Order — 3D Component Study (Plates XXI–XXVI)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="corinthian/index.html">Corinthian Order — 3D Component Study (Plates XXI–XXVI)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>All 9 individually watertight 3D architectural components of Vignola’s Corinthian Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/composite/index"
+                 data-card-type="article"
+                 data-title="Composite Order — 3D Component Study (Plates XXVII–XXXII)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Composite Order — 3D Component Study (Plates XXVII–XXXII) All 9 individually watertight 3D architectural components of Vignola’s Composite Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="composite/index.html" aria-label="Composite Order — 3D Component Study (Plates XXVII–XXXII)">
+                <img src="../_static/images/vignola_3d_composite.png" alt="Composite Order — 3D Component Study (Plates XXVII–XXXII)" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="composite/index.html">Composite Order — 3D Component Study (Plates XXVII–XXXII)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>All 9 individually watertight 3D architectural components of Vignola’s Composite Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
+        <section class="level-2" id="five-order-exact-modular-3d-manifold-summary">
+        <h2>Five-Order Exact Modular &amp; 3D Manifold Summary<a class="headerlink" href="#five-order-exact-modular-3d-manifold-summary" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default" id="id7">
+        <caption><span class="caption-text">Vignola (1562) Exact Modular Ratios &amp; 3D Manifold Certification (<code class="docutils literal notranslate"><span class="pre">M</span></code> = Lower Shaft Radius)</span><a class="headerlink" href="#id7" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 20.0%" />
+        <col style="width: 8.0%" />
+        <col style="width: 10.0%" />
+        <col style="width: 10.0%" />
+        <col style="width: 10.0%" />
+        <col style="width: 10.0%" />
+        <col style="width: 22.0%" />
+        <col style="width: 10.0%" />
+        </colgroup>
         <thead>
-        <tr class="row-odd"><th class="head"><p>Order</p></th>
-        <th class="head"><p>Parts / M</p></th>
+        <tr class="row-odd"><th class="head"><p>Order (3D Study)</p></th>
+        <th class="head"><p>Parts/M</p></th>
         <th class="head"><p>Pedestal</p></th>
-        <th class="head"><p>Column (Base + Shaft + Capital)</p></th>
+        <th class="head"><p>Column</p></th>
         <th class="head"><p>Entablature</p></th>
-        <th class="head"><p>Total w/ Pedestal</p></th>
-        <th class="head"><p>Watertight 3D (<code class="docutils literal notranslate"><span class="pre">unpaired</span></code>)</p></th>
+        <th class="head"><p>Total</p></th>
+        <th class="head"><p>Watertight 3D</p></th>
+        <th class="head"><p>Full OBJ</p></th>
         </tr>
         </thead>
         <tbody>
-        <tr class="row-even"><td><p>Tuscan (Pl. IV–VIII)</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="tuscan/index.html"><span class="doc">Tuscan Order</span></a> (Plates IV–VIII)</p></td>
         <td><p>12</p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">2/3</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">14</span> <span class="pre">M</span></code> (<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">12</span> <span class="pre">+</span> <span class="pre">1</span></code>)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">14</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">1/2</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">22</span> <span class="pre">1/6</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (1152 faces)</p></td>
+        <td><p>9 parts · 2,588 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vignola_tuscan.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-odd"><td><p>Doric (Pl. IX–XIV)</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="doric/index.html"><span class="doc">Doric Order</span></a> (Plates IX–XIV)</p></td>
         <td><p>12</p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">5</span> <span class="pre">1/3</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">16</span> <span class="pre">M</span></code> (<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">14</span> <span class="pre">+</span> <span class="pre">1</span></code>)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">16</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">25</span> <span class="pre">1/3</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (1152 faces)</p></td>
+        <td><p>9 parts · 5,868 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vignola_doric.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-even"><td><p>Ionic (Pl. XV–XX)</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="ionic/index.html"><span class="doc">Ionic Order</span></a> (Plates XV–XX)</p></td>
         <td><p>18</p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">6</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">18</span> <span class="pre">M</span></code> (<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">16</span> <span class="pre">1/3</span> <span class="pre">+</span> <span class="pre">2/3</span></code>)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">18</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">4</span> <span class="pre">1/2</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">28</span> <span class="pre">1/2</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (1152 faces)</p></td>
+        <td><p>9 parts · 7,796 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vignola_ionic.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-odd"><td><p>Corinthian (Pl. XXI–XXVI)</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="corinthian/index.html"><span class="doc">Corinthian Order</span></a> (Plates XXI–XXVI)</p></td>
         <td><p>18</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">7</span> <span class="pre">M</span></code> (126 p)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">20</span> <span class="pre">M</span></code> (<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">16</span> <span class="pre">2/3</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">1/3</span></code>)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">7</span> <span class="pre">M</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">20</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">5</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">32</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (1152 faces)</p></td>
+        <td><p>9 parts · 8,012 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vignola_corinthian.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-even"><td><p>Composite (Pl. XXVII–XXXII)</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="composite/index.html"><span class="doc">Composite Order</span></a> (Plates XXVII–XXXII)</p></td>
         <td><p>18</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">7</span> <span class="pre">M</span></code> (126 p)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">20</span> <span class="pre">M</span></code> (<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">+</span> <span class="pre">16</span> <span class="pre">2/3</span> <span class="pre">+</span> <span class="pre">2</span> <span class="pre">1/3</span></code>)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">7</span> <span class="pre">M</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">20</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">5</span> <span class="pre">M</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">32</span> <span class="pre">M</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (1152 faces)</p></td>
+        <td><p>9 parts · 7,628 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vignola_composite.obj">OBJ</a></p></td>
         </tr>
         </tbody>
         </table>
         </section>
-        <section class="level-2" id="plate-xxxi-entasis-construction-2d-exact-rational">
-        <h2>Plate XXXI — Entasis Construction (2D Exact Rational)<a class="headerlink" href="#plate-xxxi-entasis-construction-2d-exact-rational" title="Link to this heading">¶</a></h2>
-        <figure class="align-default" id="id2">
+        <section class="level-2" id="d-exact-rational-construction-studies">
+        <h2>2D Exact-Rational Construction Studies<a class="headerlink" href="#d-exact-rational-construction-studies" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id8">
         <img alt="Vignola Plate XXXI Entasis Construction (Corinthian Order)" src="../_images/vignola_entasis_corinthian.svg" />
         <figcaption>
-        <p><span class="caption-text">Lower one-third cylindrical shaft (<code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">=</span> <span class="pre">1M</span></code>) and upper two-thirds smooth rational diminution to <code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">=</span> <span class="pre">5/6</span> <span class="pre">M</span></code> generated by <code class="docutils literal notranslate"><span class="pre">phiarchitect.vignola.models.render_vignola_entasis_svg</span></code>.</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
+        <p><span class="caption-text"><strong>Plate XXXI — Entasis Construction</strong>: lower one-third cylindrical shaft (<code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">=</span> <span class="pre">1M</span></code>) and upper two-thirds smooth rational diminution to <code class="docutils literal notranslate"><span class="pre">R</span> <span class="pre">=</span> <span class="pre">5/6</span> <span class="pre">M</span></code> (also generated for all five orders on their individual study pages).</span><a class="headerlink" href="#id8" title="Link to this image">¶</a></p>
         </figcaption>
         </figure>
-        </section>
-        <section class="level-2" id="plate-xx-twelve-center-ionic-volute-spiral">
-        <h2>Plate XX — Twelve-Center Ionic Volute Spiral<a class="headerlink" href="#plate-xx-twelve-center-ionic-volute-spiral" title="Link to this heading">¶</a></h2>
-        <figure class="align-default" id="id3">
+        <figure class="align-center" id="id9">
         <img alt="Vignola Plate XX Twelve-Center Ionic Volute Spiral Construction" src="../_images/vignola_ionic_volute.svg" />
         <figcaption>
-        <p><span class="caption-text">Three-revolution compass spiral swept from Vignola’s twelve quarter-circle eye centers (<code class="docutils literal notranslate"><span class="pre">IONIC_VOLUTE_CENTERS</span></code>), rendered by <code class="docutils literal notranslate"><span class="pre">phiarchitect.vignola.models.render_ionic_volute_svg</span></code>.</span><a class="headerlink" href="#id3" title="Link to this image">¶</a></p>
+        <p><span class="caption-text"><strong>Plate XX — Twelve-Center Ionic Volute Spiral</strong>: three-revolution compass spiral swept from Vignola’s twelve quarter-circle eye centers (<code class="docutils literal notranslate"><span class="pre">IONIC_VOLUTE_CENTERS</span></code>).</span><a class="headerlink" href="#id9" title="Link to this image">¶</a></p>
         </figcaption>
         </figure>
         </section>
-        <section class="level-2" id="d-ingetrazo-bim-freecad-maker-solid-assemblies">
-        <h2>3D IngeTrazo BIM &amp; FreeCAD <code class="docutils literal notranslate"><span class="pre">maker</span></code> Solid Assemblies<a class="headerlink" href="#d-ingetrazo-bim-freecad-maker-solid-assemblies" title="Link to this heading">¶</a></h2>
-        <p>Every order compiles deterministically via <code class="docutils literal notranslate"><span class="pre">build_order_mesh_3d(order_slug,</span> <span class="pre">module_mm)</span></code> into a closed, outward-oriented 2-manifold solid verified by <code class="docutils literal notranslate"><span class="pre">verify_watertight(mesh)</span> <span class="pre">==</span> <span class="pre">(0,</span> <span class="pre">0)</span></code>, exporting:</p>
+        <section class="level-2" id="ingetrazo-bim-freecad-maker-integration">
+        <h2>IngeTrazo BIM &amp; FreeCAD <code class="docutils literal notranslate"><span class="pre">maker</span></code> Integration<a class="headerlink" href="#ingetrazo-bim-freecad-maker-integration" title="Link to this heading">¶</a></h2>
+        <p>Every order and individual component compiles deterministically via <code class="docutils literal notranslate"><span class="pre">build_order_components_3d(order_slug,</span> <span class="pre">module_mm)</span></code> and <code class="docutils literal notranslate"><span class="pre">build_order_mesh_3d(order_slug,</span> <span class="pre">module_mm)</span></code> into closed 2-manifold solids verified by <code class="docutils literal notranslate"><span class="pre">verify_watertight(mesh)</span> <span class="pre">==</span> <span class="pre">(0,</span> <span class="pre">0)</span></code>, exporting:</p>
         <ul class="simple">
-        <li><p>Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> named assemblies (<code class="docutils literal notranslate"><span class="pre">pedestal</span></code>, <code class="docutils literal notranslate"><span class="pre">base</span></code>, <code class="docutils literal notranslate"><span class="pre">shaft</span></code>, <code class="docutils literal notranslate"><span class="pre">capital</span></code>, <code class="docutils literal notranslate"><span class="pre">entablature</span></code>)</p></li>
-        <li><p><strong>IngeTrazo BIM / IFC</strong> scene specs (<code class="docutils literal notranslate"><span class="pre">IfcFooting</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcColumn</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcBeam</span></code>) compatible with <code class="docutils literal notranslate"><span class="pre">phiarchitect/mountangel</span></code> and <code class="docutils literal notranslate"><span class="pre">phiarchitect/fabrica</span></code></p></li>
-        <li><p><strong>FreeCAD ``maker``</strong> exact millimeter revolve &amp; cornice extrusion coordinates for <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code>.</p></li>
+        <li><p><strong>45 Individual Component ``.obj`` Files + 5 Full-Order ``.obj``/``.mtl`` Assemblies</strong> under <code class="docutils literal notranslate"><span class="pre">docsrc/_static/models/</span></code></p></li>
+        <li><p><strong>Native IngeTrazo 3D Project (All 5 Orders · 45 Components)</strong>: <a class="reference external" href="../_static/models/vignola_five_orders.igz">vignola_five_orders.igz</a> (generated by <code class="docutils literal notranslate"><span class="pre">ingetrazo_3d/build_vignola_ingetrazo.py</span></code>) &amp; BIM/IFC descriptors (<code class="docutils literal notranslate"><span class="pre">IfcFooting</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcColumn</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcBeam</span></code>)</p></li>
+        <li><p><strong>FreeCAD ``maker``</strong> exact millimeter revolve &amp; elevation specs for <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code>.</p></li>
         </ul>
+        <div class="toctree-wrapper compound">
+        </div>
         </section>
         </section>
 
@@ -203,7 +396,7 @@
             <a class="book-toc-link" href="../index.html">Jacopo Barozzi da Vignola</a>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sources/index.html" title="Archival Sources &amp; Edition Provenance"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="tuscan/index.html" title="Tuscan Order — 3D Component Study (Plates IV–VIII)"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -278,7 +471,7 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
@@ -287,6 +480,7 @@
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/vignola-3d-viewer.js?v=75476eb9"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>
