@@ -8,7 +8,7 @@
     "title": "Jacopo Barozzi da Vignola",
     "base_url": "https://phiarchitect.github.io/vignola",
     "github_url": "https://github.com/phiarchitect/vignola",
-    "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png"
+    "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg"
   },
   "cards": {
     "about/index": {
@@ -20,7 +20,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Jacopo Barozzi da Vignola • Canon of the Five Orders of Architecture (1562) • semantic digital archive",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "About"
     },
     "bibliography": {
@@ -32,7 +32,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Vignola, Jacopo Barozzi da. Regola delli cinque ordini d’architettura. Rome, 1562 (lifetime copperplate state, ca. 1570). Bayerische Staatsbibliothek München, bsb10862998.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Bibliography"
     },
     "changelog": {
@@ -44,7 +44,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Initialize phiarchitect.vignola (codex archetype): Jacopo Barozzi da Vignola • Canon of the Five Orders of Architecture (1562) • semantic digital archive.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "changelog"
     },
     "connect": {
@@ -56,7 +56,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Join the discussion, report issues, or contribute via GitHub:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Connect"
     },
     "demos/demo": {
@@ -67,7 +67,7 @@
       "url": "https://phiarchitect.github.io/vignola/demos/demo.html",
       "kicker": "phiarchitect • vignola",
       "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Demo"
     },
     "demos/index": {
@@ -79,7 +79,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Demos"
     },
     "glossary": {
@@ -91,7 +91,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Vignola’s universal relative unit equal to half the lower shaft diameter (one lower shaft radius). Subdivided into 12 parts in the Tuscan and Doric orders and 18 parts in the Ionic, Corinthian, and Composite orders.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Glossary of Roman Architectural Terms"
     },
     "index": {
@@ -103,9 +103,9 @@
       "kicker": "phiarchitect • vignola",
       "description": "A Digital Scriptorium Book Codex and parametric 2D/3D modeling archive for Jacopo Barozzi da Vignola’s Regola delli cinque ordini d’architettura (Rome, 1562), captured from the lifetime Roman copperplate exemplar at Bayerische…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
-      "image_alt": "Jacopo Barozzi da Vignola"
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
+      "image": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
+      "image_alt": "Jacopo Barozzi da Vignola Medallion"
     },
     "log/26.339-000000/index": {
       "id": "log/26.339-000000/index",
@@ -116,7 +116,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Initialized phiarchitect.vignola (codex archetype) via clerk init: Jacopo Barozzi da Vignola • Canon of the Five Orders of Architecture (1562) • semantic digital archive.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Initialize vignola (codex)",
       "facets": {
         "author": "phiarchitect",
@@ -139,7 +139,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Chronological development and research log for phiarchitect.vignola.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Log"
     },
     "modules/api/src/phiarchitect/vignola/__main__/index": {
@@ -151,7 +151,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Package entry point for python -m phiarchitect.vignola.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.__main__"
     },
     "modules/api/src/phiarchitect/vignola/app/index": {
@@ -163,7 +163,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Command-line interface for Vignola’s Regola (1562) codex and 2D/3D parametric models.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.app"
     },
     "modules/api/src/phiarchitect/vignola/assemble/index": {
@@ -175,7 +175,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Deterministic source-first Digital Scriptorium assembler for Vignola’s Regola (1562).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.assemble"
     },
     "modules/api/src/phiarchitect/vignola/index": {
@@ -187,7 +187,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Public package interface for phiarchitect.vignola.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola"
     },
     "modules/api/src/phiarchitect/vignola/models/geometry_2d/index": {
@@ -199,7 +199,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Exact-rational 2D geometric models and .euclid-graphic SVG plates for Vignola (1562).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.models.geometry_2d"
     },
     "modules/api/src/phiarchitect/vignola/models/index": {
@@ -211,7 +211,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Executable 2D exact-rational and 3D component solid models for Vignola (1562).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.models"
     },
     "modules/api/src/phiarchitect/vignola/models/mesh_primitives/index": {
@@ -223,7 +223,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Watertight 2-manifold 3D architectural modeling primitives for classical orders.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.models.mesh_primitives"
     },
     "modules/api/src/phiarchitect/vignola/models/render_3d/index": {
@@ -235,7 +235,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Software Z-buffered 3D architectural studio renderer for Vignola’s Five Orders.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.models.render_3d"
     },
     "modules/api/src/phiarchitect/vignola/models/solid_3d/index": {
@@ -247,7 +247,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Order-specific watertight 3D architectural component models for Vignola’s Five Orders.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "src.phiarchitect.vignola.models.solid_3d"
     },
     "modules/index": {
@@ -259,7 +259,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "API summary for phiarchitect.vignola:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Modules"
     },
     "persons": {
@@ -271,7 +271,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Italian Mannerist architect, author of Regola delli cinque ordini d’architettura (1562) and Le due regole della prospettiva pratica (published posthumously 1583). Chief architect of the Farnese family (Villa Farnese at Caprarola, Palazzo…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Persons & Patrons"
     },
     "regola_1562/01_tuscan/index": {
@@ -283,7 +283,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates IV–VIII: 14-module column, 3.5-module entablature, 4 2/3-module pedestal, 12-part module, and Vignola’s universal 19-part total height division.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "I. The Tuscan Order",
       "media_style": "dark-plate",
@@ -302,7 +302,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate IV establishes the Tuscan colonnade on Vitruvius Book IV Ch. 7: a 14-module column (7 lower diameters) carrying a 3 1/2-module entablature (exact 1:4 ratio) with an intercolumniation of 4 2/3 modules.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
       "image_alt": "Plate IV — Tuscan Colonnade",
       "media_style": "dark-plate",
@@ -322,7 +322,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Non hauendo io fra le antiquità di Roma trouato ornamento Toscano, di che n’habbia possuto formar regola, come ho trouato delli altri quattr’ordeni, cio è Dorico, Ionico, Corintho, et Composito; ho preso l’auttorità da Vitruuio nel quarto…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
       "image_alt": "Plate IV — Tuscan Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0011)",
       "facets": {
@@ -341,7 +341,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered IIII at foot center; early ink foliation 2 in upper right margin. Note Vignola’s upper Tuscan shaft diameter M. 1, p. 7 (= 19/12 M, radius 19/24 M), slightly narrower than the canonical 5/6 M necking.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
       "image_alt": "Plate IV — Tuscan Colonnade — Critical Notes",
       "facets": {
@@ -360,7 +360,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate IV establishes the Tuscan colonnade on Vitruvius Book IV Ch. 7: a 14-module column (7 lower diameters) carrying a 3 1/2-module entablature (exact 1:4 ratio) with an intercolumniation of 4 2/3 modules.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
       "image_alt": "Plate IV — Tuscan Colonnade — Summary",
       "facets": {
@@ -379,7 +379,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate V prescribes the pedestal-free Tuscan arcade: total height divided into 17 1/2 modules (12 parts each), framing an exact 2:1 arch opening measuring 6 1/2 modules wide by 13 modules tall.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0013.g1.png",
       "image_alt": "Plate V — Tuscan Arcade Without Pedestal",
       "media_style": "dark-plate",
@@ -399,7 +399,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Hauendosi a fare l’ordine Toscano senza piedestallo si partirà tutta l’altezza sua in parti 17 1/2, et ciascuna di queste parti chiamaremo Modulo, il qual partiamo in 12 parti uguali, et con queste se ne forma tutto il detto ordine con…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0013.g1.png",
       "image_alt": "Plate V — Tuscan Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0013)",
       "facets": {
@@ -418,7 +418,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered V at foot center; ink folio 3 at top right. Includes half-column pier plans in the lower corners confirming Moduli 3 pier breadth and Moduli 2 column diameter.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0013.g1.png",
       "image_alt": "Plate V — Tuscan Arcade Without Pedestal — Critical Notes",
       "facets": {
@@ -437,7 +437,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate V prescribes the pedestal-free Tuscan arcade: total height divided into 17 1/2 modules (12 parts each), framing an exact 2:1 arch opening measuring 6 1/2 modules wide by 13 modules tall.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0013.g1.png",
       "image_alt": "Plate V — Tuscan Arcade Without Pedestal — Summary",
       "facets": {
@@ -456,7 +456,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate VI adds the 4 2/3-module pedestal (1/3 of the 14-module column) to the Tuscan arcade, yielding an exact rational total height of 22 1/6 modules and an 8 3/4 × 17 1/2-module arch opening.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0015.g1.png",
       "image_alt": "Plate VI — Tuscan Arcade With Pedestal",
       "media_style": "dark-plate",
@@ -476,7 +476,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Ma douendosi fare quest’ordine col suo piedestallo si partirà tutta l’altezza in parti 22 1/6, et ciò sia perche il piedestallo ricerca hauere in altezza la terza parte della sua colonna con la base et capitello, ch’essendo moduli 14, la…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0015.g1.png",
       "image_alt": "Plate VI — Tuscan Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0015)",
       "facets": {
@@ -495,7 +495,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered VI at foot center; ink folio 4 at top right. Demonstrates Vignola’s exact fractional arithmetic: 14/3 + 35/2 = 133/6 = 22 1/6 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0015.g1.png",
       "image_alt": "Plate VI — Tuscan Arcade With Pedestal — Critical Notes",
       "facets": {
@@ -514,7 +514,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate VI adds the 4 2/3-module pedestal (1/3 of the 14-module column) to the Tuscan arcade, yielding an exact rational total height of 22 1/6 modules and an 8 3/4 × 17 1/2-module arch opening.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0015.g1.png",
       "image_alt": "Plate VI — Tuscan Arcade With Pedestal — Summary",
       "facets": {
@@ -533,7 +533,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate VII enunciates Vignola’s famous 19-part universal proportion law (4:12:3 pedestal:column:entablature = 1/3 : 1 : 1/4) alongside detailed Tuscan pedestal and base moldings and the first Roman architectural glossary",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0017.g1.png",
       "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule",
       "media_style": "dark-plate",
@@ -553,7 +553,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Anchorche nell’ordine Toscano occorra di raro farui piedestallo, nodimeno l’ho messo qui in disegno per seguire l’ordine; auuertendo anchora che in tutti li cinque ordini per regola generale ho osseruato li piedestalli con suoi ornamenti…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0017.g1.png",
       "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule (Vignola, Rome, 1562 — BSB bsb10862998, f. 0017)",
       "facets": {
@@ -572,7 +572,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered VII at foot center; ink folio 5 at top right. Sum check at 12 parts/M: pedestal base (5 + 1 = 6 p = 1/2 M) + dado (3 M 8 p) + cap (4 + 2 = 6 p = 1/2 M) = 4 M 8 p = 4 2/3 M exactly.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0017.g1.png",
       "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule — Critical Notes",
       "facets": {
@@ -591,7 +591,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate VII enunciates Vignola’s famous 19-part universal proportion law (4:12:3 pedestal:column:entablature = 1/3 : 1 : 1/4) alongside detailed Tuscan pedestal and base moldings and the first Roman architectural glossary key (A–I).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0017.g1.png",
       "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule — Summary",
       "facets": {
@@ -610,7 +610,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate VIII provides full-scale Tuscan capital and entablature profiles with exact vertical heights and horizontal projections in 12ths of a module, plus the Roman molding lexicon A–R.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "Plate VIII — Tuscan Capital & Entablature",
       "media_style": "dark-plate",
@@ -630,7 +630,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Hauendo scritto in generale qui adietro le principali misure per far l’ordine Toscano, qui et nella faccia antecedente ho disegnato queste parti in grandi acciò particolarmente si possa uedere la diuisione d’ogni minimo membro con le…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "Plate VIII — Tuscan Capital & Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0019)",
       "facets": {
@@ -649,7 +649,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered VIII at foot center; ink folio 6 at top right. Exact vertical sum: cornice 16 p + frieze 14 p + architrave 12 p = 42 p = 3 1/2 M; capital 1 + 3 + 3 + 1 + 4 = 12 p = 1 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "Plate VIII — Tuscan Capital & Entablature — Critical Notes",
       "facets": {
@@ -668,7 +668,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate VIII provides full-scale Tuscan capital and entablature profiles with exact vertical heights and horizontal projections in 12ths of a module, plus the Roman molding lexicon A–R.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "Plate VIII — Tuscan Capital & Entablature — Summary",
       "facets": {
@@ -687,7 +687,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates IV–VIII establish the Tuscan order on Vitruvius Book IV Chapter 7 (14-module column, 3 1/2-module entablature, 4 2/3-module pedestal, 12-part module) and announce Vignola’s universal 19-part rule for dividing any total elevation…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "I. The Tuscan Order — Summary",
       "facets": {
@@ -705,7 +705,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates IX–XIV: 16-module column, 4-module entablature, 5 1/3-module pedestal, triglyph-metope synchronization, and both the Theatre of Marcellus (denticular) and Roman mutular cornices.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "II. The Doric Order",
       "media_style": "dark-plate",
@@ -724,7 +724,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate IX sets the Doric colonnade at 20 modules without pedestal (16-module column + 4-module entablature, 12 parts per module) with a 5 1/2-module intercolumniation synchronized to the triglyph-metope frieze.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
       "image_alt": "Plate IX — Doric Colonnade",
       "media_style": "dark-plate",
@@ -744,7 +744,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Il modo di dividere questo ordine Dorico senza piedestallo consiste nel partire tutta l’altezza in parti 20; di una di queste parti si forma il modulo, diviso in parti 12 come quello del Toscano. Alla base con l’imo scapo della colonna si…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
       "image_alt": "Plate IX — Doric Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0021)",
       "facets": {
@@ -763,7 +763,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered VIIII at foot center. Notice exact 5/6 necking diminution: M. 1, p. 8 = 20/12 M = 5/3 M diameter (5/6 M radius).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
       "image_alt": "Plate IX — Doric Colonnade — Critical Notes",
       "facets": {
@@ -782,7 +782,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate IX sets the Doric colonnade at 20 modules without pedestal (16-module column + 4-module entablature, 12 parts per module) with a 5 1/2-module intercolumniation synchronized to the triglyph-metope frieze.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
       "image_alt": "Plate IX — Doric Colonnade — Summary",
       "facets": {
@@ -801,7 +801,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate X proportions the pedestal-free Doric arcade on a 10-module center-to-center bay (7 M opening × 14 M height, 3 M piers) aligned to exact triglyph-metope modules, and states Vignola’s universal 1 1/3-module engaged-",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0023.g1.png",
       "image_alt": "Plate X — Doric Arcade Without Pedestal",
       "media_style": "dark-plate",
@@ -821,7 +821,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Per formare logge o portici d’ordine Dorico senza piedestallo si divide l’altezza in parti 20 per ottenere il modulo; si stabilisce la luce tra i pilastri in moduli 7 e la larghezza dei pilastri in moduli 3, cosicché la luce dell’arco…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0023.g1.png",
       "image_alt": "Plate X — Doric Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0023)",
       "facets": {
@@ -840,7 +840,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered X at foot center; ink folio 8 at top right. Pier plans in lower corners mark M. 1 1/3 projection explicitly.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0023.g1.png",
       "image_alt": "Plate X — Doric Arcade Without Pedestal — Critical Notes",
       "facets": {
@@ -859,7 +859,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate X proportions the pedestal-free Doric arcade on a 10-module center-to-center bay (7 M opening × 14 M height, 3 M piers) aligned to exact triglyph-metope modules, and states Vignola’s universal 1 1/3-module engaged-column projection…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0023.g1.png",
       "image_alt": "Plate X — Doric Arcade Without Pedestal — Summary",
       "facets": {
@@ -878,7 +878,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XI adds the 5 1/3-module Doric pedestal to produce a 25 1/3-module elevation and a 15-module center-to-center arcade bay (10 × 20 M clear arch) honoring exact triglyph spacing.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0025.g1.png",
       "image_alt": "Plate XI — Doric Arcade With Pedestal",
       "media_style": "dark-plate",
@@ -898,7 +898,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Per portici o logge d’ordine Dorico con piedestalli si parte l’intera altezza in parti 25 1/3 per ricavare il modulo; la larghezza tra i pilastri si fissa in moduli 10 e la larghezza dei pilastri in moduli 5, affinché la ripartizione di…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0025.g1.png",
       "image_alt": "Plate XI — Doric Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0025)",
       "facets": {
@@ -917,7 +917,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XI at foot center; ink folio 9 at top right. Note the Farnese fleur-de-lis shield carved in the central metope.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0025.g1.png",
       "image_alt": "Plate XI — Doric Arcade With Pedestal — Critical Notes",
       "facets": {
@@ -936,7 +936,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XI adds the 5 1/3-module Doric pedestal to produce a 25 1/3-module elevation and a 15-module center-to-center arcade bay (10 × 20 M clear arch) honoring exact triglyph spacing.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0025.g1.png",
       "image_alt": "Plate XI — Doric Arcade With Pedestal — Summary",
       "facets": {
@@ -955,7 +955,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XII details the 5 1/3-module Doric pedestal, Attic-Doric column base, two-fascia arch impost, and geometric compass constructions A and B for cutting Doric shaft fluting.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0027.g1.png",
       "image_alt": "Plate XII — Doric Pedestal, Base & Impost",
       "media_style": "dark-plate",
@@ -975,7 +975,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Il piedestallo Dorico misura in altezza moduli 5 e 1/3; l’imposta dell’arco qui sopra disegnata misura modulo 1, con i singoli membri ripartiti come indicato dai numeri.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0027.g1.png",
       "image_alt": "Plate XII — Doric Pedestal, Base & Impost (Vignola, Rome, 1562 — BSB bsb10862998, f. 0027)",
       "facets": {
@@ -994,7 +994,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XII at foot center; ink folio 10 at top right. Exact check: 1/2 + 4 + 5/6 = 16/3 = 5 1/3 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0027.g1.png",
       "image_alt": "Plate XII — Doric Pedestal, Base & Impost — Critical Notes",
       "facets": {
@@ -1013,7 +1013,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XII details the 5 1/3-module Doric pedestal, Attic-Doric column base, two-fascia arch impost, and geometric compass constructions A and B for cutting Doric shaft fluting.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0027.g1.png",
       "image_alt": "Plate XII — Doric Pedestal, Base & Impost — Summary",
       "facets": {
@@ -1032,7 +1032,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XIII documents Vignola’s canonical denticular Doric capital and entablature directly from Rome’s Theatre of Marcellus, including reflected soffit coffers and glossary terms A–G.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus)",
       "media_style": "dark-plate",
@@ -1052,7 +1052,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Questa parte d’ordine Dorico è ricavata dal Teatro di Marcello in Roma, come esposto nel proemio quale esempio, e conserva in disegno la medesima proporzione.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) (Vignola, Rome, 1562 — BSB bsb10862998, f. 0029)",
       "facets": {
@@ -1071,7 +1071,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XIII at foot center; ink folio 11 at top right. Note triglyph width 1 + 2 + 1 + 2 + 1 + 2 + 1 = 12 p = 1 M and square metope 18 p = 1 1/2 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) — Critical Notes",
       "facets": {
@@ -1090,7 +1090,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XIII documents Vignola’s canonical denticular Doric capital and entablature directly from Rome’s Theatre of Marcellus, including reflected soffit coffers and glossary terms A–G.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) — Summary",
       "facets": {
@@ -1109,7 +1109,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XIV offers Vignola’s alternate Roman mutular Doric entablature and enriched echinus capital, complete with reflected soffit plan (36 guttae per mutule) and glossary keys A–C.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0031.g1.png",
       "image_alt": "Plate XIV — Doric Mutular Entablature",
       "media_style": "dark-plate",
@@ -1129,7 +1129,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Quest’altra variante d’ordine Dorico è ricavata da diversi frammenti delle antichità di Roma e composta in modo tale che in opera riesce di ottimo effetto.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0031.g1.png",
       "image_alt": "Plate XIV — Doric Mutular Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0031)",
       "facets": {
@@ -1148,7 +1148,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XIIII at foot center; ink folio 12 at top right. Notice the Farnese lily badge carved inside the antique shield in the metope and on the capital necking.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0031.g1.png",
       "image_alt": "Plate XIV — Doric Mutular Entablature — Critical Notes",
       "facets": {
@@ -1167,7 +1167,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XIV offers Vignola’s alternate Roman mutular Doric entablature and enriched echinus capital, complete with reflected soffit plan (36 guttae per mutule) and glossary keys A–C.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0031.g1.png",
       "image_alt": "Plate XIV — Doric Mutular Entablature — Summary",
       "facets": {
@@ -1186,7 +1186,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates IX–XIV derive the Doric canon from the Theatre of Marcellus in Rome (16-module column, 4-module entablature, 5 1/3-module pedestal, 12-part module), coordinating 2:1 arch openings with exact triglyph-and-metope rhythm and offering…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "II. The Doric Order — Summary",
       "facets": {
@@ -1204,7 +1204,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates XV–XX: 18-module column, 4.5-module entablature, 6-module pedestal, 18-part module, Attic-Ionic base, capital plan, and the famous 12-center & 24-ray Ionic volute spiral constructions.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "III. The Ionic Order",
       "media_style": "dark-plate",
@@ -1223,7 +1223,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XV introduces the finer 18-part module for the Ionic colonnade (22 1/2 M total: 18 M column + 4 1/2 M entablature, intercolumniation 4 1/2 M).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
       "image_alt": "Plate XV — Ionic Colonnade",
       "media_style": "dark-plate",
@@ -1243,7 +1243,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Dovendosi edificare l’ordine Ionico senza piedestallo, tutta l’altezza si parte in 22 1/2 parti e di una si forma il modulo, suddiviso in 18 parti uguali perché quest’ordine più gentile del Toscano e del Dorico richiede divisioni più…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
       "image_alt": "Plate XV — Ionic Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0033)",
       "facets": {
@@ -1262,7 +1262,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XV at foot center; ink folio 13 at top right. Exact check: 1 + 16 1/3 + 2/3 = 18 M; 5/4 + 3/2 + 7/4 = 9/2 = 4 1/2 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
       "image_alt": "Plate XV — Ionic Colonnade — Critical Notes",
       "facets": {
@@ -1281,7 +1281,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XV introduces the finer 18-part module for the Ionic colonnade (22 1/2 M total: 18 M column + 4 1/2 M entablature, intercolumniation 4 1/2 M).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
       "image_alt": "Plate XV — Ionic Colonnade — Summary",
       "facets": {
@@ -1300,7 +1300,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XVI proportions the pedestal-free Ionic arcade on an 11 1/2-module bay (3 M piers framing an exact 1:2 opening of 8 1/2 × 17 M).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0035.g1.png",
       "image_alt": "Plate XVI — Ionic Arcade Without Pedestal",
       "media_style": "dark-plate",
@@ -1320,7 +1320,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Nei portici o logge d’ordine Ionico senza piedestallo i pilastri misurano moduli 3 in larghezza (spalletta 1/2 + colonna 2 + spalletta 1/2) e la luce del vano misura moduli 8 1/2 in larghezza per moduli 17 in altezza — proporzione doppia…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0035.g1.png",
       "image_alt": "Plate XVI — Ionic Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0035)",
       "facets": {
@@ -1339,7 +1339,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XVI at foot center; ink folio 14 at top right.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0035.g1.png",
       "image_alt": "Plate XVI — Ionic Arcade Without Pedestal — Critical Notes",
       "facets": {
@@ -1358,7 +1358,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XVI proportions the pedestal-free Ionic arcade on an 11 1/2-module bay (3 M piers framing an exact 1:2 opening of 8 1/2 × 17 M).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0035.g1.png",
       "image_alt": "Plate XVI — Ionic Arcade Without Pedestal — Summary",
       "facets": {
@@ -1377,7 +1377,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XVII adds the 6-module Ionic pedestal for a 28 1/2-module elevation and 15-module center-to-center arcade bay (11 × 22 M arch, 4 M piers), naming the scrolled keystone A (prothiride).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0037.g1.png",
       "image_alt": "Plate XVII — Ionic Arcade With Pedestal",
       "media_style": "dark-plate",
@@ -1397,7 +1397,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Nei portici o logge d’ordine Ionico con piedestalli l’intera altezza si divide in parti 28 1/2, essendo il piedestallo con i suoi ornamenti alto moduli 6 (terza parte della colonna di 18 moduli). La larghezza del vano misura moduli 11…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0037.g1.png",
       "image_alt": "Plate XVII — Ionic Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0037)",
       "facets": {
@@ -1416,7 +1416,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XVII at foot center. Physical note: the BSB copy bsb10862998 preserves an early paper crease/repair running diagonally across the lower third of this sheet without obscuring any dimension or text.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0037.g1.png",
       "image_alt": "Plate XVII — Ionic Arcade With Pedestal — Critical Notes",
       "facets": {
@@ -1435,7 +1435,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XVII adds the 6-module Ionic pedestal for a 28 1/2-module elevation and 15-module center-to-center arcade bay (11 × 22 M arch, 4 M piers), naming the scrolled keystone A (prothiride).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0037.g1.png",
       "image_alt": "Plate XVII — Ionic Arcade With Pedestal — Summary",
       "facets": {
@@ -1454,7 +1454,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XVIII details the 6-module Ionic pedestal, Vitruvian double-scotia Ionic base (A–C), and 1-module arch impost in 18ths of a module.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0039.g1.png",
       "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost",
       "media_style": "dark-plate",
@@ -1474,7 +1474,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "La cornice della imposta qui sopra disegnata misura modulo 1 in altezza e 1/3 di modulo in proiettura; i singoli membri del piedestallo, della base ionica (con doppia scozia) e dell’imposta sono espressi in diciottesimi di modulo.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0039.g1.png",
       "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost (Vignola, Rome, 1562 — BSB bsb10862998, f. 0039)",
       "facets": {
@@ -1493,7 +1493,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XVIII at foot center; ink folio 16 at top right. Exact check: 1/2 + 5 + 1/2 = 6 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0039.g1.png",
       "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost — Critical Notes",
       "facets": {
@@ -1512,7 +1512,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XVIII details the 6-module Ionic pedestal, Vitruvian double-scotia Ionic base (A–C), and 1-module arch impost in 18ths of a module.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0039.g1.png",
       "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost — Summary",
       "facets": {
@@ -1531,7 +1531,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XIX provides full-scale orthographic views (front, side bolster, reflected plan) of the Ionic capital anchored by twin catheti 2 modules apart, paired with the 4 1/2-module Ionic entablature.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0041.g1.png",
       "image_alt": "Plate XIX — Ionic Capital Plan & Entablature",
       "media_style": "dark-plate",
@@ -1551,7 +1551,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Per disegnare il capitello Ionico in pianta e profilo si tracciano due linee a perpendicolo distanti due moduli l’una dall’altra che passano per i centri degli occhi delle volute, chiamate Catheti. L’intera voluta misura 16 parti di…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0041.g1.png",
       "image_alt": "Plate XIX — Ionic Capital Plan & Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0041)",
       "facets": {
@@ -1570,7 +1570,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XVIIII at foot center; ink folio 17 at top right. Volute height partition: 8 + 2 + 6 = 16 parts (= 8/9 M).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0041.g1.png",
       "image_alt": "Plate XIX — Ionic Capital Plan & Entablature — Critical Notes",
       "facets": {
@@ -1589,7 +1589,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XIX provides full-scale orthographic views (front, side bolster, reflected plan) of the Ionic capital anchored by twin catheti 2 modules apart, paired with the 4 1/2-module Ionic entablature.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0041.g1.png",
       "image_alt": "Plate XIX — Ionic Capital Plan & Entablature — Summary",
       "facets": {
@@ -1608,7 +1608,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XX is Vignola’s geometric centerpiece for the Ionic order, presenting two exact ruler-and-compass algorithms for the volute spiral: the 12-center quarter-circle method (modeled in /studies/index) and a 25-st",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "Plate XX — Geometric Construction of the Ionic Volute",
       "media_style": "dark-plate",
@@ -1628,7 +1628,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Tracciato il Catheto della prima voluta e un’altra linea in squadra passante per il centro dell’occhio, si divide l’occhio secondo lo schema A (quadrato inscritto a 45° diviso in 12 punti numerati 1–12). Ponendo il compasso nel punto 1 si…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "Plate XX — Geometric Construction of the Ionic Volute (Vignola, Rome, 1562 — BSB bsb10862998, f. 0043)",
       "facets": {
@@ -1647,7 +1647,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XX at foot center; ink folio 18 at top right. Outer radius drops cleanly across quadrants p. 8, p. 7, p. 6, p. 5 around the 2-part eye. Directly drives render_ionic_volute_svg() in phiarchitect.vignola.models.geometry_2d.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "Plate XX — Geometric Construction of the Ionic Volute — Critical Notes",
       "facets": {
@@ -1666,7 +1666,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XX is Vignola’s geometric centerpiece for the Ionic order, presenting two exact ruler-and-compass algorithms for the volute spiral: the 12-center quarter-circle method (modeled in /studies/index) and a 25-station continuous spiral…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "Plate XX — Geometric Construction of the Ionic Volute — Summary",
       "facets": {
@@ -1685,7 +1685,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates XV–XX elevate the module subdivision to 18 parts for the slender Ionic order (18-module column, 4 1/2-module entablature, 6-module pedestal), detailing the Attic-Ionic base, bolster capital plan and section, and Plate XX’s…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "III. The Ionic Order — Summary",
       "facets": {
@@ -1703,7 +1703,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates XXI–XXVI (Plate XXIV wanting in witness): 20-module column, 5-module entablature, 7-module pedestal (32 modules total), geometric capital projection, and modillion cornice from the Pantheon and Roman Forum.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "IV. The Corinthian Order",
       "media_style": "dark-plate",
@@ -1722,7 +1722,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXI establishes the 25-module Corinthian colonnade (20 M column + 5 M entablature, 18-part module) with an exact 4 2/3-module intercolumniation tuned to modillion rhythm.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
       "image_alt": "Plate XXI — Corinthian Colonnade",
       "media_style": "dark-plate",
@@ -1742,7 +1742,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Per formare questo ordine Corintio senza piedestallo si divide tutta l’altezza in parti 25 e di una di queste si forma il modulo, suddiviso poi in parti 18 come nell’ordine Ionico. Le altezze principali risultano: base M. 1, fusto Moduli…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
       "image_alt": "Plate XXI — Corinthian Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0045)",
       "facets": {
@@ -1761,7 +1761,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXI at foot center; ink folio 19 at top right. Exact check: 1 + 50/3 + 7/3 = 20 M; 3/2 + 3/2 + 2 = 5 M.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
       "image_alt": "Plate XXI — Corinthian Colonnade — Critical Notes",
       "facets": {
@@ -1780,7 +1780,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXI establishes the 25-module Corinthian colonnade (20 M column + 5 M entablature, 18-part module) with an exact 4 2/3-module intercolumniation tuned to modillion rhythm.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
       "image_alt": "Plate XXI — Corinthian Colonnade — Summary",
       "facets": {
@@ -1799,7 +1799,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXII proportions the pedestal-free Corinthian arcade on a 12-module bay (9 × 18 M double-square arch opening, 3 M piers).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0047.g1.png",
       "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal",
       "media_style": "dark-plate",
@@ -1819,7 +1819,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Per archi di logge d’ordine Corintio senza piedestallo si dispongono i vani di moduli 9 in larghezza e moduli 18 in altezza (rapporto esatto 1:2), con pilastri larghi moduli 3 (spalletta 1/2 + colonna M. 2 + spalletta 1/2).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0047.g1.png",
       "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0047)",
       "facets": {
@@ -1838,7 +1838,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXII at foot center; ink folio 20 at top right. Pier plans show M. 2 column diameter and M. 1 1/3 projection.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0047.g1.png",
       "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal — Critical Notes",
       "facets": {
@@ -1857,7 +1857,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXII proportions the pedestal-free Corinthian arcade on a 12-module bay (9 × 18 M double-square arch opening, 3 M piers).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0047.g1.png",
       "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal — Summary",
       "facets": {
@@ -1876,7 +1876,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXIII sets the pedestaled Corinthian arcade at 32 modules total (confirming Vignola’s practical 7-module pedestal) with a tall 12 × 25 M arch opening and 4 M piers.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0049.g1.png",
       "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal",
       "media_style": "dark-plate",
@@ -1896,7 +1896,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Per logge o portici d’ordine Corintio con piedestalli si divide l’intera altezza in parti 32, prendendone una come modulo: 12 moduli formano la larghezza del vano e 25 moduli la sua altezza; benché l’altezza superi leggermente i due…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0049.g1.png",
       "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0049)",
       "facets": {
@@ -1915,7 +1915,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXIII at foot center; ink folio 21 at top right. Collation note: Plate XXIIII (Corinthian Pedestal & Base) is physically wanting between folios 0049 (Plate XXIII) and 0051 (Plate XXV) in BSB bsb10862998; its exact 7-module…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0049.g1.png",
       "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal — Critical Notes",
       "facets": {
@@ -1934,7 +1934,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXIII sets the pedestaled Corinthian arcade at 32 modules total (confirming Vignola’s practical 7-module pedestal) with a tall 12 × 25 M arch opening and 4 M piers.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0049.g1.png",
       "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal — Summary",
       "facets": {
@@ -1953,7 +1953,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXV gives Vignola’s complete projective geometry of the Corinthian capital (2 1/3 M high, 4 M diagonal abacus constructed via an equilateral triangle compass center + and linear leaf-projection envelope).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation",
       "media_style": "dark-plate",
@@ -1973,7 +1973,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Con la pianta e il profilo di questo capitello Corintio si ricavano tutte le misure: dalla pianta si stabiliscono le larghezze costruendo un quadrato avente diagonale di moduli 4 (Parte 72), su ciascun lato del quale si costruisce un…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation (Vignola, Rome, 1562 — BSB bsb10862998, f. 0051)",
       "facets": {
@@ -1992,7 +1992,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXV at foot center; ink folio 22 at top right (confirming Plate XXIV was already absent when early ink foliation was entered).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation — Critical Notes",
       "facets": {
@@ -2011,7 +2011,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXV gives Vignola’s complete projective geometry of the Corinthian capital (2 1/3 M high, 4 M diagonal abacus constructed via an equilateral triangle compass center + and linear leaf-projection envelope).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation — Summary",
       "facets": {
@@ -2030,7 +2030,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXVI codifies Vignola’s 5-module Corinthian entablature synthesized from the Pantheon and Temple of Castor and Pollux, aligning modillions, dentils, ovoli, and reflected soffit coffers on exact vertical axes.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0053.g1.png",
       "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice",
       "media_style": "dark-plate",
@@ -2050,7 +2050,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Questa cornice Corintia è tratta da diversi monumenti di Roma, ma principalmente dalla Rotonda (Pantheon) e dalle tre colonne del Foro Romano (Tempio di Castore e Polluce); confrontati i membri principali, ne ho fissata la regola senza…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0053.g1.png",
       "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice (Vignola, Rome, 1562 — BSB bsb10862998, f. 0053)",
       "facets": {
@@ -2069,7 +2069,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXVI at foot center; ink folio 23 at top right.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0053.g1.png",
       "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice — Critical Notes",
       "facets": {
@@ -2088,7 +2088,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXVI codifies Vignola’s 5-module Corinthian entablature synthesized from the Pantheon and Temple of Castor and Pollux, aligning modillions, dentils, ovoli, and reflected soffit coffers on exact vertical axes.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0053.g1.png",
       "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice — Summary",
       "facets": {
@@ -2107,7 +2107,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates XXI–XXVI (Plate XXIV wanting in the BSB München witness) synthesize the Pantheon (Rotonda) and Temple of Castor and Pollux in the Roman Forum into a 20-module column, 5-module entablature, and 7-module pedestal (32 modules total)…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "IV. The Corinthian Order — Summary",
       "facets": {
@@ -2125,7 +2125,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates XXVII–XXXII: Composite pedestal, capital, and entablature; antique Roman zoomorphic capitals and Attic base; dual entasis & Solomonic twisted-column constructions; and the Palazzo Farnese crowning cornice.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "V. The Composite Order & Geometric Appendices",
       "media_style": "dark-plate",
@@ -2144,7 +2144,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXVII confirms the exact 7-module (126/18 parts) Composite/Corinthian pedestal height and details the rich double-scotia Composite base.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
       "image_alt": "Plate XXVII — Composite Pedestal & Base",
       "media_style": "dark-plate",
@@ -2164,7 +2164,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Questo piedestallo Composito conserva le medesime proporzioni generali del Corintio, variando solamente i membri della cimasa e del basamento come si osserva dalle quote. Poiché l’intero ordine Composito mantiene le stesse proporzioni del…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
       "image_alt": "Plate XXVII — Composite Pedestal & Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0055)",
       "facets": {
@@ -2183,7 +2183,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXVII at foot center; ink folio 24 at top right. Crucial witness verifying 14 + 100 + 12 = 126 parts = 7 M for both Corinthian and Composite pedestals.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
       "image_alt": "Plate XXVII — Composite Pedestal & Base — Critical Notes",
       "facets": {
@@ -2202,7 +2202,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXVII confirms the exact 7-module (126/18 parts) Composite/Corinthian pedestal height and details the rich double-scotia Composite base.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
       "image_alt": "Plate XXVII — Composite Pedestal & Base — Summary",
       "facets": {
@@ -2221,7 +2221,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXVIII constructs the 2 1/3-module Composite capital in orthographic plan and elevation, marrying the Corinthian two-tier acanthus bell with diagonal Ionic volutes.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation",
       "media_style": "dark-plate",
@@ -2241,7 +2241,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Questa pianta e profilo del capitello Composito segue il medesimo procedimento costruttivo descritto per il Corintio, con la sola variante che al posto dei caulicoli si innestano volute angolari costruite secondo la regola dell’ordine…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation (Vignola, Rome, 1562 — BSB bsb10862998, f. 0057)",
       "facets": {
@@ -2260,7 +2260,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXVIII at foot center; ink folio 25 at top right.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation — Critical Notes",
       "facets": {
@@ -2279,7 +2279,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXVIII constructs the 2 1/3-module Composite capital in orthographic plan and elevation, marrying the Corinthian two-tier acanthus bell with diagonal Ionic volutes.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation — Summary",
       "facets": {
@@ -2298,7 +2298,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXIX details the 5-module Composite entablature (two-fascia architrave, putti-and-scroll frieze, bold denticular cornice, and reflected soffit) paired with the full Composite capital.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0059.g1.png",
       "image_alt": "Plate XXIX — Composite Entablature",
       "media_style": "dark-plate",
@@ -2318,7 +2318,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Questo ordine Composito — capitello, architrave, fregio e cornice — è tratto da diversi luoghi tra le antichità di Roma e ridotto alle stesse proporzioni complessive dell’ordine Corintio, minutamente numerate in moduli e diciottesimi di…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0059.g1.png",
       "image_alt": "Plate XXIX — Composite Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0059)",
       "facets": {
@@ -2337,7 +2337,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXVIIII at foot center; ink folio 26 at top right.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0059.g1.png",
       "image_alt": "Plate XXIX — Composite Entablature — Critical Notes",
       "facets": {
@@ -2356,7 +2356,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXIX details the 5-module Composite entablature (two-fascia architrave, putti-and-scroll frieze, bold denticular cornice, and reflected soffit) paired with the full Composite capital.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0059.g1.png",
       "image_alt": "Plate XXIX — Composite Entablature — Summary",
       "facets": {
@@ -2375,7 +2375,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXX documents two antique Roman zoomorphic Composite capitals (eagles of Jupiter and griffins) alongside Vignola’s canonical 18-part proportional profile of the Vitruvian Attic base (Atticurga).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0061.g1.png",
       "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base",
       "media_style": "dark-plate",
@@ -2395,7 +2395,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Tra le anticaglie di Roma si trovano varietà quasi infinite di capitelli senza nome proprio, tutti riuniti sotto il termine generale di compositi poiché seguono le proporzioni principali dello Ionico e del Corintio, sostituendo ai…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0061.g1.png",
       "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0061)",
       "facets": {
@@ -2414,7 +2414,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXX at foot center; ink folio 27 at top right. Includes a small compass construction at lower left defining the two-arc scotia tangent profile.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0061.g1.png",
       "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base — Critical Notes",
       "facets": {
@@ -2433,7 +2433,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXX documents two antique Roman zoomorphic Composite capitals (eagles of Jupiter and griffins) alongside Vignola’s canonical 18-part proportional profile of the Vitruvian Attic base (Atticurga).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0061.g1.png",
       "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base — Summary",
       "facets": {
@@ -2452,7 +2452,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXXI is Vignola’s supreme geometric treatise plate, uniting the classical semicircle entasis rule, his own newly invented conchoid-of-Nicomedes diminution construction, and the 48-station orthographic projection of",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0063.g1.png",
       "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft",
       "media_style": "dark-plate",
@@ -2472,7 +2472,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Determinata l’altezza e la grossezza della colonna (Moduli 2), la terza parte inferiore sale cilindrica; alla quota di un terzo si descrive un semicerchio di raggio 1 modulo, si cala la perpendicolare dal sommo scapo e si divide l’arco…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0063.g1.png",
       "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft (Vignola, Rome, 1562 — BSB bsb10862998, f. 0063)",
       "facets": {
@@ -2491,7 +2491,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate numbered XXXI at foot center; ink folio 28 at top right. Directly pairs with entasis_profile() and render_vignola_entasis_svg() in phiarchitect.vignola.models.geometry_2d.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0063.g1.png",
       "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft — Critical Notes",
       "facets": {
@@ -2510,7 +2510,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXXI is Vignola’s supreme geometric treatise plate, uniting the classical semicircle entasis rule, his own newly invented conchoid-of-Nicomedes diminution construction, and the 48-station orthographic projection of St. Peter’s…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0063.g1.png",
       "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft — Summary",
       "facets": {
@@ -2529,7 +2529,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXXII concludes the 1562 Regola with Vignola’s famous original Palazzo Farnese crowning cornice (exact 1:11 cornice-to-facade height ratio), rusticated quoin rhythm, and Farnese Greek mottoes.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0065.g1.png",
       "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice",
       "media_style": "dark-plate",
@@ -2549,7 +2549,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Questa cornice, che ho messa più volte in opera per finimento di facciate e conosciuto che riesce molto grata, benché sia di mia invenzione non mi è parso sconvenevole porla in ultimo di questa operetta a soddisfazione di chi se ne…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0065.g1.png",
       "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice (Vignola, Rome, 1562 — BSB bsb10862998, f. 0065)",
       "facets": {
@@ -2568,7 +2568,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Final copperplate numbered XXXII at foot center; ink folio 29 at top right. Followed by nine blank rear flyleaves (0067–0075) and rear binding board (0076).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0065.g1.png",
       "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice — Critical Notes",
       "facets": {
@@ -2587,7 +2587,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate XXXII concludes the 1562 Regola with Vignola’s famous original Palazzo Farnese crowning cornice (exact 1:11 cornice-to-facade height ratio), rusticated quoin rhythm, and Farnese Greek mottoes.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0065.g1.png",
       "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice — Summary",
       "facets": {
@@ -2606,7 +2606,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plates XXVII–XXXII apply the 20-module Corinthian frame to the Roman Composite order (confirming the 7-module = 126-part pedestal on Plate XXVII), document antique Roman zoomorphic capitals and the Vitruvian Attic base (Plate XXX)…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "V. The Composite Order & Geometric Appendices — Summary",
       "facets": {
@@ -2624,7 +2624,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved portrait frontispiece (Plate I), Papal Motu Proprio of Pius IV (Plate II), and Vignola’s dedication to Cardinal Farnese and Preface to the Readers (Plate III).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Front Matter — Frontispiece, Privilege & Preface",
       "media_style": "dark-plate",
@@ -2643,7 +2643,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved architectural portrait frontispiece (Plate I) framing Vignola with dividers inside a Composite tabernacle crowned by the Farnese coat of arms and two suspended rhombicuboctahedral lanterns.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Plate I — Engraved Portrait Frontispiece",
       "media_style": "dark-plate",
@@ -2663,7 +2663,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "REGOLA DELLI CINQVE ORDINI D’ARCHITETTVRA DI M. IACOMO BAROZZIO DA VIGNOLA.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Plate I — Engraved Portrait Frontispiece (Vignola, Rome, 1562 — BSB bsb10862998, f. 0005)",
       "facets": {
@@ -2682,7 +2682,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "First leaf of the copperplate sequence (unnumbered in plate; Plate I by collation). Verso (0006.png) bears the rectangular ownership stamp BIBLIOTHECA REGIA MONACENSIS. Faint handwritten pencil note [um 1600] below the cartouche and…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Plate I — Engraved Portrait Frontispiece — Critical Notes",
       "facets": {
@@ -2701,7 +2701,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved architectural portrait frontispiece (Plate I) framing Vignola with dividers inside a Composite tabernacle crowned by the Farnese coat of arms and two suspended rhombicuboctahedral lanterns.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Plate I — Engraved Portrait Frontispiece — Summary",
       "facets": {
@@ -2720,7 +2720,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved Latin papal privilege (Plate II) issued by Pope Pius IV protecting Vignola’s treatise for ten years under penalty of 500 gold ducats and excommunication, noting parallel royal and ducal privileges across Spain,",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0007.g1.png",
       "image_alt": "Plate II — Papal Privilege of Pius IV",
       "media_style": "dark-plate",
@@ -2740,7 +2740,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "MOTV PROPRIO etc. Cum sicut accepimus, dilectus filius Iacobus Barozzi de Vignola unum Architecturae librum, quinque ordines siue modos edificandi in se continentem, ex antiquitatum Vrbis edificijs extractum, artem huiusmodi callentibus…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0007.g1.png",
       "image_alt": "Plate II — Papal Privilege of Pius IV (Vignola, Rome, 1562 — BSB bsb10862998, f. 0007)",
       "facets": {
@@ -2759,7 +2759,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved cursive Chancery hand signed with papal cipher Placet motu proprio and Roman numeral II at foot center. Upper right margin bears the later stamp BAYERISCHE STAATSBIBLIOTHEK MUENCHEN.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0007.g1.png",
       "image_alt": "Plate II — Papal Privilege of Pius IV — Critical Notes",
       "facets": {
@@ -2778,7 +2778,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved Latin papal privilege (Plate II) issued by Pope Pius IV protecting Vignola’s treatise for ten years under penalty of 500 gold ducats and excommunication, noting parallel royal and ducal privileges across Spain, France, Venice…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0007.g1.png",
       "image_alt": "Plate II — Papal Privilege of Pius IV — Summary",
       "facets": {
@@ -2797,7 +2797,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate III carries Vignola’s dedication to Cardinal Farnese and his methodological manifesto: all five orders are grounded on measured Roman monuments, unified by simple rational numbers analogous to musical harmony, and",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0009.g1.png",
       "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface",
       "media_style": "dark-plate",
@@ -2817,7 +2817,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Dapoiche il dedicare le sue fatiche a quelli huomini, i quali per nobiltà, grandezza di animo, virtuose operationi, et ricchezze amplissime soprastanno agli altri, è tanto in uso nella fronte di ciascuna opera che per adornarne il mondo…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0009.g1.png",
       "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface (Vignola, Rome, 1562 — BSB bsb10862998, f. 0009)",
       "facets": {
@@ -2836,7 +2836,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Engraved plate numbered III at foot center. Key methodological anchor linking architecture, Vitruvian optics, perspective, and musical proportion (li Musici nella lor scienza).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0009.g1.png",
       "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface — Critical Notes",
       "facets": {
@@ -2855,7 +2855,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Plate III carries Vignola’s dedication to Cardinal Farnese and his methodological manifesto: all five orders are grounded on measured Roman monuments, unified by simple rational numbers analogous to musical harmony, and freed from local…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0009.g1.png",
       "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface — Summary",
       "facets": {
@@ -2874,7 +2874,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "The three opening copperplates establish the patronage, legal protection, and methodological core of Vignola’s treatise: the engraved portrait frontispiece beneath the Farnese arms (Plate I), Pope Pius IV’s ten-year papal copyright motu…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Front Matter — Frontispiece, Privilege & Preface — Summary",
       "facets": {
@@ -2894,7 +2894,7 @@
       "hero_kicker": "Architectural Codex · 1562",
       "description": "Jacopo Barozzi da Vignola’s modular treatise establishing exact rational ratios for the Tuscan, Doric, Ionic, Corinthian, and Composite orders across 31 surviving copperplates of the BSB München witness.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Canon of the Five Orders of Architecture",
       "media_style": "dark-plate",
@@ -2919,7 +2919,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Jacopo Barozzi da Vignola’s Regola delli cinque ordini d’architettura (Rome, 1562) unified Renaissance architectural proportion into a single rational grammar governed by the lower column radius (modulo M). Across 31 surviving…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Canon of the Five Orders of Architecture — Summary",
       "facets": {
@@ -2937,7 +2937,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Canon of the Five Orders of Architecture",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Archival Sources & Edition Provenance"
     },
     "studies/composite/index": {
@@ -2949,7 +2949,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "All 9 individually watertight 3D architectural components of Vignola’s Composite Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_composite.png",
       "image_alt": "Composite Order — 3D Component Study (Plates XXVII–XXXII)"
     },
@@ -2962,7 +2962,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "All 9 individually watertight 3D architectural components of Vignola’s Corinthian Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_corinthian.png",
       "image_alt": "Corinthian Order — 3D Component Study (Plates XXI–XXVI)"
     },
@@ -2975,7 +2975,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "All 9 individually watertight 3D architectural components of Vignola’s Doric Order (25 1/3 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_doric.png",
       "image_alt": "Doric Order — 3D Component Study (Plates IX–XIV)"
     },
@@ -2988,7 +2988,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "All Five Classical Orders of Vignola (Tuscan, Doric, Ionic, Corinthian, Composite) modeled across 45 individually watertight 3D architectural components with interactive WebGL2 explorer and exact 2D entasis/volute constructions.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_five_orders_3d.png",
       "image_alt": "2D & 3D Component Studies"
     },
@@ -3001,7 +3001,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "All 9 individually watertight 3D architectural components of Vignola’s Ionic Order (28 1/2 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_ionic.png",
       "image_alt": "Ionic Order — 3D Component Study (Plates XV–XX)"
     },
@@ -3014,7 +3014,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "All 9 individually watertight 3D architectural components of Vignola’s Tuscan Order (22 1/6 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_3d_tuscan.png",
       "image_alt": "Tuscan Order — 3D Component Study (Plates IV–VIII)"
     },
@@ -3026,7 +3026,7 @@
       "url": "https://phiarchitect.github.io/vignola/todos/",
       "kicker": "phiarchitect • vignola",
       "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Todos"
     },
     "usage/index": {
@@ -3038,7 +3038,7 @@
       "kicker": "phiarchitect • vignola",
       "description": "Run the vignola command-line interface or verify the repository locally with uv on Python 3.13:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/vignola/_static/medallion.svg",
       "image_alt": "Usage"
     }
   },
