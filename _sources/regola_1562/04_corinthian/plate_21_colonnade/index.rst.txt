@@ -5,6 +5,7 @@
 :folios: regola_1562:0045
 :excerpt: Plate XXI establishes the 25-module Corinthian colonnade (20 M column + 5 M entablature, 18-part module) with an exact 4 2/3-module intercolumniation tuned to modillion rhythm.
 :canonical_id: Plate XXI
+:featured_image: 0045.g1.png
 :card_image: 0045.g1.png
 :media_style: dark-plate
 

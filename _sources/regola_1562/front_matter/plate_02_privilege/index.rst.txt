@@ -5,6 +5,7 @@
 :folios: regola_1562:0007
 :excerpt: Engraved Latin papal privilege (Plate II) issued by Pope Pius IV protecting Vignola's treatise for ten years under penalty of 500 gold ducats and excommunication, noting parallel royal and ducal privileges across Spain, 
 :canonical_id: Plate II
+:featured_image: 0007.g1.png
 :card_image: 0007.g1.png
 :media_style: dark-plate
 

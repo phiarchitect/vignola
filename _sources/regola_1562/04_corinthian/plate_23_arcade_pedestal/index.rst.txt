@@ -5,6 +5,7 @@
 :folios: regola_1562:0049
 :excerpt: Plate XXIII sets the pedestaled Corinthian arcade at 32 modules total (confirming Vignola's practical 7-module pedestal) with a tall 12 × 25 M arch opening and 4 M piers.
 :canonical_id: Plate XXIII
+:featured_image: 0049.g1.png
 :card_image: 0049.g1.png
 :media_style: dark-plate
 

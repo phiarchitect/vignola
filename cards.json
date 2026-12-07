@@ -104,8 +104,8 @@
       "description": "A Digital Scriptorium Book Codex and parametric 2D/3D modeling archive for Jacopo Barozzi da Vignola’s Regola delli cinque ordini d’architettura (Rome, 1562), captured from the lifetime Roman copperplate exemplar at Bayerische…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/vignola_five_orders_3d.png",
-      "image_alt": "All Five Vignola Classical Orders Modeled in Component 3D"
+      "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
+      "image_alt": "Jacopo Barozzi da Vignola"
     },
     "log/26.339-000000/index": {
       "id": "log/26.339-000000/index",
@@ -284,8 +284,9 @@
       "description": "Plates IV–VIII: 14-module column, 3.5-module entablature, 4 2/3-module pedestal, 12-part module, and Vignola’s universal 19-part total height division.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
-      "image_alt": "Plate IV — Tuscan Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0011)",
+      "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
+      "image_alt": "I. The Tuscan Order",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -342,7 +343,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
-      "image_alt": "Plate IV — Tuscan Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0011)",
+      "image_alt": "Plate IV — Tuscan Colonnade — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -361,7 +362,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0011.g1.png",
-      "image_alt": "Plate IV — Tuscan Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0011)",
+      "image_alt": "Plate IV — Tuscan Colonnade — Summary",
       "facets": {
         "languages": [
           "English",
@@ -419,7 +420,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0013.g1.png",
-      "image_alt": "Plate V — Tuscan Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0013)",
+      "image_alt": "Plate V — Tuscan Arcade Without Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -438,7 +439,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0013.g1.png",
-      "image_alt": "Plate V — Tuscan Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0013)",
+      "image_alt": "Plate V — Tuscan Arcade Without Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -496,7 +497,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0015.g1.png",
-      "image_alt": "Plate VI — Tuscan Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0015)",
+      "image_alt": "Plate VI — Tuscan Arcade With Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -515,7 +516,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0015.g1.png",
-      "image_alt": "Plate VI — Tuscan Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0015)",
+      "image_alt": "Plate VI — Tuscan Arcade With Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -573,7 +574,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0017.g1.png",
-      "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule (Vignola, Rome, 1562 — BSB bsb10862998, f. 0017)",
+      "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -592,7 +593,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0017.g1.png",
-      "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule (Vignola, Rome, 1562 — BSB bsb10862998, f. 0017)",
+      "image_alt": "Plate VII — Tuscan Pedestal, Base & 19-Part Rule — Summary",
       "facets": {
         "languages": [
           "English",
@@ -650,7 +651,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
-      "image_alt": "Plate VIII — Tuscan Capital & Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0019)",
+      "image_alt": "Plate VIII — Tuscan Capital & Entablature — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -669,7 +670,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
-      "image_alt": "Plate VIII — Tuscan Capital & Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0019)",
+      "image_alt": "Plate VIII — Tuscan Capital & Entablature — Summary",
       "facets": {
         "languages": [
           "English",
@@ -687,6 +688,7 @@
       "description": "Plates IV–VIII establish the Tuscan order on Vitruvius Book IV Chapter 7 (14-module column, 3 1/2-module entablature, 4 2/3-module pedestal, 12-part module) and announce Vignola’s universal 19-part rule for dividing any total elevation…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0019.g1.png",
       "image_alt": "I. The Tuscan Order — Summary",
       "facets": {
         "languages": [
@@ -704,8 +706,9 @@
       "description": "Plates IX–XIV: 16-module column, 4-module entablature, 5 1/3-module pedestal, triglyph-metope synchronization, and both the Theatre of Marcellus (denticular) and Roman mutular cornices.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
-      "image_alt": "Plate IX — Doric Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0021)",
+      "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
+      "image_alt": "II. The Doric Order",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -762,7 +765,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
-      "image_alt": "Plate IX — Doric Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0021)",
+      "image_alt": "Plate IX — Doric Colonnade — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -781,7 +784,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0021.g1.png",
-      "image_alt": "Plate IX — Doric Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0021)",
+      "image_alt": "Plate IX — Doric Colonnade — Summary",
       "facets": {
         "languages": [
           "English",
@@ -839,7 +842,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0023.g1.png",
-      "image_alt": "Plate X — Doric Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0023)",
+      "image_alt": "Plate X — Doric Arcade Without Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -858,7 +861,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0023.g1.png",
-      "image_alt": "Plate X — Doric Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0023)",
+      "image_alt": "Plate X — Doric Arcade Without Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -916,7 +919,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0025.g1.png",
-      "image_alt": "Plate XI — Doric Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0025)",
+      "image_alt": "Plate XI — Doric Arcade With Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -935,7 +938,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0025.g1.png",
-      "image_alt": "Plate XI — Doric Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0025)",
+      "image_alt": "Plate XI — Doric Arcade With Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -993,7 +996,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0027.g1.png",
-      "image_alt": "Plate XII — Doric Pedestal, Base & Impost (Vignola, Rome, 1562 — BSB bsb10862998, f. 0027)",
+      "image_alt": "Plate XII — Doric Pedestal, Base & Impost — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1012,7 +1015,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0027.g1.png",
-      "image_alt": "Plate XII — Doric Pedestal, Base & Impost (Vignola, Rome, 1562 — BSB bsb10862998, f. 0027)",
+      "image_alt": "Plate XII — Doric Pedestal, Base & Impost — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1070,7 +1073,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
-      "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) (Vignola, Rome, 1562 — BSB bsb10862998, f. 0029)",
+      "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1089,7 +1092,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
-      "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) (Vignola, Rome, 1562 — BSB bsb10862998, f. 0029)",
+      "image_alt": "Plate XIII — Doric Denticular Entablature (Theatre of Marcellus) — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1147,7 +1150,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0031.g1.png",
-      "image_alt": "Plate XIV — Doric Mutular Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0031)",
+      "image_alt": "Plate XIV — Doric Mutular Entablature — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1166,7 +1169,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0031.g1.png",
-      "image_alt": "Plate XIV — Doric Mutular Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0031)",
+      "image_alt": "Plate XIV — Doric Mutular Entablature — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1184,6 +1187,7 @@
       "description": "Plates IX–XIV derive the Doric canon from the Theatre of Marcellus in Rome (16-module column, 4-module entablature, 5 1/3-module pedestal, 12-part module), coordinating 2:1 arch openings with exact triglyph-and-metope rhythm and offering…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0029.g1.png",
       "image_alt": "II. The Doric Order — Summary",
       "facets": {
         "languages": [
@@ -1201,8 +1205,9 @@
       "description": "Plates XV–XX: 18-module column, 4.5-module entablature, 6-module pedestal, 18-part module, Attic-Ionic base, capital plan, and the famous 12-center & 24-ray Ionic volute spiral constructions.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
-      "image_alt": "Plate XV — Ionic Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0033)",
+      "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
+      "image_alt": "III. The Ionic Order",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -1259,7 +1264,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
-      "image_alt": "Plate XV — Ionic Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0033)",
+      "image_alt": "Plate XV — Ionic Colonnade — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1278,7 +1283,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0033.g1.png",
-      "image_alt": "Plate XV — Ionic Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0033)",
+      "image_alt": "Plate XV — Ionic Colonnade — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1336,7 +1341,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0035.g1.png",
-      "image_alt": "Plate XVI — Ionic Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0035)",
+      "image_alt": "Plate XVI — Ionic Arcade Without Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1355,7 +1360,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0035.g1.png",
-      "image_alt": "Plate XVI — Ionic Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0035)",
+      "image_alt": "Plate XVI — Ionic Arcade Without Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1413,7 +1418,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0037.g1.png",
-      "image_alt": "Plate XVII — Ionic Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0037)",
+      "image_alt": "Plate XVII — Ionic Arcade With Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1432,7 +1437,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0037.g1.png",
-      "image_alt": "Plate XVII — Ionic Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0037)",
+      "image_alt": "Plate XVII — Ionic Arcade With Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1490,7 +1495,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0039.g1.png",
-      "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost (Vignola, Rome, 1562 — BSB bsb10862998, f. 0039)",
+      "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1509,7 +1514,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0039.g1.png",
-      "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost (Vignola, Rome, 1562 — BSB bsb10862998, f. 0039)",
+      "image_alt": "Plate XVIII — Ionic Pedestal, Base & Impost — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1567,7 +1572,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0041.g1.png",
-      "image_alt": "Plate XIX — Ionic Capital Plan & Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0041)",
+      "image_alt": "Plate XIX — Ionic Capital Plan & Entablature — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1586,7 +1591,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0041.g1.png",
-      "image_alt": "Plate XIX — Ionic Capital Plan & Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0041)",
+      "image_alt": "Plate XIX — Ionic Capital Plan & Entablature — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1644,7 +1649,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
-      "image_alt": "Plate XX — Geometric Construction of the Ionic Volute (Vignola, Rome, 1562 — BSB bsb10862998, f. 0043)",
+      "image_alt": "Plate XX — Geometric Construction of the Ionic Volute — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1663,7 +1668,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
-      "image_alt": "Plate XX — Geometric Construction of the Ionic Volute (Vignola, Rome, 1562 — BSB bsb10862998, f. 0043)",
+      "image_alt": "Plate XX — Geometric Construction of the Ionic Volute — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1681,6 +1686,7 @@
       "description": "Plates XV–XX elevate the module subdivision to 18 parts for the slender Ionic order (18-module column, 4 1/2-module entablature, 6-module pedestal), detailing the Attic-Ionic base, bolster capital plan and section, and Plate XX’s…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0043.g1.png",
       "image_alt": "III. The Ionic Order — Summary",
       "facets": {
         "languages": [
@@ -1698,8 +1704,9 @@
       "description": "Plates XXI–XXVI (Plate XXIV wanting in witness): 20-module column, 5-module entablature, 7-module pedestal (32 modules total), geometric capital projection, and modillion cornice from the Pantheon and Roman Forum.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
-      "image_alt": "Plate XXI — Corinthian Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0045)",
+      "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
+      "image_alt": "IV. The Corinthian Order",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -1756,7 +1763,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
-      "image_alt": "Plate XXI — Corinthian Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0045)",
+      "image_alt": "Plate XXI — Corinthian Colonnade — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1775,7 +1782,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0045.g1.png",
-      "image_alt": "Plate XXI — Corinthian Colonnade (Vignola, Rome, 1562 — BSB bsb10862998, f. 0045)",
+      "image_alt": "Plate XXI — Corinthian Colonnade — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1833,7 +1840,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0047.g1.png",
-      "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0047)",
+      "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1852,7 +1859,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0047.g1.png",
-      "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0047)",
+      "image_alt": "Plate XXII — Corinthian Arcade Without Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1910,7 +1917,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0049.g1.png",
-      "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0049)",
+      "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -1929,7 +1936,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0049.g1.png",
-      "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal (Vignola, Rome, 1562 — BSB bsb10862998, f. 0049)",
+      "image_alt": "Plate XXIII — Corinthian Arcade With Pedestal — Summary",
       "facets": {
         "languages": [
           "English",
@@ -1987,7 +1994,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
-      "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation (Vignola, Rome, 1562 — BSB bsb10862998, f. 0051)",
+      "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2006,7 +2013,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
-      "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation (Vignola, Rome, 1562 — BSB bsb10862998, f. 0051)",
+      "image_alt": "Plate XXV — Corinthian Capital Plan & Elevation — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2064,7 +2071,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0053.g1.png",
-      "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice (Vignola, Rome, 1562 — BSB bsb10862998, f. 0053)",
+      "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2083,7 +2090,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0053.g1.png",
-      "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice (Vignola, Rome, 1562 — BSB bsb10862998, f. 0053)",
+      "image_alt": "Plate XXVI — Corinthian Entablature & Modillion Cornice — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2101,6 +2108,7 @@
       "description": "Plates XXI–XXVI (Plate XXIV wanting in the BSB München witness) synthesize the Pantheon (Rotonda) and Temple of Castor and Pollux in the Roman Forum into a 20-module column, 5-module entablature, and 7-module pedestal (32 modules total)…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0051.g1.png",
       "image_alt": "IV. The Corinthian Order — Summary",
       "facets": {
         "languages": [
@@ -2118,8 +2126,9 @@
       "description": "Plates XXVII–XXXII: Composite pedestal, capital, and entablature; antique Roman zoomorphic capitals and Attic base; dual entasis & Solomonic twisted-column constructions; and the Palazzo Farnese crowning cornice.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
-      "image_alt": "Plate XXVII — Composite Pedestal & Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0055)",
+      "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
+      "image_alt": "V. The Composite Order & Geometric Appendices",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -2176,7 +2185,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
-      "image_alt": "Plate XXVII — Composite Pedestal & Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0055)",
+      "image_alt": "Plate XXVII — Composite Pedestal & Base — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2195,7 +2204,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0055.g1.png",
-      "image_alt": "Plate XXVII — Composite Pedestal & Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0055)",
+      "image_alt": "Plate XXVII — Composite Pedestal & Base — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2253,7 +2262,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
-      "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation (Vignola, Rome, 1562 — BSB bsb10862998, f. 0057)",
+      "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2272,7 +2281,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
-      "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation (Vignola, Rome, 1562 — BSB bsb10862998, f. 0057)",
+      "image_alt": "Plate XXVIII — Composite Capital Plan & Elevation — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2330,7 +2339,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0059.g1.png",
-      "image_alt": "Plate XXIX — Composite Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0059)",
+      "image_alt": "Plate XXIX — Composite Entablature — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2349,7 +2358,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0059.g1.png",
-      "image_alt": "Plate XXIX — Composite Entablature (Vignola, Rome, 1562 — BSB bsb10862998, f. 0059)",
+      "image_alt": "Plate XXIX — Composite Entablature — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2407,7 +2416,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0061.g1.png",
-      "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0061)",
+      "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2426,7 +2435,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0061.g1.png",
-      "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base (Vignola, Rome, 1562 — BSB bsb10862998, f. 0061)",
+      "image_alt": "Plate XXX — Antique Composite Capitals & Attic Base — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2484,7 +2493,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0063.g1.png",
-      "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft (Vignola, Rome, 1562 — BSB bsb10862998, f. 0063)",
+      "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2503,7 +2512,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0063.g1.png",
-      "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft (Vignola, Rome, 1562 — BSB bsb10862998, f. 0063)",
+      "image_alt": "Plate XXXI — Column Entasis & Solomonic Twisted Shaft — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2561,7 +2570,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0065.g1.png",
-      "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice (Vignola, Rome, 1562 — BSB bsb10862998, f. 0065)",
+      "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2580,7 +2589,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0065.g1.png",
-      "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice (Vignola, Rome, 1562 — BSB bsb10862998, f. 0065)",
+      "image_alt": "Plate XXXII — Palazzo Farnese Crowning Cornice — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2598,6 +2607,7 @@
       "description": "Plates XXVII–XXXII apply the 20-module Corinthian frame to the Roman Composite order (confirming the 7-module = 126-part pedestal on Plate XXVII), document antique Roman zoomorphic capitals and the Vitruvian Attic base (Plate XXX)…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0057.g1.png",
       "image_alt": "V. The Composite Order & Geometric Appendices — Summary",
       "facets": {
         "languages": [
@@ -2616,7 +2626,8 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
-      "image_alt": "Plate I — Engraved Portrait Frontispiece (Vignola, Rome, 1562 — BSB bsb10862998, f. 0005)",
+      "image_alt": "Front Matter — Frontispiece, Privilege & Preface",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -2673,7 +2684,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
-      "image_alt": "Plate I — Engraved Portrait Frontispiece (Vignola, Rome, 1562 — BSB bsb10862998, f. 0005)",
+      "image_alt": "Plate I — Engraved Portrait Frontispiece — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2692,7 +2703,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
-      "image_alt": "Plate I — Engraved Portrait Frontispiece (Vignola, Rome, 1562 — BSB bsb10862998, f. 0005)",
+      "image_alt": "Plate I — Engraved Portrait Frontispiece — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2750,7 +2761,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0007.g1.png",
-      "image_alt": "Plate II — Papal Privilege of Pius IV (Vignola, Rome, 1562 — BSB bsb10862998, f. 0007)",
+      "image_alt": "Plate II — Papal Privilege of Pius IV — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2769,7 +2780,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0007.g1.png",
-      "image_alt": "Plate II — Papal Privilege of Pius IV (Vignola, Rome, 1562 — BSB bsb10862998, f. 0007)",
+      "image_alt": "Plate II — Papal Privilege of Pius IV — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2827,7 +2838,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0009.g1.png",
-      "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface (Vignola, Rome, 1562 — BSB bsb10862998, f. 0009)",
+      "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface — Critical Notes",
       "facets": {
         "languages": [
           "English",
@@ -2846,7 +2857,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
       "image": "https://phiarchitect.github.io/vignola/_images/0009.g1.png",
-      "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface (Vignola, Rome, 1562 — BSB bsb10862998, f. 0009)",
+      "image_alt": "Plate III — Dedication to Cardinal Farnese & Preface — Summary",
       "facets": {
         "languages": [
           "English",
@@ -2864,6 +2875,7 @@
       "description": "The three opening copperplates establish the patronage, legal protection, and methodological core of Vignola’s treatise: the engraved portrait frontispiece beneath the Farnese arms (Plate I), Pope Pius IV’s ten-year papal copyright motu…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Front Matter — Frontispiece, Privilege & Preface — Summary",
       "facets": {
         "languages": [
@@ -2908,6 +2920,7 @@
       "description": "Jacopo Barozzi da Vignola’s Regola delli cinque ordini d’architettura (Rome, 1562) unified Renaissance architectural proportion into a single rational grammar governed by the lower column radius (modulo M). Across 31 surviving…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vignola/_images/0005.g1.png",
       "image_alt": "Canon of the Five Orders of Architecture — Summary",
       "facets": {
         "languages": [
@@ -2973,11 +2986,11 @@
       "title": "2D & 3D Component Studies",
       "url": "https://phiarchitect.github.io/vignola/studies/",
       "kicker": "phiarchitect • vignola",
-      "description": "Following Digital Scriptorium content/code separation, executable Python geometry and 3D CAD models live outside the 1562 copperplate folios in src/phiarchitect/vignola/models/ and are explored interactively here.",
-      "description_source": "fallback",
+      "description": "All Five Classical Orders of Vignola (Tuscan, Doric, Ionic, Corinthian, Composite) modeled across 45 individually watertight 3D architectural components with interactive WebGL2 explorer and exact 2D entasis/volute constructions.",
+      "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vignola/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vignola/_images/vignola_five_orders_3d.png",
-      "image_alt": "All Five Vignola Classical Orders Modeled in Component 3D"
+      "image": "https://phiarchitect.github.io/vignola/_static/images/vignola_five_orders_3d.png",
+      "image_alt": "2D & 3D Component Studies"
     },
     "studies/ionic/index": {
       "id": "studies/ionic/index",

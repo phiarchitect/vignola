@@ -5,6 +5,7 @@
 :folios: regola_1562:0025
 :excerpt: Plate XI adds the 5 1/3-module Doric pedestal to produce a 25 1/3-module elevation and a 15-module center-to-center arcade bay (10 × 20 M clear arch) honoring exact triglyph spacing.
 :canonical_id: Plate XI
+:featured_image: 0025.g1.png
 :card_image: 0025.g1.png
 :media_style: dark-plate
 

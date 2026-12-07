@@ -5,6 +5,7 @@
 :folios: regola_1562:0011
 :excerpt: Plate IV establishes the Tuscan colonnade on Vitruvius Book IV Ch. 7: a 14-module column (7 lower diameters) carrying a 3 1/2-module entablature (exact 1:4 ratio) with an intercolumniation of 4 2/3 modules.
 :canonical_id: Plate IV
+:featured_image: 0011.g1.png
 :card_image: 0011.g1.png
 :media_style: dark-plate
 

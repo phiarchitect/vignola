@@ -5,6 +5,7 @@
 :folios: regola_1562:0017
 :excerpt: Plate VII enunciates Vignola's famous 19-part universal proportion law (4:12:3 pedestal:column:entablature = 1/3 : 1 : 1/4) alongside detailed Tuscan pedestal and base moldings and the first Roman architectural glossary 
 :canonical_id: Plate VII
+:featured_image: 0017.g1.png
 :card_image: 0017.g1.png
 :media_style: dark-plate
 

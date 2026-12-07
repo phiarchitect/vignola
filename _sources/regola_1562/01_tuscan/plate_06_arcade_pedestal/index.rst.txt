@@ -5,6 +5,7 @@
 :folios: regola_1562:0015
 :excerpt: Plate VI adds the 4 2/3-module pedestal (1/3 of the 14-module column) to the Tuscan arcade, yielding an exact rational total height of 22 1/6 modules and an 8 3/4 × 17 1/2-module arch opening.
 :canonical_id: Plate VI
+:featured_image: 0015.g1.png
 :card_image: 0015.g1.png
 :media_style: dark-plate
 

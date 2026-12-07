@@ -5,6 +5,7 @@
 :folios: regola_1562:0055
 :excerpt: Plate XXVII confirms the exact 7-module (126/18 parts) Composite/Corinthian pedestal height and details the rich double-scotia Composite base.
 :canonical_id: Plate XXVII
+:featured_image: 0055.g1.png
 :card_image: 0055.g1.png
 :media_style: dark-plate
 

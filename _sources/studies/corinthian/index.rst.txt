@@ -2,6 +2,7 @@
 :nav_title: Corinthian Order
 :breadcrumb_title: Corinthian Order
 :title: Corinthian Order — 3D Component Study (Plates XXI–XXVI)
+:featured_image: /_static/images/vignola_3d_corinthian.png
 :card_image: /_static/images/vignola_3d_corinthian.png
 :excerpt: All 9 individually watertight 3D architectural components of Vignola's Corinthian Order (32 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.
 

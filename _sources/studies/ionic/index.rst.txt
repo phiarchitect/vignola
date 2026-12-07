@@ -2,6 +2,7 @@
 :nav_title: Ionic Order
 :breadcrumb_title: Ionic Order
 :title: Ionic Order — 3D Component Study (Plates XV–XX)
+:featured_image: /_static/images/vignola_3d_ionic.png
 :card_image: /_static/images/vignola_3d_ionic.png
 :excerpt: All 9 individually watertight 3D architectural components of Vignola's Ionic Order (28 1/2 M total) with live interactive WebGL2 viewer, exploded breakdown, and per-component OBJ downloads.
 

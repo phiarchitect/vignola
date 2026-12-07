@@ -5,6 +5,7 @@
 :folios: regola_1562:0041
 :excerpt: Plate XIX provides full-scale orthographic views (front, side bolster, reflected plan) of the Ionic capital anchored by twin *catheti* 2 modules apart, paired with the 4 1/2-module Ionic entablature.
 :canonical_id: Plate XIX
+:featured_image: 0041.g1.png
 :card_image: 0041.g1.png
 :media_style: dark-plate
 

@@ -5,6 +5,7 @@
 :folios: regola_1562:0023
 :excerpt: Plate X proportions the pedestal-free Doric arcade on a 10-module center-to-center bay (7 M opening × 14 M height, 3 M piers) aligned to exact triglyph-metope modules, and states Vignola's universal 1 1/3-module engaged-
 :canonical_id: Plate X
+:featured_image: 0023.g1.png
 :card_image: 0023.g1.png
 :media_style: dark-plate
 

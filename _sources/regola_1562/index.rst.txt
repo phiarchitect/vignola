@@ -2,8 +2,8 @@
 :type: book
 :navigation: header
 :order: 1
-:nav_title: Regola (1562)
-:breadcrumb_title: Regola (1562)
+:nav_title: Regola
+:breadcrumb_title: Regola
 :title: Canon of the Five Orders of Architecture
 :book_title: Canon of the Five Orders of Architecture
 :book_subtitle: Regola delli cinque ordini d'architettura (Rome, 1562)
@@ -15,6 +15,7 @@
 :kicker: Architectural Codex · 1562
 :excerpt: Jacopo Barozzi da Vignola's modular treatise establishing exact rational ratios for the Tuscan, Doric, Ionic, Corinthian, and Composite orders across 31 surviving copperplates of the BSB München witness.
 :card_image: front_matter/plate_01_frontispiece/0005.g1.png
+:featured_image: front_matter/plate_01_frontispiece/0005.g1.png
 :media_style: dark-plate
 :featured: true
 

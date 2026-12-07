@@ -5,6 +5,7 @@
 :folios: regola_1562:0021
 :excerpt: Plate IX sets the Doric colonnade at 20 modules without pedestal (16-module column + 4-module entablature, 12 parts per module) with a 5 1/2-module intercolumniation synchronized to the triglyph-metope frieze.
 :canonical_id: Plate IX
+:featured_image: 0021.g1.png
 :card_image: 0021.g1.png
 :media_style: dark-plate
 
