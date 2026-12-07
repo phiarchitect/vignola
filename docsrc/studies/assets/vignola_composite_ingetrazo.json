@@ -1,41 +1,143 @@
 {
-  "schema": "phiarchitect.vignola.ingetrazo.v1",
+  "schema": "phiarchitect.vignola.ingetrazo.v2",
   "canon": "Vignola (1562) Regola delli cinque ordini d'architettura",
   "order": "composite",
   "module_mm": "300",
   "total_height_mm": 9600.0,
   "mesh_metrics": {
-    "vertices": 598,
-    "faces": 1152,
+    "components": 9,
+    "vertices": 3992,
+    "faces": 7628,
     "unpaired_edges": 0,
     "non_manifold_edges": 0,
     "watertight": true
   },
   "ifc_assemblies": [
     {
-      "part": "pedestal",
+      "part": "pedestal_base",
+      "title": "Pedestal Base",
+      "italian_name": "Basamento del Piedistallo",
+      "plate_ref": "Pl. XXVII\u2013XXVIII",
       "ifc_class": "IfcFooting",
-      "height_m": "7"
+      "height_m": "1",
+      "height_mm": 300.0,
+      "z_start_m": "0",
+      "z_end_m": "1",
+      "vertices": 42,
+      "faces": 80,
+      "watertight": true
     },
     {
-      "part": "base",
+      "part": "pedestal_dado",
+      "title": "Pedestal Dado",
+      "italian_name": "Dado del Piedistallo",
+      "plate_ref": "Pl. XXVII\u2013XXVIII",
+      "ifc_class": "IfcFooting",
+      "height_m": "31/6",
+      "height_mm": 1550.0,
+      "z_start_m": "1",
+      "z_end_m": "37/6",
+      "vertices": 136,
+      "faces": 204,
+      "watertight": true
+    },
+    {
+      "part": "pedestal_cornice",
+      "title": "Pedestal Cornice",
+      "italian_name": "Cimasa del Piedistallo",
+      "plate_ref": "Pl. XXVII\u2013XXVIII",
+      "ifc_class": "IfcFooting",
+      "height_m": "5/6",
+      "height_mm": 250.0,
+      "z_start_m": "37/6",
+      "z_end_m": "7",
+      "vertices": 38,
+      "faces": 72,
+      "watertight": true
+    },
+    {
+      "part": "column_base",
+      "title": "Column Base",
+      "italian_name": "Base della Colonna",
+      "plate_ref": "Pl. XXVIII\u2013XXIX",
       "ifc_class": "IfcColumn",
-      "height_m": "1"
+      "height_m": "1",
+      "height_mm": 300.0,
+      "z_start_m": "7",
+      "z_end_m": "8",
+      "vertices": 330,
+      "faces": 652,
+      "watertight": true
     },
     {
-      "part": "shaft",
+      "part": "column_shaft",
+      "title": "Column Shaft",
+      "italian_name": "Fusto della Colonna",
+      "plate_ref": "Pl. XXVII, XXXI",
       "ifc_class": "IfcColumn",
-      "height_m": "50/3"
+      "height_m": "50/3",
+      "height_mm": 5000.0,
+      "z_start_m": "8",
+      "z_end_m": "74/3",
+      "vertices": 2114,
+      "faces": 4224,
+      "watertight": true
     },
     {
-      "part": "capital",
+      "part": "column_capital",
+      "title": "Column Capital",
+      "italian_name": "Capitello",
+      "plate_ref": "Pl. XXIX\u2013XXX",
       "ifc_class": "IfcColumn",
-      "height_m": "7/3"
+      "height_m": "7/3",
+      "height_mm": 700.0,
+      "z_start_m": "74/3",
+      "z_end_m": "27",
+      "vertices": 936,
+      "faces": 1776,
+      "watertight": true
     },
     {
-      "part": "entablature",
+      "part": "architrave",
+      "title": "Architrave",
+      "italian_name": "Architrave",
+      "plate_ref": "Pl. XXIX\u2013XXX",
       "ifc_class": "IfcBeam",
-      "height_m": "5"
+      "height_m": "3/2",
+      "height_mm": 450.0,
+      "z_start_m": "27",
+      "z_end_m": "57/2",
+      "vertices": 30,
+      "faces": 56,
+      "watertight": true
+    },
+    {
+      "part": "frieze",
+      "title": "Frieze",
+      "italian_name": "Fregio",
+      "plate_ref": "Pl. XXIX\u2013XXX",
+      "ifc_class": "IfcBeam",
+      "height_m": "3/2",
+      "height_mm": 450.0,
+      "z_start_m": "57/2",
+      "z_end_m": "30",
+      "vertices": 8,
+      "faces": 12,
+      "watertight": true
+    },
+    {
+      "part": "cornice",
+      "title": "Cornice",
+      "italian_name": "Cornice",
+      "plate_ref": "Pl. XXIX\u2013XXX",
+      "ifc_class": "IfcBeam",
+      "height_m": "2",
+      "height_mm": 600.0,
+      "z_start_m": "30",
+      "z_end_m": "32",
+      "vertices": 358,
+      "faces": 552,
+      "watertight": true
     }
   ]
 }

@@ -1,7 +1,8 @@
 {
-  "schema": "phiarchitect.vignola.freecad_maker.v1",
+  "schema": "phiarchitect.vignola.freecad_maker.v2",
   "order": "corinthian",
   "module_mm": 300.0,
+  "flutes": 24,
   "revolve_shaft_rz_mm": [
     [
       300.0,
@@ -9,11 +10,15 @@
     ],
     [
       300.0,
-      416.6666666666667
+      312.5
     ],
     [
       300.0,
-      833.3333333333334
+      625.0
+    ],
+    [
+      300.0,
+      937.5
     ],
     [
       300.0,
@@ -21,42 +26,108 @@
     ],
     [
       300.0,
-      1666.6666666666667
+      1562.5
     ],
     [
-      299.21875,
-      2083.3333333333335
+      299.8046875,
+      1875.0
+    ],
+    [
+      298.779296875,
+      2187.5
     ],
     [
       296.875,
       2500.0
     ],
     [
-      292.96875,
-      2916.6666666666665
+      294.091796875,
+      2812.5
     ],
     [
-      287.5,
-      3333.3333333333335
+      290.4296875,
+      3125.0
+    ],
+    [
+      285.888671875,
+      3437.5
     ],
     [
       280.46875,
       3750.0
     ],
     [
-      271.875,
-      4166.666666666667
+      274.169921875,
+      4062.5
     ],
     [
-      261.71875,
-      4583.333333333333
+      266.9921875,
+      4375.0
+    ],
+    [
+      258.935546875,
+      4687.5
     ],
     [
       250.0,
       5000.0
     ]
   ],
-  "abacus_half_width_mm": 426.0,
-  "cornice_projection_mm": 576.0,
+  "component_elevations_mm": [
+    {
+      "part": "pedestal_base",
+      "z_start_mm": 0.0,
+      "z_end_mm": 300.0,
+      "height_mm": 300.0
+    },
+    {
+      "part": "pedestal_dado",
+      "z_start_mm": 300.0,
+      "z_end_mm": 1850.0,
+      "height_mm": 1550.0
+    },
+    {
+      "part": "pedestal_cornice",
+      "z_start_mm": 1850.0,
+      "z_end_mm": 2100.0,
+      "height_mm": 250.0
+    },
+    {
+      "part": "column_base",
+      "z_start_mm": 2100.0,
+      "z_end_mm": 2400.0,
+      "height_mm": 300.0
+    },
+    {
+      "part": "column_shaft",
+      "z_start_mm": 2400.0,
+      "z_end_mm": 7400.0,
+      "height_mm": 5000.0
+    },
+    {
+      "part": "column_capital",
+      "z_start_mm": 7400.0,
+      "z_end_mm": 8100.0,
+      "height_mm": 700.0
+    },
+    {
+      "part": "architrave",
+      "z_start_mm": 8100.0,
+      "z_end_mm": 8550.0,
+      "height_mm": 450.0
+    },
+    {
+      "part": "frieze",
+      "z_start_mm": 8550.0,
+      "z_end_mm": 9000.0,
+      "height_mm": 450.0
+    },
+    {
+      "part": "cornice",
+      "z_start_mm": 9000.0,
+      "z_end_mm": 9600.0,
+      "height_mm": 600.0
+    }
+  ],
   "total_height_mm": 9600.0
 }

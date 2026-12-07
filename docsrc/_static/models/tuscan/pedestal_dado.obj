@@ -1,0 +1,26 @@
+# Vignola (1562) Tuscan — Pedestal Dado (Dado del Piedistallo)
+# Plate: Pl. V–VI | Height: 11/3 M (1100.0 mm)
+# Vertices: 8 | Faces: 12
+mtllib vignola_tuscan.mtl
+g tuscan_pedestal_dado
+usemtl pedestal_dado
+v -0.40200 -0.40200 0.15000
+v 0.40200 -0.40200 0.15000
+v 0.40200 0.40200 0.15000
+v -0.40200 0.40200 0.15000
+v -0.40200 -0.40200 1.25000
+v 0.40200 -0.40200 1.25000
+v 0.40200 0.40200 1.25000
+v -0.40200 0.40200 1.25000
+f 1 3 2
+f 1 4 3
+f 5 6 7
+f 5 7 8
+f 1 2 6
+f 1 6 5
+f 2 3 7
+f 2 7 6
+f 3 4 8
+f 3 8 7
+f 4 1 5
+f 4 5 8
