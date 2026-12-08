@@ -1,5 +1,5 @@
 :navigation: header
-:order: 25
+:order: 13
 :nav_title: Bibliography
 :title: Bibliography
 

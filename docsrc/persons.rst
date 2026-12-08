@@ -1,5 +1,5 @@
 :navigation: header
-:order: 20
+:order: 12
 :nav_title: People
 :title: Persons & Patrons
 

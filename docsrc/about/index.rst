@@ -1,5 +1,6 @@
 :navigation: header
-:order: 40
+:order: 20
+:nav_title: About
 
 =====
 About
