@@ -1,5 +1,5 @@
 :navigation: header
-:order: 30
+:order: 16
 :nav_title: Glossary
 :title: Glossary of Roman Architectural Terms
 

@@ -1,5 +1,5 @@
 :navigation: header
-:order: 15
+:order: 11
 :nav_title: Sources
 :title: Archival Sources & Edition Provenance
 
@@ -7,7 +7,6 @@
 Archival Sources & Edition Provenance
 =====================================
 
-.. include:: _stats.rst.inc
 
 Primary Witness — BSB München ``bsb10862998``
 ---------------------------------------------
